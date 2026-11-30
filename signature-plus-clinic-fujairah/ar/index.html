@@ -12,7 +12,8 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Gloock&family=Figtree:wght@400;500;600&family=Readex+Pro:wght@400;500;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../site.css">
-<link rel="preload" as="image" href="../img/room.webp" fetchpriority="high">
+<link rel="preload" as="image" href="../img/ext-front.webp" media="(max-width:899px)" fetchpriority="high">
+<link rel="preload" as="image" href="../img/ext-angle.webp" media="(min-width:900px)">
 <script>document.documentElement.classList.add('k-js')</script>
 </head>
 <body>
@@ -30,7 +31,7 @@
   <a class="hd__tel" href="tel:+971563299555"><span class="k-roll"><span data-text="056 329 9555"><bdi dir="ltr">056 329 9555</bdi></span></span></a>
   <a class="hd__lang" href="../index.html" lang="en" hreflang="en">EN</a>
   <details class="mnav">
-    <summary>القائمة</summary>
+    <summary><span>القائمة</span><i class="mnav__ic" aria-hidden="true"></i></summary>
     <nav aria-label="القائمة الرئيسية">
       <a href="services.html">العلاجات</a>
       <a href="#inside">داخل العيادة</a>
@@ -48,11 +49,11 @@
 <section class="hero" aria-labelledby="hero-h">
   <div class="hero__frame">
     <div class="hero__panels">
-      <div class="hero__panel hero__panel--side"><img src="../img/ext-angle.webp" alt="مبنى مركز سيجنتشر بلس الطبي في الفجيرة واللوحة: ليزر، أسنان، تجميل" width="1080" height="1700" fetchpriority="high"></div>
-      <div class="hero__panel"><video src="../img/clinic.mp4" poster="../img/room.webp" muted playsinline loop autoplay preload="auto" aria-hidden="true" width="720" height="1134"></video></div>
-      <div class="hero__panel hero__panel--side"><img src="../img/lounge.webp" alt="صالة الانتظار في عيادة الفجيرة بكراسي مخملية سوداء ومزهريات نحاسية" width="1080" height="1700"></div>
+      <div class="hero__panel hero__panel--side"><img src="../img/ext-angle.webp" alt="مبنى مركز سيجنتشر بلس الطبي في الفجيرة واللوحة: ليزر، أسنان، تجميل" width="1270" height="2000" loading="eager"></div>
+      <div class="hero__panel hero__panel--mid"><picture><source media="(min-width:900px)" srcset="../img/room.webp"><img class="hero__still" src="../img/ext-front.webp" alt="واجهة مركز سيجنتشر بلس الطبي في الفجيرة" width="1270" height="2000" fetchpriority="high"></picture><video data-src="../img/clinic.mp4" muted playsinline loop preload="none" aria-hidden="true" width="720" height="1134"></video><p class="hero__cap" aria-hidden="true" data-caps="غرفة الليزر|غرفة الأسنان|الممر|عيادة الأسنان|المبنى من الخارج"><span class="hero__cap-n">01</span><span class="hero__cap-t">غرفة الليزر</span><span class="hero__cap-bar"></span></p></div>
+      <div class="hero__panel hero__panel--side"><img src="../img/lounge.webp" alt="صالة الانتظار في عيادة الفجيرة بكراسي مخملية سوداء ومزهريات نحاسية" width="1270" height="2000"></div>
     </div>
-    <button class="hero__pause" type="button" hidden data-pause="إيقاف الفيديو" data-play="تشغيل الفيديو"><span>إيقاف الفيديو</span></button>
+    <button class="hero__pause" type="button" hidden aria-label="إيقاف الحركة"><svg class="i-pause" viewBox="0 0 24 24" aria-hidden="true"><rect x="7" y="5" width="3.2" height="14" rx="1"/><rect x="13.8" y="5" width="3.2" height="14" rx="1"/></svg><svg class="i-play" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l10.5-6.5z"/></svg></button>
     <div class="hero__copy">
       <h1 id="hero-h"><span>سيجنتشر</span><span>بلس</span><span class="loc">عيادة الفجيرة. أسنان وبشرة وليزر.</span></h1>
       <div class="hero__side">
@@ -71,7 +72,10 @@
   <p class="intro__lead" data-reveal="lines">الأسنان والبشرة وإزالة الشعر بالليزر تحت سقف واحد في الفجيرة. واللوحة على المبنى تقولها ببساطة: ليزر، أسنان، تجميل.</p>
   <div class="intro__body">
     <div class="intro__figwrap">
-      <figure class="intro__fig" data-reveal="clip"><img src="../img/art.webp" alt="لوحات لنساء يحملن الجرار على جدار ممر عيادة الفجيرة" width="1080" height="1700" loading="lazy"></figure>
+      <div class="sign">
+        <ul class="sign__list" data-reveal-stagger="260"><li data-reveal><a href="services.html#laser"><span class="sign__ar" lang="ar">ليزر</span><span class="sign__en" lang="en">Laser</span><span class="k-arrow" aria-hidden="true">→</span></a></li><li data-reveal><a href="services.html#implants"><span class="sign__ar" lang="ar">أسنان</span><span class="sign__en" lang="en">Dental</span><span class="k-arrow" aria-hidden="true">→</span></a></li><li data-reveal><a href="services.html#skin"><span class="sign__ar" lang="ar">تجميل</span><span class="sign__en" lang="en">Beauty</span><span class="k-arrow" aria-hidden="true">→</span></a></li></ul>
+        <p class="sign__foot">مثل اللوحة على واجهة المبنى في الفجيرة</p>
+      </div>
     </div>
     <ul class="facts" data-reveal-stagger>
       <li data-reveal><b>ماذا نقدم</b><span>علاج الأسنان، تصميم الابتسامة، علاجات البشرة وإزالة الشعر بالليزر.</span></li>
@@ -163,7 +167,7 @@
     <div class="smiles__grid" data-reveal-stagger="120">
       <figure class="wide" data-reveal><img src="../img/smile-1.webp" alt="صورة قريبة لفينير كامل على الأسنان العلوية والسفلية" width="900" height="906" loading="lazy"><figcaption>فينير علوي وسفلي</figcaption></figure>
       <figure data-reveal><img src="../img/smile-2.webp" alt="منظر جانبي للفينير على الأسنان الأمامية" width="900" height="933" loading="lazy"><figcaption>منظر جانبي للأسنان الأمامية</figcaption></figure>
-      <figure data-reveal><img src="../img/smile-ba.webp" alt="قبل وبعد تصميم الابتسامة: أسنان صفراء غير منتظمة قبل، وأسنان بيضاء منتظمة بعد" width="900" height="900" loading="lazy"><figcaption>قبل وبعد</figcaption></figure>
+      <figure class="ba" data-reveal><img src="../img/smile-ba.webp" alt="قبل وبعد تصميم الابتسامة: أسنان صفراء غير منتظمة قبل، وأسنان بيضاء منتظمة بعد" width="900" height="900" loading="lazy"><figcaption>قبل وبعد</figcaption></figure>
     </div>
   </div>
 </section>

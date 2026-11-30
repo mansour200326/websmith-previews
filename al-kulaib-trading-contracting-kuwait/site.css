@@ -443,3 +443,42 @@ h2{font-size:clamp(2.8rem,7vw,6.4rem);text-transform:uppercase}
 .office a,.po__card dd a,.office dd a{padding-block:10px;min-height:44px}
 .contact__tel{padding-block:4px}
 .hero__mail{min-height:48px}
+
+/* ---------- r2: intro parallax cover, intro lead measure ---------- */
+.intro__ph img{height:118%;translate:0 -7.63%}
+.intro__lead{max-width:30ch}
+[lang=ar] .intro__lead{max-width:32ch}
+main{overflow-x:clip}
+
+/* ---------- r2: services rhythm (alternating sides + one full-bleed band) ---------- */
+@media (min-width:1000px){
+  .div:nth-of-type(even) .div__grid{grid-template-columns:1.05fr 1fr}
+  .div:nth-of-type(even) .div__ph{order:-1}
+}
+.band{margin:6px 0 clamp(30px,4vw,50px)}
+.band__ph{position:relative;z-index:2;overflow:hidden;height:clamp(280px,68vh,700px);background:var(--steel);
+  margin-inline:calc(-1 * (var(--pad) + max(0px,(100vw - var(--max)) / 2)))}
+.band__ph img{width:100%;height:116%;translate:0 -6.9%;object-fit:cover;object-position:50% 55%;display:block}
+.band figcaption{font-size:.95rem;color:var(--mute);padding-top:12px;max-width:44em;border-top:2px solid var(--ink);margin-top:14px}
+@media (min-width:1100px){
+  .band__ph{margin-inline-start:calc(-1 * (var(--pad) + max(0px,(100vw - var(--max)) / 2) + 300px))}
+}
+
+/* ---------- r2: about opener (type-led, full-bleed photo; not the services split) ---------- */
+.ao{padding-top:calc(var(--hh) + clamp(40px,7vw,110px))}
+.ao__top{display:grid;gap:clamp(22px,3vw,40px);padding-bottom:clamp(34px,5vw,70px)}
+.ao h1{font-size:clamp(4.4rem,15.5vw,15rem);line-height:.8;text-transform:uppercase;letter-spacing:-.01em;color:var(--navy)}
+.ao .ln{display:block;overflow:hidden;padding-bottom:.05em}
+.ao__side{display:grid;gap:18px;max-width:34em;font-size:1.1rem;color:var(--mute)}
+.ao__act{display:flex;flex-wrap:wrap;gap:6px 26px;align-items:center;color:var(--ink);font-size:1rem}
+.ao__act a{font-weight:600;color:var(--navy);min-height:44px;display:inline-flex;align-items:center;gap:.4em}
+@media (min-width:1000px){.ao__top{grid-template-columns:1fr 26em;align-items:end}.ao__side{padding-bottom:.6em}}
+.ao__ph{margin:0}
+.ao__img{overflow:hidden;height:clamp(300px,64vh,760px);background:var(--steel);border-top:6px solid var(--red)}
+.ao__img img{width:100%;height:100%;object-fit:cover;object-position:50% 60%;display:block}
+.ao__ph figcaption{display:flex;justify-content:space-between;gap:20px;font-size:.92rem;color:var(--mute);padding-top:14px}
+.k-js .ao .ln>span{display:block;animation:rise 1.1s var(--k-ease) both;animation-delay:calc(.2s + var(--i,0)*.1s)}
+.k-js .ao .fd{animation:fade .9s ease both;animation-delay:calc(.5s + var(--i,0)*.1s)}
+.k-js .ao__img{animation:wipe3 1.4s var(--k-ease) .35s both}
+@keyframes wipe3{from{clip-path:inset(100% 0 0 0)}to{clip-path:inset(0)}}
+@media (prefers-reduced-motion:reduce){.k-js .ao .ln>span,.k-js .ao .fd,.k-js .ao__img{animation:none!important}}

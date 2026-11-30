@@ -7,9 +7,11 @@
   if(pano){
     var img=pano.querySelector('.pano__img'),rtl=document.documentElement.dir==='rtl';
     function start(){
+      var iw=img.getBoundingClientRect().width,pw=pano.getBoundingClientRect().width,d=iw-pw;
+      /* phones: open on the worker and the tanks (about 48% across), then pan on to the right */
+      if(d>0&&pw<=760){var s=Math.min(d,Math.max(0,iw*.47-pw*.5));img.style.setProperty('--pan0',(rtl?(iw-pw-s):-s)+'px');}
       pano.classList.add('is-open');
       if(RM)return;
-      var d=img.getBoundingClientRect().width-pano.getBoundingClientRect().width;
       if(d<=0)return;
       img.style.setProperty('--pan',(rtl?d:-d)+'px');
       setTimeout(function(){pano.classList.add('is-pan')},300);

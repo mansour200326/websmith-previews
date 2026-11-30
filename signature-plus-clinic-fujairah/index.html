@@ -12,7 +12,8 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Gloock&family=Figtree:wght@400;500;600&family=Readex+Pro:wght@500;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="site.css">
-<link rel="preload" as="image" href="img/room.webp" fetchpriority="high">
+<link rel="preload" as="image" href="img/ext-front.webp" media="(max-width:899px)" fetchpriority="high">
+<link rel="preload" as="image" href="img/ext-angle.webp" media="(min-width:900px)">
 <script>document.documentElement.classList.add('k-js')</script>
 </head>
 <body>
@@ -30,7 +31,7 @@
   <a class="hd__tel" href="tel:+971563299555"><span class="k-roll"><span data-text="056 329 9555">056 329 9555</span></span></a>
   <a class="hd__lang" href="ar/index.html" lang="ar" hreflang="ar">عربي</a>
   <details class="mnav">
-    <summary>Menu</summary>
+    <summary><span>Menu</span><i class="mnav__ic" aria-hidden="true"></i></summary>
     <nav aria-label="Main">
       <a href="services.html">Treatments</a>
       <a href="#inside">Inside the clinic</a>
@@ -48,11 +49,11 @@
 <section class="hero" aria-labelledby="hero-h">
   <div class="hero__frame">
     <div class="hero__panels">
-      <div class="hero__panel hero__panel--side"><img src="img/ext-angle.webp" alt="The Signature Plus Medical Center building in Fujairah, sign reading Laser, Dental, Beauty" width="1080" height="1700" fetchpriority="high"></div>
-      <div class="hero__panel"><video src="img/clinic.mp4" poster="img/room.webp" muted playsinline loop autoplay preload="auto" aria-hidden="true" width="720" height="1134"></video></div>
-      <div class="hero__panel hero__panel--side"><img src="img/lounge.webp" alt="The waiting lounge at the Fujairah clinic, black velvet chairs and brass vases" width="1080" height="1700"></div>
+      <div class="hero__panel hero__panel--side"><img src="img/ext-angle.webp" alt="The Signature Plus Medical Center building in Fujairah, sign reading Laser, Dental, Beauty" width="1270" height="2000" loading="eager"></div>
+      <div class="hero__panel hero__panel--mid"><picture><source media="(min-width:900px)" srcset="img/room.webp"><img class="hero__still" src="img/ext-front.webp" alt="Front of the Signature Plus Medical Center in Fujairah" width="1270" height="2000" fetchpriority="high"></picture><video data-src="img/clinic.mp4" muted playsinline loop preload="none" aria-hidden="true" width="720" height="1134"></video><p class="hero__cap" aria-hidden="true" data-caps="The laser room|The dental room|The corridor|A dental room|Outside the building"><span class="hero__cap-n">01</span><span class="hero__cap-t">The laser room</span><span class="hero__cap-bar"></span></p></div>
+      <div class="hero__panel hero__panel--side"><img src="img/lounge.webp" alt="The waiting lounge at the Fujairah clinic, black velvet chairs and brass vases" width="1270" height="2000"></div>
     </div>
-    <button class="hero__pause" type="button" hidden data-pause="Pause film" data-play="Play film"><span>Pause film</span></button>
+    <button class="hero__pause" type="button" hidden aria-label="Pause motion"><svg class="i-pause" viewBox="0 0 24 24" aria-hidden="true"><rect x="7" y="5" width="3.2" height="14" rx="1"/><rect x="13.8" y="5" width="3.2" height="14" rx="1"/></svg><svg class="i-play" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l10.5-6.5z"/></svg></button>
     <div class="hero__copy">
       <h1 id="hero-h"><span>Signature</span><span>Plus</span><span class="loc">Clinic Fujairah. Dental, skin and laser.</span></h1>
       <div class="hero__side">
@@ -71,7 +72,10 @@
   <p class="intro__lead" data-reveal="lines">Teeth, skin and laser hair removal under one roof in Fujairah. The sign outside says it plainly: Laser, Dental, Beauty.</p>
   <div class="intro__body">
     <div class="intro__figwrap">
-      <figure class="intro__fig" data-reveal="clip"><img src="img/art.webp" alt="Paintings of women carrying water jars on the corridor wall of the Fujairah clinic" width="1080" height="1700" loading="lazy"></figure>
+      <div class="sign">
+        <ul class="sign__list" data-reveal-stagger="260"><li data-reveal><a href="services.html#laser"><span class="sign__ar" lang="ar">ليزر</span><span class="sign__en" lang="en">Laser</span><span class="k-arrow" aria-hidden="true">→</span></a></li><li data-reveal><a href="services.html#implants"><span class="sign__ar" lang="ar">أسنان</span><span class="sign__en" lang="en">Dental</span><span class="k-arrow" aria-hidden="true">→</span></a></li><li data-reveal><a href="services.html#skin"><span class="sign__ar" lang="ar">تجميل</span><span class="sign__en" lang="en">Beauty</span><span class="k-arrow" aria-hidden="true">→</span></a></li></ul>
+        <p class="sign__foot">As it reads on the front of our building in Fujairah</p>
+      </div>
     </div>
     <ul class="facts" data-reveal-stagger>
       <li data-reveal><b>What we do</b><span>Dental care, smile design, skin treatments and laser hair removal.</span></li>
@@ -163,7 +167,7 @@
     <div class="smiles__grid" data-reveal-stagger="120">
       <figure class="wide" data-reveal><img src="img/smile-1.webp" alt="Close-up of a full set of veneers, upper and lower teeth" width="900" height="906" loading="lazy"><figcaption>Upper and lower veneers</figcaption></figure>
       <figure data-reveal><img src="img/smile-2.webp" alt="Side view of veneers on the front teeth" width="900" height="933" loading="lazy"><figcaption>Side view, front teeth</figcaption></figure>
-      <figure data-reveal><img src="img/smile-ba.webp" alt="Before and after of a smile design: uneven yellow teeth before, even white teeth after" width="900" height="900" loading="lazy"><figcaption>Before and after</figcaption></figure>
+      <figure class="ba" data-reveal><img src="img/smile-ba.webp" alt="Before and after of a smile design: uneven yellow teeth before, even white teeth after" width="900" height="900" loading="lazy"><figcaption>Before and after</figcaption></figure>
     </div>
   </div>
 </section>
