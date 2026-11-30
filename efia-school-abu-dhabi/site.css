@@ -417,3 +417,32 @@ html.lenis,html.lenis body{height:auto}
 }
 .princ figure img{height:auto}
 @media (min-width:900px){.princ--about{padding-bottom:40px}.princ--about+.sec{padding-top:56px}}
+
+/* ---------- r3 (Fannan round 2 fixes) ---------- */
+/* clubs: numbered two-column index on a red flood (replaces the marquee) */
+.clubs{background:var(--red);color:#fff;padding:clamp(64px,9vw,120px) 0}
+.clubs .h2{color:#fff}
+.clubs__head{margin-bottom:clamp(30px,4vw,56px)}
+.clubs__head p{color:#fff;opacity:.92}
+.clubs__list{list-style:none;margin:0 auto;display:grid;grid-template-columns:1fr;column-gap:clamp(30px,5vw,90px);counter-reset:none}
+.clubs__list li{display:flex;align-items:baseline;gap:clamp(14px,1.6vw,24px);padding:clamp(14px,1.6vw,20px) 0;border-top:1px solid rgba(255,255,255,.38)}
+.clubs__list li:last-child{border-bottom:1px solid rgba(255,255,255,.38)}
+.clubs__n{font:700 .95rem/1 var(--body);font-variant-numeric:tabular-nums;color:#fff;opacity:.85;min-width:2.2em}
+.clubs__w{font:800 clamp(2.4rem,3.4vw,3rem)/1.02 var(--display);letter-spacing:-.035em;transition:transform .5s var(--ease)}
+.clubs__list li:hover .clubs__w{transform:translateX(10px)}
+[dir=rtl] .clubs__list li:hover .clubs__w{transform:translateX(-10px)}
+[dir=rtl] .clubs__w{font-family:"Tajawal",var(--display);letter-spacing:0;line-height:1.2}
+@media (max-width:899px){.clubs__w{font-size:clamp(1.7rem,7vw,2.4rem)}}
+@media (min-width:900px){
+  .clubs__list{grid-template-columns:1fr 1fr;grid-auto-flow:column;grid-template-rows:repeat(5,auto)}
+  .clubs__list li:nth-child(5){border-bottom:1px solid rgba(255,255,255,.38)}
+}
+@media (prefers-reduced-motion:reduce){.clubs__w{transition:none}.clubs__list li:hover .clubs__w{transform:none}}
+/* mobile tour: every row opens with its photo */
+@media (max-width:899px){
+  .tour__b{grid-template-columns:1fr 1fr;gap:12px}
+  .tour__b>div{grid-column:1/-1;grid-row:2;margin-top:10px}
+  .tour__b1,.tour__b2{grid-row:1;aspect-ratio:4/5}
+}
+/* desktop hero: lift the crop so the blue floor sticker sits below the frame / under the navy shade */
+@media (min-width:900px){.k-seq__frame--lib img{object-position:50% 36%}}

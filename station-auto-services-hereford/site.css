@@ -156,8 +156,13 @@ ul,ol{padding:0;list-style:none}
 .why__q mark{background:none;color:var(--orange-ink)}
 .why__body p{max-width:34em}
 .why__body p+p{margin-top:18px}
-.why__photo{grid-column:1/-1;justify-self:start;width:100%;max-width:900px;margin-top:8px;overflow:hidden}
-.why__photo figcaption{font-size:.85rem;color:var(--mute);margin-top:10px}
+.why__photo{position:relative;margin:clamp(56px,7vw,100px) calc(-1 * var(--pad)) calc(-1 * clamp(72px,10vw,150px));height:56vh;min-height:340px;max-height:640px;overflow:hidden;background:#1a1b1d}
+.why__photo img{display:block;width:100%;height:100%;object-fit:cover;object-position:50% 55%}
+.why__photo::after{content:"";position:absolute;inset:0;background:linear-gradient(to top,rgba(14,15,17,.82) 0,rgba(14,15,17,.35) 34%,rgba(14,15,17,0) 60%);pointer-events:none}
+.why__quote{position:absolute;left:var(--pad);bottom:clamp(26px,5vh,56px);z-index:1;max-width:min(30em,78%);margin:0;color:#fff;border-left:3px solid var(--orange);padding:2px 0 2px 18px}
+.why__quote p{font:700 clamp(1.25rem,2.1vw,1.75rem)/1.2 var(--k-display);text-transform:uppercase;letter-spacing:.01em}
+.why__photo figcaption{position:absolute;right:var(--pad);bottom:clamp(26px,5vh,56px);z-index:1;font-size:.8rem;color:rgba(255,255,255,.78);margin:0}
+@media (max-width:699px){.why__photo{height:auto;max-height:none;min-height:0;display:flex;flex-direction:column;background:var(--ink)}.why__photo::after{display:none}.why__photo img{height:auto;aspect-ratio:1800/794}.why__quote{position:static;max-width:none;margin:22px var(--pad) 0}.why__photo figcaption{position:static;padding:14px var(--pad) 26px;color:rgba(255,255,255,.7)}}
 .why__note{border-left:3px solid var(--orange);padding:4px 0 4px 18px;margin-top:30px;font-weight:500}
 
 /* ---------- word band ---------- */
@@ -166,7 +171,6 @@ ul,ol{padding:0;list-style:none}
 .band::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(0deg,rgba(20,20,22,.8),rgba(20,20,22,0) 60%)}
 .band p{font:900 clamp(3.4rem,10vw,9.5rem)/.84 var(--k-display);text-transform:uppercase}
 .band p span{display:block}
-.band p span:nth-child(2){color:var(--orange)}
 
 /* ---------- find us ---------- */
 .find{background:var(--ink);color:#fff}
@@ -175,7 +179,6 @@ ul,ol{padding:0;list-style:none}
 .find .h2{color:#fff}
 .find__addr{font:800 clamp(2.4rem,5.6vw,5.4rem)/.9 var(--k-display);text-transform:uppercase;margin-top:28px;font-style:normal}
 .find__addr span{display:block}
-.find__addr span:last-child{color:var(--orange)}
 .find__land{margin-top:20px;color:var(--mute-d);max-width:30em}
 .find__acts{display:flex;flex-wrap:wrap;gap:10px 30px;margin-top:34px;font-size:1.08rem;font-weight:600}
 .find__acts a{text-decoration:none;padding-block:10px;display:inline-flex;gap:10px;align-items:center}
@@ -192,7 +195,6 @@ ul,ol{padding:0;list-style:none}
 .ftr__grid{display:grid;gap:36px;grid-template-columns:1fr}
 @media (min-width:760px){.ftr__grid{grid-template-columns:1.4fr 1fr 1fr 1fr}}
 .ftr__name{font:900 clamp(2.6rem,5vw,4.2rem)/.86 var(--k-display);text-transform:uppercase;color:#fff}
-.ftr__name span{color:var(--orange)}
 .ftr h3{font:700 1.05rem var(--k-display);text-transform:uppercase;letter-spacing:.06em;color:#fff;margin-bottom:12px}
 .ftr a{text-decoration:none;display:inline-block;padding-block:6px}
 .ftr a:hover{color:var(--amber)}
@@ -238,14 +240,19 @@ ul,ol{padding:0;list-style:none}
 @media (min-width:900px){.svl .k-acc__body{grid-template-columns:1.2fr 1fr}}
 
 .steps{background:#fff}
-.steps__list{display:grid;gap:0;margin-top:48px;border-top:2px solid var(--ink)}
-@media (min-width:900px){.steps__list{grid-template-columns:repeat(3,1fr)}}
-.steps__list li{padding:28px 28px 34px 0;border-bottom:1px solid var(--line)}
-@media (min-width:900px){.steps__list li{border-bottom:0;border-right:1px solid var(--line);padding-left:28px}.steps__list li:first-child{padding-left:0}.steps__list li:last-child{border-right:0}}
-.steps__n{font:900 clamp(4.5rem,8vw,7rem)/.8 var(--k-display);color:var(--orange)}
-.steps h3{font:800 1.7rem/1 var(--k-display);text-transform:uppercase;margin-top:18px}
-.steps p{margin-top:10px;color:var(--mute);max-width:24em}
-.steps p a{color:var(--ink);font-weight:600;text-underline-offset:4px}
+.steps__grid{display:grid;gap:40px 80px}
+@media (min-width:900px){.steps__grid{grid-template-columns:1.5fr 1fr;align-items:end}}
+.steps__h{grid-column:1/-1}
+.steps__list{margin-top:0;border-top:2px solid var(--ink);counter-reset:none}
+.steps__list li{display:grid;grid-template-columns:3.2rem 1fr;gap:0 8px;align-items:baseline;padding:22px 0;border-bottom:1px solid var(--line)}
+.steps__n{font:800 1.5rem/1.2 var(--k-display);color:var(--ink);font-variant-numeric:tabular-nums}
+.steps__list p{margin:0;color:var(--mute);max-width:36em;font-size:1.08rem;line-height:1.5}
+.steps__list strong{color:var(--ink);font-weight:700}
+.steps__call{border-left:2px solid var(--ink);padding-left:28px}
+.steps__call p{font-weight:600;color:var(--mute)}
+.steps__tel{display:inline-flex;align-items:center;min-height:56px;font:800 clamp(2.6rem,5vw,4.4rem)/1 var(--k-display);letter-spacing:.01em;color:var(--ink);text-decoration:none;background-image:linear-gradient(var(--orange),var(--orange));background-size:100% 4px;background-repeat:no-repeat;background-position:0 100%}
+@media (max-width:899px){.steps__call{border-left:0;border-top:2px solid var(--ink);padding:22px 0 0}}
+.steps__list p a{color:var(--ink);font-weight:600;text-underline-offset:4px;display:inline-block;padding-block:11px;margin-block:-11px}
 
 .svend{background:var(--orange);color:var(--ink);padding:clamp(56px,8vw,110px) var(--pad)}
 .svend__grid{display:grid;gap:30px;align-items:end}
@@ -259,8 +266,7 @@ ul,ol{padding:0;list-style:none}
   .k-js .hero__media img,.k-js .hero__line,.k-js .hero__fade,.k-js .swirl--draw path{animation:none!important;transform:none!important;opacity:1!important;stroke-dashoffset:0!important}
   .idx__list a,.idx__list a::before{transition:none}
 }
-.why__photo img{width:100%;height:auto!important;aspect-ratio:1800/794!important;object-fit:cover}
-.brand,.job__mail,.idx__head .more,.svl .k-acc__body .acts a,.sv-card p a,.find__acts a,.ftr a,.steps p a,.sv-jump a{min-height:44px;display:inline-flex;align-items:center}
+.brand,.job__mail,.idx__head .more,.svl .k-acc__body .acts a,.sv-card p a,.find__acts a,.ftr a,.sv-jump a{min-height:44px;display:inline-flex;align-items:center}
 .sv-top h1{line-height:.88}
 .sv-card p a{display:inline;min-height:0}
 @media (max-width:899px){

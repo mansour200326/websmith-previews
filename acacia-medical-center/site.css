@@ -68,7 +68,7 @@ a{color:inherit}
 /* ---------- hero ---------- */
 .hero{--S:clamp(5.4rem,20vw,19.5rem);position:relative;padding-bottom:clamp(28px,4vw,48px)}
 .hero__photo{position:relative;height:max(300px,calc(100svh - var(--hh) - var(--S)*.5 - 150px));overflow:hidden;background:#6f8a97}
-.hero__photo img{width:100%;height:100%;object-fit:cover;object-position:50% 66%;transform-origin:50% 60%}
+.hero__photo img{width:100%;height:100%;object-fit:cover;object-position:50% 65%;transform-origin:50% 60%}
 .hero__photo::after{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(0deg,rgba(9,26,14,.9) 0,rgba(9,26,14,.6) 28%,rgba(9,26,14,0) 42%),linear-gradient(180deg,rgba(9,26,14,.12) 0,rgba(9,26,14,0) 22%);pointer-events:none}
 .hero__row{position:relative;z-index:2;margin-top:calc(var(--S) * -.53);display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:0 30px;padding-inline:calc(var(--g) - .04em) var(--g)}
 .hero__title{flex:none;position:relative;font:800 var(--S)/1 var(--display);letter-spacing:-.06em;white-space:nowrap;user-select:none}
@@ -78,7 +78,7 @@ a{color:inherit}
 .dsk{display:none}.mob{display:inline}
 .hero__name{font:600 clamp(1.35rem,2.4vw,2rem)/1.15 var(--display);letter-spacing:-.02em;color:var(--forest)}
 .hero__name .ar{display:block;font:600 .82em/1.6 "Noto Kufi Arabic",sans-serif;letter-spacing:0;color:var(--mute);margin-top:4px}
-.hero__lead{font-size:clamp(1.02rem,1.3vw,1.15rem);color:var(--mute);max-width:30em}
+.hero__lead{font-size:clamp(1.02rem,1.3vw,1.15rem);color:var(--mute);max-width:30em;text-wrap:pretty}
 .hero__lead strong{color:var(--ink);font-weight:600}
 .hero__cta{display:flex;flex-wrap:wrap;align-items:center;gap:8px 22px}
 .badge{display:inline-flex;align-items:center;gap:8px;font-size:.92rem;font-weight:500;color:var(--mute)}
@@ -259,7 +259,7 @@ a{color:inherit}
 .visit__ph img{width:100%;height:100%;object-fit:cover}
 .hours{width:100%;border-collapse:collapse;font-size:1.02rem;margin-top:8px}
 .hours th,.hours td{text-align:start;padding:14px 0;border-bottom:1px solid #cfd8cb;font-weight:400}
-.hours td{text-align:end;font-variant-numeric:tabular-nums}
+.hours td{text-align:end}
 .hours tr.is-today th,.hours tr.is-today td{font-weight:700;color:var(--forest)}
 .hours tr.is-today th::after{content:" · today";font-weight:500;font-size:.85rem;color:var(--leaf-ink)}
 [lang=ar] .hours tr.is-today th::after{content:" · اليوم"}
@@ -282,8 +282,8 @@ a{color:inherit}
 .ft__small{margin-top:50px;padding-top:20px;border-top:1px solid rgba(255,255,255,.14);display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px 30px;font-size:.84rem;color:#b9c9b3}
 
 /* ---------- services page ---------- */
-.sv-hero{display:grid;gap:30px;padding-block:clamp(36px,6vw,80px) clamp(50px,7vw,100px)}
-@media (min-width:980px){.sv-hero{grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:end;gap:clamp(40px,5vw,80px)}}
+.sv-hero{display:grid;align-items:center;gap:30px;padding-block:clamp(36px,6vw,80px) clamp(50px,7vw,100px)}
+@media (min-width:980px){.sv-hero{grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:center;gap:clamp(40px,5vw,80px)}}
 @media (max-width:979px){.sv-hero{padding-top:16px;gap:22px}.sv-hero>figure>figcaption{display:none}.sv-hero__box{margin-top:18px}}
 .sv-hero h1{font:800 clamp(3rem,6vw,6rem)/.9 var(--display);letter-spacing:-.055em}
 .sv-hero h1 .it{display:block;font-size:.62em;color:var(--forest);letter-spacing:-.01em;margin-top:.12em}
