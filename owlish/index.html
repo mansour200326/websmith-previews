@@ -1,0 +1,241 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,user-scalable=no">
+<meta name="robots" content="noindex,nofollow">
+<meta name="theme-color" content="#0C0A1A">
+<title>Owlish · Daily #1 (concept)</title>
+<style>
+:root{--bg:#0C0A1A;--surface:#18142F;--line:#2E2754;--primary:#9B7BFF;--onp:#0C0720;--accent:#5CE1FF;--text:#F4F2FF;--muted:#ABA5CF;--right:#D7FF3D;--onr:#151C00;--wrong:#FF5C93;--onw:#2A0313}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html,body{margin:0;height:100%;background:var(--bg);color:var(--text);font-family:Inter,-apple-system,BlinkMacSystemFont,"SF Pro Text","Segoe UI",Roboto,sans-serif;overflow:hidden}
+#sky{position:fixed;inset:0;z-index:0}
+.glow{position:fixed;width:120vmax;height:120vmax;border-radius:50%;filter:blur(80px);opacity:.35;z-index:0;pointer-events:none}
+.g1{background:radial-gradient(circle,#9B7BFF 0,transparent 60%);top:-70vmax;left:-40vmax;animation:drift 14s ease-in-out infinite alternate}
+.g2{background:radial-gradient(circle,#5CE1FF 0,transparent 60%);bottom:-80vmax;right:-50vmax;opacity:.22;animation:drift 18s ease-in-out infinite alternate-reverse}
+@keyframes drift{to{transform:translate(8vmax,6vmax)}}
+.skyline{position:fixed;left:0;right:0;bottom:0;height:22vh;z-index:0;opacity:.55;pointer-events:none}
+main{position:relative;z-index:2;height:100%;max-width:480px;margin:0 auto;padding:max(18px,env(safe-area-inset-top)) 18px max(18px,env(safe-area-inset-bottom));display:flex;flex-direction:column;overflow-y:auto;-webkit-overflow-scrolling:touch}
+.screen{display:none;flex:1;flex-direction:column;animation:in .45s cubic-bezier(.2,.8,.2,1)}
+.screen.on{display:flex}
+@keyframes in{from{opacity:0;transform:translateY(18px) scale(.98)}to{opacity:1;transform:none}}
+.top{display:flex;align-items:center;justify-content:space-between;margin-bottom:14px}
+.brand{display:flex;align-items:center;gap:8px;font:700 18px "Space Grotesk",-apple-system,BlinkMacSystemFont,"SF Pro Display","Segoe UI",Roboto,sans-serif;letter-spacing:.14em}
+.pill{font:700 13px Inter,-apple-system,BlinkMacSystemFont,"SF Pro Text","Segoe UI",Roboto,sans-serif;padding:7px 12px;border-radius:99px;background:var(--surface);border:1px solid var(--line);color:var(--muted)}
+.pill b{color:var(--text)}
+/* intro */
+.hero{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;gap:14px}
+.owl{width:132px;height:132px;filter:drop-shadow(0 0 28px rgba(155,123,255,.7))}
+.owl .eye{fill:var(--accent);transform-origin:center;transform-box:fill-box;animation:blink 5s infinite}
+@keyframes blink{0%,92%,100%{transform:scaleY(1)}95%{transform:scaleY(.08)}}
+h1{margin:0;font:700 58px/0.95 "Space Grotesk",-apple-system,BlinkMacSystemFont,"SF Pro Display","Segoe UI",Roboto,sans-serif;letter-spacing:.06em;background:linear-gradient(180deg,#fff,#cdbfff 55%,#9B7BFF);-webkit-background-clip:text;color:transparent;text-shadow:0 0 40px rgba(155,123,255,.35)}
+.daily{font:800 14px Inter,-apple-system,BlinkMacSystemFont,"SF Pro Text","Segoe UI",Roboto,sans-serif;letter-spacing:.32em;color:var(--accent)}
+.sub{color:var(--muted);font-size:15px;line-height:1.5;max-width:300px}
+.stats{display:flex;gap:10px;margin-top:6px}
+.btn{appearance:none;border:0;cursor:pointer;width:100%;padding:18px;border-radius:18px;font:800 18px Inter,-apple-system,BlinkMacSystemFont,"SF Pro Text","Segoe UI",Roboto,sans-serif;letter-spacing:.04em;background:var(--primary);color:var(--onp);box-shadow:0 10px 40px -10px rgba(155,123,255,.8),inset 0 1px 0 rgba(255,255,255,.4);transition:transform .12s}
+.btn:active{transform:scale(.97)}
+.btn.ghost{background:var(--surface);color:var(--text);border:1px solid var(--line);box-shadow:none}
+.btn.cyan{background:var(--accent);color:#04202a;box-shadow:0 10px 40px -10px rgba(92,225,255,.7)}
+.age{font-size:12px;color:var(--muted);text-align:center;margin-top:10px}
+/* question */
+.prog{display:flex;gap:6px;margin-bottom:16px}
+.prog i{flex:1;height:6px;border-radius:9px;background:var(--line);transition:.3s}
+.prog i.cur{background:var(--primary);box-shadow:0 0 12px var(--primary)}
+.prog i.r{background:var(--right)}.prog i.w{background:transparent;border:1.5px dashed var(--wrong)}
+.qhead{display:flex;align-items:center;justify-content:space-between;margin-bottom:12px}
+.chip{font:800 12px Inter,-apple-system,BlinkMacSystemFont,"SF Pro Text","Segoe UI",Roboto,sans-serif;letter-spacing:.18em;padding:7px 12px;border-radius:99px;border:1px solid}
+.ring{width:54px;height:54px;position:relative}
+.ring svg{transform:rotate(-90deg)}.ring b{position:absolute;inset:0;display:grid;place-items:center;font:700 18px "Space Grotesk",-apple-system,BlinkMacSystemFont,"SF Pro Display","Segoe UI",Roboto,sans-serif}
+.card{background:linear-gradient(160deg,rgba(155,123,255,.16),rgba(24,20,47,.85) 45%);border:1px solid var(--line);border-radius:24px;padding:24px 20px;box-shadow:0 30px 60px -30px rgba(0,0,0,.8),inset 0 1px 0 rgba(255,255,255,.08);transform:perspective(900px) rotateX(4deg);margin-bottom:16px}
+.q{font:700 24px/1.3 "Space Grotesk",-apple-system,BlinkMacSystemFont,"SF Pro Display","Segoe UI",Roboto,sans-serif}
+.opts{display:grid;gap:10px}
+.opt{appearance:none;cursor:pointer;text-align:left;width:100%;padding:16px 18px;border-radius:16px;background:var(--surface);border:1.5px solid var(--line);color:var(--text);font:600 17px Inter,-apple-system,BlinkMacSystemFont,"SF Pro Text","Segoe UI",Roboto,sans-serif;display:flex;justify-content:space-between;align-items:center;animation:flip .5s both;transition:transform .12s}
+.opt:nth-child(2){animation-delay:.06s}.opt:nth-child(3){animation-delay:.12s}.opt:nth-child(4){animation-delay:.18s}
+@keyframes flip{from{opacity:0;transform:perspective(600px) rotateX(-70deg)}to{opacity:1;transform:none}}
+.opt:active{transform:scale(.98)}
+.opt.right{background:var(--right);color:var(--onr);border-color:var(--right);box-shadow:0 0 30px rgba(215,255,61,.45)}
+.opt.wrong{border:2px dashed var(--wrong);color:var(--wrong);animation:shake .4s}
+.opt.dim{opacity:.4}
+@keyframes shake{20%,60%{transform:translateX(-8px)}40%,80%{transform:translateX(8px)}}
+.fact{margin-top:14px;padding:14px 16px;border-radius:16px;background:rgba(92,225,255,.08);border:1px solid rgba(92,225,255,.3);font-size:15px;line-height:1.45;color:#dff8ff;display:none;animation:in .4s}
+.verdict{font:700 20px "Space Grotesk",-apple-system,BlinkMacSystemFont,"SF Pro Display","Segoe UI",Roboto,sans-serif;margin-bottom:4px}
+.next{margin-top:auto;padding-top:14px;display:none}
+/* rare */
+.rareinput{display:flex;gap:8px;margin-top:4px}
+.rareinput input{flex:1;min-width:0;padding:16px;border-radius:16px;border:1.5px solid var(--line);background:var(--surface);color:var(--text);font:600 18px Inter,-apple-system,BlinkMacSystemFont,"SF Pro Text","Segoe UI",Roboto,sans-serif;outline:none}
+.rareinput input:focus{border-color:var(--accent);box-shadow:0 0 0 4px rgba(92,225,255,.15)}
+.rareinput button{width:auto;padding:0 20px}
+.meter{height:14px;border-radius:9px;background:var(--line);overflow:hidden;margin:12px 0 6px}
+.meter i{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--primary),var(--accent),var(--right));transition:width 1.2s cubic-bezier(.2,.8,.2,1)}
+.hint{font-size:13px;color:var(--muted)}
+.guesses{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 10px}.guesses span{font:600 13px Inter,-apple-system,sans-serif;padding:5px 10px;border-radius:99px;border:1.5px dashed var(--wrong);color:var(--wrong);animation:in .3s}
+.shake{animation:shake .35s}
+/* results */
+.score{font:700 96px/1 "Space Grotesk",-apple-system,BlinkMacSystemFont,"SF Pro Display","Segoe UI",Roboto,sans-serif;text-align:center;background:linear-gradient(180deg,#fff,var(--primary));-webkit-background-clip:text;color:transparent;filter:drop-shadow(0 0 30px rgba(155,123,255,.6));animation:pop .7s cubic-bezier(.2,1.6,.4,1)}
+@keyframes pop{from{transform:scale(.3);opacity:0}}
+.tiles{display:flex;gap:8px;justify-content:center;margin:14px 0}
+.tile{width:46px;height:46px;border-radius:12px;display:grid;place-items:center;font:800 20px Inter,-apple-system,BlinkMacSystemFont,"SF Pro Text","Segoe UI",Roboto,sans-serif;animation:flip .5s both}
+.tile.r{background:var(--right);color:var(--onr)}.tile.w{border:2px dashed var(--wrong);color:var(--wrong)}.tile.s{background:linear-gradient(135deg,var(--primary),var(--accent));color:var(--onp);font-size:15px}
+.kpis{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:6px 0 14px}
+.kpi{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:12px 8px;text-align:center}
+.kpi b{display:block;font:700 22px "Space Grotesk",-apple-system,BlinkMacSystemFont,"SF Pro Display","Segoe UI",Roboto,sans-serif}.kpi span{font-size:11px;color:var(--muted);letter-spacing:.08em}
+.share{background:#120f26;border:1px solid var(--line);border-radius:16px;padding:14px;font:600 15px/1.5 ui-monospace,Menlo,monospace;white-space:pre-wrap;margin-bottom:10px}
+.row{display:grid;gap:10px}
+.cd{text-align:center;color:var(--muted);font-size:13px;margin-top:12px}.cd b{color:var(--accent);font-family:"Space Grotesk",-apple-system,BlinkMacSystemFont,"SF Pro Display","Segoe UI",Roboto,sans-serif}
+.toast{position:fixed;left:50%;bottom:30px;transform:translateX(-50%);background:var(--right);color:var(--onr);font:800 14px Inter,-apple-system,BlinkMacSystemFont,"SF Pro Text","Segoe UI",Roboto,sans-serif;padding:10px 16px;border-radius:99px;opacity:0;transition:.3s;z-index:9}
+.toast.on{opacity:1}
+.burst{position:fixed;pointer-events:none;z-index:8}
+.tag{position:fixed;top:4px;left:50%;transform:translateX(-50%);z-index:9;font:700 10px Inter,-apple-system,BlinkMacSystemFont,"SF Pro Text","Segoe UI",Roboto,sans-serif;letter-spacing:.14em;color:var(--muted);opacity:.6}
+</style>
+</head>
+<body>
+<div class="glow g1"></div><div class="glow g2"></div>
+<canvas id="sky"></canvas>
+<svg class="skyline" viewBox="0 0 400 100" preserveAspectRatio="none"><path fill="#130f27" d="M0 100V62h18V48h14v14h10V30h20v32h8V55h16v45zM86 100V40h12V22h16v18h10v60zM124 100V58h20V44h12v14h14V36h18v64zM188 100V50h10V28h8V14h8v14h8v22h10v50zM240 100V60h16V42h22v58zM278 100V52h14V34h18v18h12v48zM322 100V46h12V30h20v16h10v54zM364 100V58h14V40h22v60z"/><g fill="#5CE1FF" opacity=".5"><rect x="94" y="48" width="3" height="3"/><rect x="104" y="60" width="3" height="3"/><rect x="200" y="40" width="3" height="3"/><rect x="206" y="56" width="3" height="3"/><rect x="290" y="62" width="3" height="3"/><rect x="336" y="54" width="3" height="3"/></g></svg>
+<div class="tag">CONCEPT</div>
+<main>
+ <!-- intro -->
+ <section class="screen on" id="s-intro">
+  <div class="hero">
+   <svg class="owl" viewBox="0 0 120 120"><path d="M22 18 L40 34 Q60 26 80 34 L98 18 L96 52 Q100 96 60 108 Q20 96 24 52 Z" fill="#18142F" stroke="#9B7BFF" stroke-width="3"/><circle cx="44" cy="58" r="15" fill="#0C0A1A" stroke="#9B7BFF" stroke-width="2.5"/><circle cx="76" cy="58" r="15" fill="#0C0A1A" stroke="#9B7BFF" stroke-width="2.5"/><circle class="eye" cx="44" cy="58" r="7"/><circle class="eye" cx="76" cy="58" r="7"/><path d="M56 70 L60 80 L64 70 Z" fill="#D7FF3D"/></svg>
+   <h1>OWLISH</h1>
+   <div class="daily" id="dailyNo">DAILY #1</div>
+   <div class="sub">4 quick questions and a rare-answer finale. Same for everyone today. About 90 seconds.</div>
+   <div class="stats"><span class="pill">🔥 Streak <b id="streakTop">0</b></span><span class="pill">📅 <b id="dateTop"></b></span></div>
+  </div>
+  <button class="btn" id="play">PLAY TODAY'S OWLISH</button>
+  <div class="age">By playing you confirm you're 13+. No sign-up needed.</div>
+ </section>
+ <!-- question -->
+ <section class="screen" id="s-q">
+  <div class="top"><div class="brand">🦉 OWLISH</div><span class="pill" id="qn">1 / 5</span></div>
+  <div class="prog" id="prog"></div>
+  <div class="qhead"><span class="chip" id="chip"></span><div class="ring"><svg width="54" height="54"><circle cx="27" cy="27" r="23" stroke="#2E2754" stroke-width="5" fill="none"/><circle id="ringc" cx="27" cy="27" r="23" stroke="#5CE1FF" stroke-width="5" fill="none" stroke-linecap="round" stroke-dasharray="144.5" stroke-dashoffset="0"/></svg><b id="secs">12</b></div></div>
+  <div class="card"><div class="q" id="qtext"></div></div>
+  <div class="opts" id="opts"></div>
+  <div class="fact" id="fact"></div>
+  <div class="next" id="nextWrap"><button class="btn" id="next">NEXT</button></div>
+ </section>
+ <!-- rare -->
+ <section class="screen" id="s-rare">
+  <div class="top"><div class="brand">🦉 OWLISH</div><span class="pill">5 / 5 · FINALE</span></div>
+  <div class="prog" id="prog2"></div>
+  <div class="qhead"><span class="chip" style="color:#D7FF3D;border-color:#D7FF3D">⭐ RARE ANSWER</span><div class="ring"><svg width="54" height="54"><circle cx="27" cy="27" r="23" stroke="#2E2754" stroke-width="5" fill="none"/><circle id="ringc2" cx="27" cy="27" r="23" stroke="#D7FF3D" stroke-width="5" fill="none" stroke-linecap="round" stroke-dasharray="144.5" stroke-dashoffset="0"/></svg><b id="secs2">25</b></div></div>
+  <div class="card"><div class="q" id="rareQ"></div><div class="hint" style="margin-top:8px">The fewer players who say it, the more points you get. Keep guessing until the timer runs out.</div></div>
+  <div class="guesses" id="guesses"></div>
+  <div class="rareinput"><input id="rareIn" placeholder="Type your answer…" autocomplete="off" autocapitalize="off" spellcheck="false"><button class="btn cyan" id="rareGo">GO</button></div>
+  <div class="fact" id="rareOut"></div>
+  <div class="next" id="rareNext"><button class="btn" id="toResults">SEE MY RESULT</button></div>
+ </section>
+ <!-- results -->
+ <section class="screen" id="s-res">
+  <div class="top"><div class="brand">🦉 OWLISH</div><span class="pill" id="resNo">#1</span></div>
+  <div class="score" id="bigScore">0</div>
+  <div style="text-align:center;color:var(--muted);font-weight:700;letter-spacing:.2em;font-size:12px">OWLISH POINTS</div>
+  <div class="tiles" id="tiles"></div>
+  <div class="kpis"><div class="kpi"><b id="kStreak">1</b><span>STREAK 🔥</span></div><div class="kpi"><b id="kTime">0:00</b><span>TIME</span></div><div class="kpi"><b id="kRank">Top 20%</b><span>TODAY</span></div></div>
+  <div class="share" id="shareTxt"></div>
+  <div class="row">
+   <button class="btn cyan" id="shareBtn">SHARE RESULT</button>
+   <button class="btn ghost" id="chal">⚔️ Challenge a friend</button>
+   <button class="btn ghost" id="party">🎉 Play today's questions with friends</button>
+  </div>
+  <div class="cd">New Owlish in <b id="cd">--:--:--</b> · midnight UAE</div>
+  <div style="text-align:center;margin-top:10px"><a href="#" id="again" style="color:var(--muted);font-size:12px">Try another day's set (concept only)</a></div>
+ </section>
+</main>
+<div class="toast" id="toast"></div>
+<script>
+const $=s=>document.querySelector(s);
+const SETS=[
+ {qs:[
+  {cat:"GEOGRAPHY",col:"#5CE1FF",q:"What is the capital city of Australia?",o:["Sydney","Melbourne","Canberra","Perth"],a:2,f:"Canberra was chosen in 1908 as a compromise between rivals Sydney and Melbourne."},
+  {cat:"HISTORY",col:"#FFB86B",q:"Who was the first person to walk on the Moon?",o:["Buzz Aldrin","Yuri Gagarin","Neil Armstrong","Michael Collins"],a:2,f:"Neil Armstrong stepped onto the Moon on 20 July 1969. Buzz Aldrin followed about 20 minutes later."},
+  {cat:"SCIENCE",col:"#9B7BFF",q:"Which planet is known as the Red Planet?",o:["Venus","Mars","Jupiter","Mercury"],a:1,f:"Mars looks red because its surface is rich in iron oxide, the same thing as rust."},
+  {cat:"RIDDLE",col:"#FF5C93",q:"What has keys but can't open a single lock?",o:["A map","A piano","A diary","A car"],a:1,f:"A standard piano has 88 keys and not one of them opens a door."}],
+  rare:{q:"Name a country in Africa.",ph:"Type a country…",tip:"Rare picks: Eswatini, Djibouti, Comoros, São Tomé and Príncipe.",
+  list:{"egypt":30,"nigeria":12,"south africa":12,"morocco":9,"kenya":6,"ethiopia":4,"ghana":4,"algeria":3,"tunisia":2.5,"sudan":2.5,"libya":2,"somalia":1.5,"senegal":1.5,"tanzania":1.5,"uganda":1.2,"cameroon":1,"zimbabwe":1,"ivory coast":1,"cote d ivoire":1,"cote divoire":1,"madagascar":1,"rwanda":0.8,"congo":0.8,"democratic republic of the congo":0.6,"drc":0.6,"republic of the congo":0.3,"angola":0.6,"mali":0.6,"zambia":0.5,"mozambique":0.5,"namibia":0.5,"botswana":0.5,"niger":0.4,"chad":0.4,"burkina faso":0.4,"mauritania":0.3,"eritrea":0.3,"south sudan":0.3,"gabon":0.3,"guinea":0.3,"benin":0.3,"togo":0.3,"malawi":0.3,"sierra leone":0.3,"liberia":0.3,"mauritius":0.3,"seychelles":0.2,"gambia":0.2,"lesotho":0.15,"eswatini":0.1,"swaziland":0.15,"djibouti":0.15,"burundi":0.15,"guinea bissau":0.1,"equatorial guinea":0.1,"central african republic":0.1,"cape verde":0.1,"cabo verde":0.1,"comoros":0.05,"sao tome and principe":0.05,"sao tome":0.05}}},
+ {qs:[
+  {cat:"GEOGRAPHY",col:"#5CE1FF",q:"What is the largest hot desert in the world?",o:["Gobi","Arabian","Sahara","Kalahari"],a:2,f:"The Sahara covers about 9 million km², roughly the size of the United States."},
+  {cat:"HISTORY",col:"#FFB86B",q:"In which year did Burj Khalifa officially open?",o:["2008","2010","2012","2015"],a:1,f:"Burj Khalifa opened on 4 January 2010 at 828 metres, the tallest building in the world."},
+  {cat:"SCIENCE",col:"#9B7BFF",q:"How many bones are in the adult human body?",o:["186","206","226","256"],a:1,f:"Babies are born with around 300 bones; many fuse together as we grow, leaving 206."},
+  {cat:"GENERAL",col:"#D7FF3D",q:"How many sides does a hexagon have?",o:["5","6","7","8"],a:1,f:"Bees build hexagons because they fit together with no gaps and use the least wax."}],
+  rare:{q:"Name a moon in our solar system.",ph:"Type a moon…",tip:"Rare picks: Enceladus, Miranda, Proteus, Hyperion.",
+  list:{"the moon":30,"moon":30,"luna":3,"titan":12,"europa":10,"io":7,"ganymede":7,"phobos":5,"deimos":3,"callisto":3,"triton":2,"charon":2,"enceladus":1.5,"oberon":0.6,"titania":0.6,"mimas":0.6,"miranda":0.4,"rhea":0.4,"iapetus":0.4,"dione":0.3,"tethys":0.3,"ariel":0.3,"umbriel":0.2,"hyperion":0.2,"phoebe":0.2,"nereid":0.1,"proteus":0.1,"amalthea":0.1,"himalia":0.05,"pan":0.1,"atlas":0.1,"prometheus":0.1,"pandora":0.1,"janus":0.1,"epimetheus":0.05,"puck":0.05,"nix":0.1,"hydra":0.1,"kerberos":0.05,"styx":0.05,"dysnomia":0.05,"metis":0.05,"adrastea":0.05,"thebe":0.05}}},
+ {qs:[
+  {cat:"GEOGRAPHY",col:"#5CE1FF",q:"Which country has more natural lakes than any other?",o:["Russia","Canada","USA","Finland"],a:1,f:"Canada holds over half of the world's natural lakes, by most counts."},
+  {cat:"HISTORY",col:"#FFB86B",q:"The Great Pyramid of Giza was built for which pharaoh?",o:["Ramesses II","Tutankhamun","Khufu","Cleopatra"],a:2,f:"It was built for Khufu around 2560 BC and stayed the tallest man-made structure for over 3,800 years."},
+  {cat:"SCIENCE",col:"#9B7BFF",q:"Which gas do plants absorb from the air to make their food?",o:["Oxygen","Nitrogen","Carbon dioxide","Hydrogen"],a:2,f:"Plants take in carbon dioxide and release oxygen during photosynthesis."},
+  {cat:"RIDDLE",col:"#FF5C93",q:"What gets wetter the more it dries?",o:["A sponge","A towel","Rain","Soap"],a:1,f:"A towel soaks up water as it dries you."}],
+  rare:{q:"Name an element on the periodic table.",ph:"Type an element…",tip:"Rare picks: rhenium, praseodymium, hafnium, tennessine.",list:null}},
+ {qs:[
+  {cat:"GEOGRAPHY",col:"#5CE1FF",q:"Mount Everest sits on the border of Nepal and which other country?",o:["India","China","Bhutan","Pakistan"],a:1,f:"The border between Nepal and China (Tibet) runs right across Everest's summit."},
+  {cat:"HISTORY",col:"#FFB86B",q:"Which civilisation built Machu Picchu?",o:["Aztec","Maya","Inca","Olmec"],a:2,f:"The Inca built Machu Picchu in the 1400s, high in the Andes of Peru."},
+  {cat:"SCIENCE",col:"#9B7BFF",q:"What is the chemical symbol for gold?",o:["Go","Gd","Au","Ag"],a:2,f:"Au comes from aurum, the Latin word for gold. Ag is silver."},
+  {cat:"GENERAL",col:"#D7FF3D",q:"How many minutes are there in one day?",o:["1,140","1,240","1,440","1,640"],a:2,f:"24 hours × 60 minutes = 1,440 minutes."}],
+  rare:{q:"Name a bone in the human body.",ph:"Type a bone…",tip:"Rare picks: hyoid, stapes, pisiform, vomer.",
+  list:{"femur":22,"skull":12,"rib":9,"ribs":9,"tibia":6,"humerus":5,"fibula":4,"spine":4,"jaw":4,"jawbone":4,"pelvis":4,"radius":3,"ulna":3,"clavicle":3,"collarbone":3,"collar":3,"kneecap":2,"patella":2,"sternum":2,"scapula":2,"shoulder blade":2,"vertebra":2,"vertebrae":2,"mandible":1.5,"cranium":1.2,"coccyx":1,"tailbone":1,"tail":1,"phalanges":1,"phalanx":1,"metacarpals":0.6,"metacarpal":0.6,"metatarsals":0.6,"metatarsal":0.6,"carpals":0.5,"tarsals":0.5,"sacrum":0.5,"maxilla":0.4,"stapes":0.4,"stirrup":0.4,"incus":0.2,"anvil":0.2,"malleus":0.2,"hammer":0.2,"hyoid":0.15,"talus":0.3,"calcaneus":0.3,"heel":0.3,"scaphoid":0.2,"ilium":0.2,"ischium":0.1,"pubis":0.1,"atlas":0.2,"axis":0.1,"zygomatic":0.1,"cheekbone":0.3,"cheek":0.3,"occipital":0.1,"parietal":0.1,"temporal":0.1,"frontal":0.1,"sphenoid":0.05,"ethmoid":0.05,"nasal":0.1,"lacrimal":0.05,"vomer":0.05,"palatine":0.05,"lunate":0.05,"triquetrum":0.05,"pisiform":0.05,"trapezium":0.05,"trapezoid":0.05,"capitate":0.05,"hamate":0.05,"navicular":0.05,"cuboid":0.05,"cuneiform":0.05}}},
+ {qs:[
+  {cat:"GEOGRAPHY",col:"#5CE1FF",q:"What is the smallest country in the world by area?",o:["Monaco","Vatican City","San Marino","Malta"],a:1,f:"Vatican City is just 0.44 km², smaller than many city parks."},
+  {cat:"HISTORY",col:"#FFB86B",q:"Who painted the Mona Lisa?",o:["Michelangelo","Leonardo da Vinci","Raphael","Van Gogh"],a:1,f:"Leonardo da Vinci painted it in the early 1500s. It hangs in the Louvre in Paris."},
+  {cat:"SCIENCE",col:"#9B7BFF",q:"Roughly how fast does light travel?",o:["3,000 km/s","30,000 km/s","300,000 km/s","3,000,000 km/s"],a:2,f:"Light covers about 300,000 km every second, enough to circle Earth about 7.5 times."},
+  {cat:"RIDDLE",col:"#FF5C93",q:"I have cities but no houses, forests but no trees, and water but no fish. What am I?",o:["A globe","A map","A painting","A dream"],a:1,f:"A map shows all of it, without any of the real thing."}],
+  rare:{q:"Name a muscle in the human body.",ph:"Type a muscle…",tip:"Rare picks: sartorius, masseter, stapedius (the smallest muscle, in your ear).",list:"MUSCLES"}}
+];
+const ELEMENTS="hydrogen helium lithium beryllium boron carbon nitrogen oxygen fluorine neon sodium magnesium aluminium silicon phosphorus sulfur chlorine argon potassium calcium scandium titanium vanadium chromium manganese iron cobalt nickel copper zinc gallium germanium arsenic selenium bromine krypton rubidium strontium yttrium zirconium niobium molybdenum technetium ruthenium rhodium palladium silver cadmium indium tin antimony tellurium iodine xenon caesium barium lanthanum cerium praseodymium neodymium promethium samarium europium gadolinium terbium dysprosium holmium erbium thulium ytterbium lutetium hafnium tantalum tungsten rhenium osmium iridium platinum gold mercury thallium lead bismuth polonium astatine radon francium radium actinium thorium protactinium uranium neptunium plutonium americium curium berkelium californium einsteinium fermium mendelevium nobelium lawrencium rutherfordium dubnium seaborgium bohrium hassium meitnerium darmstadtium roentgenium copernicium nihonium flerovium moscovium livermorium tennessine oganesson".split(" ");
+const EL_COMMON={oxygen:20,hydrogen:15,carbon:12,gold:10,iron:8,helium:6,nitrogen:5,silver:4,copper:3,sodium:2.5,uranium:2,calcium:2,mercury:2,lead:2,neon:1.8,zinc:1.5,platinum:1.5,aluminium:1.5,chlorine:1.2,potassium:1.2,magnesium:1,lithium:1,tin:1,plutonium:0.8,titanium:0.8,silicon:0.7,sulfur:0.6,nickel:0.6,cobalt:0.5,radium:0.4,argon:0.4,iodine:0.4,fluorine:0.4,phosphorus:0.4,tungsten:0.3,chromium:0.3,radon:0.3,xenon:0.3,krypton:0.3,boron:0.2,arsenic:0.2,manganese:0.2,barium:0.15,beryllium:0.15,bromine:0.15,caesium:0.1,strontium:0.1,polonium:0.1,palladium:0.1};
+const ELIST={};ELEMENTS.forEach(e=>ELIST[e]=EL_COMMON[e]||0.05);ELIST.aluminum=ELIST.aluminium;ELIST.sulphur=ELIST.sulfur;ELIST.cesium=ELIST.caesium;
+// Rare round: estimated share of players who'd give each answer (concept seed). Points = rarer = more.
+const MUSCLES={"biceps":34,"bicep":34,"biceps brachii":34,"triceps":12,"tricep":12,"abs":10,"abdominals":10,"rectus abdominis":5,"six pack":10,"quads":7,"quadriceps":7,"quadricep":7,"heart":8,"cardiac muscle":8,"glutes":6,"gluteus maximus":5,"glute":6,"calf":4,"calves":4,"gastrocnemius":2,"hamstring":4,"hamstrings":4,"pecs":4,"pectorals":4,"pectoralis major":3,"chest":3,"deltoid":3,"deltoids":3,"delts":3,"shoulder":2,"traps":2,"trapezius":2,"lats":2,"latissimus dorsi":1.5,"diaphragm":1.5,"tongue":1.5,"forearm":1.2,"obliques":1.2,"oblique":1.2,"soleus":0.6,"sartorius":0.4,"masseter":0.4,"temporalis":0.3,"orbicularis oculi":0.2,"orbicularis oris":0.2,"rhomboid":0.6,"rhomboids":0.6,"serratus anterior":0.4,"serratus":0.4,"tibialis anterior":0.5,"psoas":0.5,"iliopsoas":0.3,"piriformis":0.3,"brachialis":0.3,"brachioradialis":0.3,"infraspinatus":0.2,"supraspinatus":0.2,"teres major":0.2,"teres minor":0.2,"rotator cuff":0.5,"stapedius":0.05,"platysma":0.1,"sternocleidomastoid":0.2,"buccinator":0.1,"zygomaticus":0.1,"frontalis":0.2,"levator scapulae":0.1,"pronator teres":0.1,"flexor carpi radialis":0.05,"adductor":0.6,"adductors":0.6,"abductor":0.3,"gracilis":0.1,"vastus lateralis":0.2,"vastus medialis":0.2,"rectus femoris":0.3,"popliteus":0.05,"peroneus longus":0.1,"tensor fasciae latae":0.1,"erector spinae":0.3,"transversus abdominis":0.2,"intercostals":0.3,"hip flexor":0.6,"hip flexors":0.6,"neck":0.5,"pelvic floor":0.3,"cremaster":0.05,"uvula":0.05,"anconeus":0.05,"coracobrachialis":0.05,"multifidus":0.1,"quadratus lumborum":0.1};
+function lev(a,b){const m=a.length,n=b.length,d=Array.from({length:m+1},(_,i)=>[i]);for(let j=1;j<=n;j++)d[0][j]=j;for(let i=1;i<=m;i++)for(let j=1;j<=n;j++)d[i][j]=Math.min(d[i-1][j]+1,d[i][j-1]+1,d[i-1][j-1]+(a[i-1]==b[j-1]?0:1));return d[m][n]}
+function matchIn(L,s){s=s.toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g,"").replace(/[^a-z ]/g," ").replace(/\s+/g," ").trim();if(s!=="the moon")s=s.replace(/^the /,"");s=s.replace(/ (muscles?|bones?)$/,"");if(!s)return null;if(L[s]!=null)return s;let best=null,bd=9;for(const k in L){const d=lev(s,k);const tol=k.length>7?2:k.length>3?1:0;if(d<=tol&&d<bd){bd=d;best=k}}return best}
+function rareList(){const r=SETS[S.set].rare;return r.list==="MUSCLES"?MUSCLES:r.list===null?ELIST:r.list}
+const S={i:0,res:[],start:0,rare:0,rareWord:"",timer:null,set:0};
+const today=new Date(new Date().toLocaleString("en-US",{timeZone:"Asia/Dubai"}));
+const dayKey=today.toISOString().slice(0,10);
+S.set=Math.floor(Date.UTC(today.getFullYear(),today.getMonth(),today.getDate())/864e5)%SETS.length;let Q=SETS[S.set].qs;
+$("#dateTop").textContent=today.toLocaleDateString("en-GB",{day:"numeric",month:"short"});
+const store=JSON.parse(localStorage.getItem("owlish")||'{"streak":0,"last":null}');
+$("#streakTop").textContent=store.streak;
+function show(id){document.querySelectorAll(".screen").forEach(s=>s.classList.remove("on"));$(id).classList.add("on")}
+function prog(el,cur){el.innerHTML="";for(let k=0;k<5;k++){const i=document.createElement("i");if(k<S.res.length)i.className=S.res[k]?"r":"w";else if(k==cur)i.className="cur";el.appendChild(i)}}
+function toast(t){const e=$("#toast");e.textContent=t;e.classList.add("on");setTimeout(()=>e.classList.remove("on"),1600)}
+function buzz(p){try{navigator.vibrate&&navigator.vibrate(p)}catch(e){}}
+function burst(x,y,color){for(let k=0;k<22;k++){const p=document.createElement("div");p.className="burst";const s=4+Math.random()*6;p.style.cssText=`left:${x}px;top:${y}px;width:${s}px;height:${s}px;border-radius:50%;background:${color};box-shadow:0 0 10px ${color}`;document.body.appendChild(p);const a=Math.random()*Math.PI*2,r=60+Math.random()*90;p.animate([{transform:"translate(0,0)",opacity:1},{transform:`translate(${Math.cos(a)*r}px,${Math.sin(a)*r}px)`,opacity:0}],{duration:700+Math.random()*300,easing:"cubic-bezier(.2,.8,.2,1)"}).onfinish=()=>p.remove()}}
+function ring(id,secsId,total,onEnd){clearInterval(S.timer);const c=$(id),L=144.5,t0=performance.now();S.timer=setInterval(()=>{const el=(performance.now()-t0)/1000,left=Math.max(0,total-el);c.style.strokeDashoffset=L*(1-left/total);$(secsId).textContent=Math.ceil(left);c.style.stroke=left<4?"#FF5C93":"";if(left<=0){clearInterval(S.timer);onEnd()}},50)}
+function ask(){const q=Q[S.i];show("#s-q");$("#qn").textContent=`${S.i+1} / 5`;prog($("#prog"),S.i);$("#chip").textContent=q.cat;$("#chip").style.color=q.col;$("#chip").style.borderColor=q.col;$("#qtext").textContent=q.q;$("#fact").style.display="none";$("#nextWrap").style.display="none";const box=$("#opts");box.innerHTML="";q.o.forEach((t,k)=>{const b=document.createElement("button");b.className="opt";b.innerHTML=`<span>${t}</span><span></span>`;b.onclick=e=>answer(k,e);box.appendChild(b)});ring("#ringc","#secs",12,()=>answer(-1))}
+function answer(k,e){clearInterval(S.timer);const q=Q[S.i],btns=[...document.querySelectorAll(".opt")];if(btns[0].disabled)return;btns.forEach(b=>b.disabled=true);const ok=k===q.a;S.res.push(ok);btns.forEach((b,j)=>{if(j===q.a){b.classList.add("right");b.lastChild.textContent="✓"}else if(j===k){b.classList.add("wrong");b.lastChild.textContent="✕"}else b.classList.add("dim")});if(ok){const r=btns[k].getBoundingClientRect();burst(r.left+r.width/2,r.top+r.height/2,"#D7FF3D");buzz(30)}else buzz([60,40,60]);const f=$("#fact");f.innerHTML=`<div class="verdict" style="color:${ok?"#D7FF3D":"#FF5C93"}">${ok?"✓ Correct  +100":k<0?"⏱ Time's up":"✕ Not quite"}</div>${q.f}`;f.style.display="block";prog($("#prog"),-1);$("#nextWrap").style.display="block";$("#next").textContent=S.i<3?"NEXT":"TO THE FINALE ⭐"}
+$("#next").onclick=()=>{S.i++;if(S.i<4)ask();else rare()};
+function rare(){const R=SETS[S.set].rare;show("#s-rare");prog($("#prog2"),4);$("#rareQ").textContent=R.q;$("#rareIn").placeholder=R.ph;$("#guesses").innerHTML="";S.tried=[];S.rareDone=false;$("#rareOut").style.display="none";$("#rareNext").style.display="none";$("#rareIn").value="";$("#rareIn").disabled=false;$("#rareGo").disabled=false;setTimeout(()=>$("#rareIn").focus(),300);ring("#ringc2","#secs2",25,()=>rareEnd(null))}
+function rareAnswer(){if(S.rareDone)return;const inp=$("#rareIn"),raw=inp.value.trim();if(!raw)return;const m=matchIn(rareList(),raw);if(m){clearInterval(S.timer);rareEnd(m);return}
+ // not on the list: don't end the round, let them keep guessing
+ const key=raw.toLowerCase();if(!S.tried.includes(key)){S.tried.push(key);const c=document.createElement("span");c.textContent="✕ "+raw;$("#guesses").appendChild(c)}
+ inp.value="";inp.classList.remove("shake");void inp.offsetWidth;inp.classList.add("shake");buzz([40,30,40]);inp.focus()}
+function rareEnd(m){if(S.rareDone)return;S.rareDone=true;clearInterval(S.timer);const R=SETS[S.set].rare,L=rareList();$("#rareIn").disabled=true;$("#rareGo").disabled=true;const out=$("#rareOut");let pts=0,html;
+ if(m){const pct=L[m];pts=Math.max(5,Math.min(100,Math.round(100-Math.log10(pct*10+1)*40)));S.res.push(true);S.rareWord=m;html=`<div class="verdict" style="color:#D7FF3D">⭐ ${m.replace(/\b\w/g,c=>c.toUpperCase())}: ${pts} points</div>About <b>${pct<1?pct.toFixed(pct<0.1?2:1):Math.round(pct)}%</b> of players are expected to say that.<div class="meter"><i id="mfill"></i></div><div class="hint">${pts>=80?"Owlish! Hardly anyone knows that one 🦉":pts>=50?"Nice, a deep cut.":"A popular answer. Go rarer tomorrow."}</div>`;burst(innerWidth/2,innerHeight/2,"#5CE1FF");buzz(40)}
+ else{S.res.push(false);html=`<div class="verdict" style="color:#FF5C93">⏱ Time's up</div>${R.tip}`}
+ S.rare=pts;out.innerHTML=html;out.style.display="block";prog($("#prog2"),-1);$("#rareNext").style.display="block";setTimeout(()=>{const f=$("#mfill");if(f)f.style.width=pts+"%"},60)}
+
+$("#rareGo").onclick=()=>rareAnswer(false);$("#rareIn").addEventListener("keydown",e=>{if(e.key==="Enter")rareAnswer(false)});
+$("#toResults").onclick=results;
+function results(){show("#s-res");const right=S.res.slice(0,4).filter(Boolean).length,total=right*100+S.rare,secs=Math.round((performance.now()-S.start)/1000);
+ if(store.last!==dayKey){const y=new Date(today);y.setDate(y.getDate()-1);store.streak=(store.last===y.toISOString().slice(0,10))?store.streak+1:1;store.last=dayKey;localStorage.setItem("owlish",JSON.stringify(store))}
+ let n=0;const el=$("#bigScore"),t0=performance.now();(function tick(){const p=Math.min(1,(performance.now()-t0)/900);el.textContent=Math.round(total*p);if(p<1)requestAnimationFrame(tick)})();
+ const tiles=$("#tiles");tiles.innerHTML="";S.res.slice(0,4).forEach((r,k)=>{const d=document.createElement("div");d.className="tile "+(r?"r":"w");d.textContent=r?"✓":"✕";d.style.animationDelay=k*.08+"s";tiles.appendChild(d)});const s=document.createElement("div");s.className="tile s";s.textContent="⭐"+S.rare;s.style.animationDelay=".32s";tiles.appendChild(s);
+ $("#kStreak").textContent=store.streak;$("#kTime").textContent=`${Math.floor(secs/60)}:${String(secs%60).padStart(2,"0")}`;$("#kRank").textContent=total>=420?"Top 5%":total>=350?"Top 12%":total>=250?"Top 35%":"Top 60%";
+ const line=`🦉 Owlish #1  ${S.res.slice(0,4).map(r=>r?"✓":"✕").join("")} ⭐${S.rare}  🔥${store.streak}\n${total} pts · can you beat me?\n${location.href.split("#")[0]}`;$("#shareTxt").textContent=line;S.line=line;
+ setTimeout(()=>burst(innerWidth/2,innerHeight*.25,"#9B7BFF"),200);
+}
+$("#shareBtn").onclick=async()=>{try{if(navigator.share){await navigator.share({text:S.line});return}}catch(e){return}navigator.clipboard.writeText(S.line).then(()=>toast("Copied! Paste it in WhatsApp"))};
+$("#chal").onclick=()=>{const t=`⚔️ I scored ${$("#bigScore").textContent} on today's Owlish. Beat me: ${location.href.split("#")[0]}`;navigator.share?navigator.share({text:t}).catch(()=>{}):navigator.clipboard.writeText(t).then(()=>toast("Challenge link copied"))};
+$("#party").onclick=()=>toast("Party rooms come in the full version 🎉");
+$("#again").onclick=e=>{e.preventDefault();S.set=(S.set+1)%SETS.length;Q=SETS[S.set].qs;S.i=0;S.res=[];S.rare=0;S.start=performance.now();ask()};
+$("#play").onclick=()=>{S.start=performance.now();ask()};
+setInterval(()=>{const n=new Date(new Date().toLocaleString("en-US",{timeZone:"Asia/Dubai"})),m=new Date(n);m.setHours(24,0,0,0);const d=Math.max(0,m-n)/1000;$("#cd").textContent=[d/3600,d%3600/60,d%60].map(v=>String(Math.floor(v)).padStart(2,"0")).join(":")},1000);
+// starfield
+const cv=$("#sky"),cx=cv.getContext("2d");let W,H,stars=[];function rs(){W=cv.width=innerWidth*devicePixelRatio;H=cv.height=innerHeight*devicePixelRatio;stars=Array.from({length:90},()=>({x:Math.random()*W,y:Math.random()*H*.8,r:Math.random()*1.6+.3,t:Math.random()*6}))}rs();addEventListener("resize",rs);
+(function draw(ts){cx.clearRect(0,0,W,H);for(const s of stars){const a=.35+.35*Math.sin(ts/900+s.t);cx.fillStyle=`rgba(${s.t>3?"92,225,255":"244,242,255"},${a})`;cx.beginPath();cx.arc(s.x,s.y,s.r*devicePixelRatio,0,7);cx.fill()}requestAnimationFrame(draw)})(0);
+</script>
+</body>
+</html>
