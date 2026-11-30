@@ -589,3 +589,27 @@ a:hover .k-roll>span,.k-roll:hover>span{transform:translateY(-50%)}
 @media (min-width:900px){.k-story__media{width:100%;max-width:600px;justify-self:end}}
 .k-acc__float{max-width:600px}
 .th__ph img[src$="therasuit-detail.webp"]{max-width:600px}
+
+/* r3: about hero: director photo at 7/12 width beside the text (no full bleed) */
+@media (min-width:900px){
+  .ah{background:#fff;display:grid;grid-template-columns:7fr 5fr;gap:clamp(32px,4vw,64px);align-items:center;max-width:var(--max);margin-inline:auto;padding:clamp(28px,4vw,56px) var(--pad) 0}
+  .ah__ph{height:auto;min-height:0;max-height:none;aspect-ratio:4/3;border-radius:4px}
+  .ah__ph::after{display:none}
+  .ah__ph img{object-position:40% 50%}
+  .ah__txt{position:static;width:auto;padding:0}
+}
+
+/* r3: header safety: the brand never runs under the language/call buttons */
+.brand{min-width:0}
+.brand>span{min-width:0}
+.brand b{overflow:hidden;text-overflow:ellipsis}
+
+/* r3: phone hero (EN+AR): horse and cages fill the frame, CTA inside the first 844px */
+@media (max-width:699px){
+  .k-kb__media{height:46svh;min-height:250px;max-height:400px}
+  .k-kb__img{object-position:65% 55%;transform-origin:65% 55%}
+  .hero__h1{padding-top:22px}
+  [dir=rtl] .hero__h1{padding-top:22px}
+  .k-kb h1{font-size:clamp(2.2rem,9.4vw,3rem)}
+  .k-kb__sub{margin-bottom:16px}
+}

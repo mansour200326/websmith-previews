@@ -9,7 +9,7 @@
 <script>document.documentElement.classList.add('k-js')</script>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,500;0,600;1,500&family=Figtree:wght@400;500;600&display=swap" rel="stylesheet">
-<link rel="preload" as="image" href="img/villa-sign.webp" fetchpriority="high">
+<link rel="preload" as="image" href="img/gym.webp" fetchpriority="high">
 <link rel="stylesheet" href="site.css">
 </head>
 <body>
@@ -39,18 +39,21 @@
 
 <main id="main">
 
-<!-- HERO · type-led: the name, then the address set huge as the main graphic; the clinic's own street photo (408px source, shown <=420px) -->
+<!-- HERO · name left, the clinic's own gym photo as a full-height panel bleeding off the right edge, the street sign (408px source, shown <=250px) pinned over its corner, the address set huge underneath -->
 <section class="hero" aria-labelledby="h-name">
   <div class="hero__top">
     <h1 id="h-name"><span class="m"><span class="w" style="--i:0">Shirley – St Albans</span></span><span class="m"><span class="w" style="--i:1">Physiotherapy</span></span></h1>
-    <p class="hero__lead f" style="--i:1">A community physio clinic in the grey villa on Hills Road. ACC accredited, no doctor's referral needed, and same-day appointments are usually available.</p>
+    <p class="hero__lead f" style="--i:1">ACC accredited. No referral needed.<span class="hero__more"> Same-day appointments are usually available, in the grey villa on Hills Road.</span></p>
     <div class="hero__act f" style="--i:2">
       <a class="btn" data-k-magnetic href="tel:+6433859962"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>Book on 03 385 9962</a>
       <a class="tlink" href="#fees"><span class="k-link k-link--under">Fees &amp; ACC</span> <span class="k-arrow" aria-hidden="true">→</span></a>
     </div>
   </div>
-  <!-- Clinic's own photo from shirleyphysiochristchurch.co.nz (Location page). -->
-  <figure class="hero__photo"><div class="hero__ph"><img src="img/villa-sign.webp" width="1350" height="1800" alt="The clinic from the street: the 133 Physiotherapy Clinic sign, the Spinal Physio sign and the grey villa with its red door and ramp" fetchpriority="high"></div><figcaption class="f" style="--i:4">The sign out the front, 133 Hills Road</figcaption></figure>
+  <!-- Clinic's own photos from shirleyphysiochristchurch.co.nz (Facilities + Location pages). -->
+  <div class="hero__photo">
+    <div class="hero__ph"><img src="img/gym.webp" width="2400" height="1800" alt="The on-site gym: cable machine, weights bench, mini-tramp and exercycle by the window" fetchpriority="high"></div>
+    <figure class="hero__inset f" style="--i:5"><img src="img/villa-sign.webp" width="1350" height="1800" alt="The 133 Physiotherapy Clinic sign out the front of the grey villa"><figcaption>The sign out the front.<br>Gym and cubicles inside.</figcaption></figure>
+  </div>
   <p class="hero__addr"><span class="m"><span class="w" style="--i:2">133</span></span> <span class="m"><span class="w" style="--i:3">Hills Road</span></span></p>
   <p class="hero__meta f" style="--i:5"><span>Shirley, Christchurch 8013</span><span>Mon–Fri, 8am ’til late</span><span>Off-street parking, ramp to the door</span><a class="tlink hero__dir" href="#find"><span class="k-link k-link--under">Find us</span> <span class="k-arrow" aria-hidden="true">↓</span></a></p>
 </section>
@@ -128,8 +131,8 @@
       <div class="mck__sticky">
         <h2 id="h-mck" class="h2" data-reveal="lines">Backs and necks, the McKenzie way</h2>
         <p class="lead" data-reveal data-reveal-delay="150" style="margin-top:22px">The McKenzie Method was developed right here in New Zealand by Robin McKenzie and is used by therapists all over the world. It gets you involved in your own recovery, so you know what to do if the pain comes back.</p>
-        <div data-reveal="clip" class="mck__photo" style="margin-top:34px"><img src="img/gym.webp" width="2400" height="1800" alt="The on-site gym: weights bench, cable machine, mini-tramp and exercycle by the window" loading="lazy"></div>
-        <p class="mck__cap">The on-site gym, where your exercises carry on.</p>
+        <div data-reveal="clip" class="mck__photo" style="margin-top:34px"><img src="img/gym-kit.jpg" width="860" height="1060" alt="Swiss balls, foam rollers and a mini-tramp in the gym, a hand on the cable machine bar" loading="lazy"></div>
+        <p class="mck__cap">Swiss balls, rollers and the cable machine: where your exercises carry on.</p>
         <p style="margin-top:22px"><a class="tlink" href="services.html#backs"><span class="k-link k-link--under">More on spinal treatment</span> <span class="k-arrow" aria-hidden="true">→</span></a></p>
       </div>
       <ol class="steps" data-reveal-stagger="120">
@@ -150,7 +153,7 @@
   <div class="house__pair">
     <figure class="house__a"><div class="ph k-zoom" data-reveal="clip"><img src="img/cubicles.webp" width="2400" height="1800" alt="Private treatment cubicles with patterned curtains, a plinth, and the electrotherapy units on a trolley" loading="lazy"></div><figcaption><b>01</b>Private treatment cubicles, with the ultrasound, interferential and TENS units on the trolley.</figcaption></figure>
     <div class="house__b">
-      <figure><div class="ph k-zoom" data-reveal="clip"><img src="img/gym-rehab.webp" width="2000" height="1500" alt="A patient on the pulldown machine in the clinic gym, with Swiss balls and foam rollers behind" loading="lazy"></div><figcaption><b>02</b>Rehab in the gym, on a programme your physio writes for you.</figcaption></figure>
+      <p class="house__q" data-reveal="lines">“Not just massage”: most visits end with exercises, here or at home.</p>
       <div class="house__kit">
         <h3 data-reveal>In the gym</h3>
         <ul data-reveal-stagger="50">
@@ -170,14 +173,7 @@
 
 <!-- FEES -->
 <section class="sec cond" id="fees" aria-labelledby="h-fees">
-  <div class="wrap fees">
-    <div>
-      <h2 id="h-fees" class="h2" data-reveal="lines">Fees &amp; ACC</h2>
-      <div class="fees__note" data-reveal data-reveal-delay="150">
-        <p>If you were hurt in an accident and can tell us when, where and how, we can lodge an ACC claim for you, or use the claim number from your GP or the hospital. ACC then pays most of the cost and you pay a surcharge per visit.</p>
-        <p>Wear and tear, arthritis or a condition you were born with isn't covered by ACC, so it's a private consultation. With health insurance you may be able to claim some or all of it back; ask us for a receipt.</p>
-      </div>
-    </div>
+  <div class="wrap fees fees--rev">
     <div data-reveal>
       <table class="ftable">
         <caption>ACC approved claims, surcharge per visit</caption>
@@ -194,14 +190,21 @@
       </table>
       <p class="fees__note">Payment at the end of each visit. Cash and Eftpos only; we can't take credit cards.</p>
     </div>
+    <div>
+      <h2 id="h-fees" class="h2" data-reveal="lines">Fees &amp; ACC</h2>
+      <div class="fees__note" data-reveal data-reveal-delay="150">
+        <p>If you were hurt in an accident and can tell us when, where and how, we can lodge an ACC claim for you, or use the claim number from your GP or the hospital. ACC then pays most of the cost and you pay a surcharge per visit.</p>
+        <p>Wear and tear, arthritis or a condition you were born with isn't covered by ACC, so it's a private consultation. With health insurance you may be able to claim some or all of it back; ask us for a receipt.</p>
+      </div>
+    </div>
   </div>
 </section>
 
 <!-- FAQ -->
 <section class="sec wrap" aria-labelledby="h-faq">
-  <div class="faq">
-    <h2 id="h-faq" class="h2" data-reveal="lines">Before you come in</h2>
-    <div data-reveal>
+  <div class="faq faq--wide">
+    <div class="faq__head"><h2 id="h-faq" class="h2" data-reveal="lines">Before you come in</h2><p data-reveal>Bring any x-ray reports, wear something comfortable, and allow 40 minutes the first time.</p></div>
+    <div class="faq__cols" data-reveal>
       <details open><summary>Can physiotherapy help me?</summary><p>Yes. Physio can help you recover faster than ignoring it and hoping it will “come right” on its own. It's not just massage: your physio has a wide range of treatments and tailors them to you.</p></details>
       <details><summary>How long will my treatments take?</summary><p>The first consultation takes about 40 minutes. Follow-ups take between 20 and 30 minutes.</p></details>
       <details><summary>What do I need to bring?</summary><p>Any paperwork from your doctor, specialist or the hospital, including copies of x-ray reports. You're welcome to bring a support person to any appointment.</p></details>

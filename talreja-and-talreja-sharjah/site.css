@@ -363,3 +363,69 @@ a{color:inherit}
 .contact__tel{min-height:44px}
 .ftr li a{min-height:32px;display:inline-flex;align-items:center}
 .brand b{white-space:nowrap}
+
+/* ===== r3: hero wordmark, rule, motion, micro ===== */
+/* Mobile: Talreja / & / Talreja, each name line ~310px wide on a 390 phone */
+@media (max-width:899px){
+  html:not([dir=rtl]) .hero__name{font-size:min(31vw,9rem);line-height:.86;margin-left:-.05em}
+  html:not([dir=rtl]) .hero__name .m{padding-bottom:.24em;margin-bottom:-.24em}
+  html:not([dir=rtl]) .hero__name .m:last-child{margin-bottom:-.04em}
+  html:not([dir=rtl]) .hero__name .m--amp{font-size:.6em;line-height:.9;text-align:end;width:4.18em;margin:-.36em 0 -.46em;position:relative;z-index:1}
+}
+@media (min-width:900px){.hero__name .m+.m{margin-inline-start:.06em}}
+.hero__name .w.amp{font-style:italic;font-weight:400;color:var(--or)}
+
+/* double rule drawn as two lines */
+.hero__rule{border:0;height:7px;position:relative}
+.hero__rule::before,.hero__rule::after{content:"";position:absolute;left:0;right:0;height:1.5px;background:var(--ink);transform-origin:left}
+.hero__rule::before{top:0}.hero__rule::after{bottom:0}
+[dir=rtl] .hero__rule::before,[dir=rtl] .hero__rule::after{transform-origin:right}
+.k-js .hero__rule{transform:none;animation:none}
+.k-js .hero__rule::before{transform:scaleX(0);animation:t-rise 1.3s var(--k-ease) .42s forwards}
+.k-js .hero__rule::after{transform:scaleX(0);animation:t-rise 1.3s var(--k-ease) .58s forwards}
+
+/* ampersand swings in after the names */
+.k-js .hero__name .w.amp{transform:translateY(40%) rotate(-28deg) scale(.5);opacity:0;transform-origin:50% 70%;animation:t-rise 1.25s cubic-bezier(.34,1.45,.5,1) .5s forwards}
+
+/* partner photos: clip wipe plus a slow settle from 1.18 to 1, colour on hover */
+.k-js .hero .pals__ph img{transform:scale(1.18);animation:t-settle 2.2s var(--k-ease) forwards;animation-delay:calc(.55s + var(--i,0)*.12s)}
+.pals__ph img{transition:filter .6s var(--k-ease)}
+@media (hover:hover){.pals__ph:hover img{filter:grayscale(0)}}
+
+/* magnetic Call button: label and icon trail the button a little */
+.btn--mag svg,.btn--mag .btn__t{transition:transform .5s var(--k-mi-ease)}
+.btn--mag.is-mag svg{transform:translate3d(var(--mx,0),var(--my,0),0)}
+.btn--mag.is-mag .btn__t{transform:translate3d(calc(var(--mx,0) * .5),calc(var(--my,0) * .5),0)}
+
+/* What we do: arrow nudge on the row */
+.idx__t .k-arrow{transition:transform .5s var(--k-mi-ease),color .3s}
+.idx__row:hover .idx__t .k-arrow,.idx__row:focus-visible .idx__t .k-arrow{transform:translateX(12px);color:var(--or-d)}
+[dir=rtl] .idx__row:hover .idx__t .k-arrow,[dir=rtl] .idx__row:focus-visible .idx__t .k-arrow{transform:scaleX(-1) translateX(12px)}
+.idx__row .idx__t>span:first-child,.idx__row .idx__tt{transition:transform .5s var(--k-mi-ease)}
+.idx__row:hover .idx__tt{transform:translateX(6px)}
+[dir=rtl] .idx__row:hover .idx__tt{transform:translateX(-6px)}
+
+/* Services: index hero */
+.svh{display:grid;gap:30px}
+.svh__rule{height:7px;border-top:1.5px solid var(--ink);border-bottom:1.5px solid var(--ink);margin-top:clamp(16px,2vw,28px)}
+.svh__list{list-style:none;margin:0;padding:0;border-top:1px solid var(--ink);counter-reset:none}
+.svh__list a{display:grid;grid-template-columns:2.6rem 1fr auto;align-items:baseline;gap:12px;padding:14px 0;min-height:48px;border-bottom:1px solid var(--line);text-decoration:none;font:600 clamp(1.15rem,1.7vw,1.5rem)/1.15 var(--serif);letter-spacing:-.015em;position:relative}
+.svh__list a::after{content:"";position:absolute;left:0;bottom:-1px;height:1px;width:100%;background:var(--ink);transform:scaleX(0);transform-origin:left;transition:transform .7s var(--k-ease)}
+.svh__list a:hover::after,.svh__list a:focus-visible::after{transform:scaleX(1)}
+.svh__list .n{font:500 .85rem/1 var(--sans);color:var(--or-d);font-variant-numeric:tabular-nums;letter-spacing:0}
+.svh__list .k-arrow{font:400 1rem/1 var(--sans);color:var(--mute)}
+.svh__list a:hover .k-arrow{transform:translateX(10px);color:var(--or-d)}
+@media (min-width:900px){
+  .svh{grid-template-columns:minmax(0,1fr) minmax(0,.9fr);gap:clamp(40px,6vw,96px);align-items:start}
+  .svh__list{margin-top:.6rem}
+}
+
+/* About: photos sit level with the top of the h1 */
+@media (min-width:900px){.phead--split .about__pals{align-self:start;margin-top:.55rem}}
+
+@media (prefers-reduced-motion:reduce){
+  .k-js .hero__rule::before,.k-js .hero__rule::after,.k-js .hero__name .w.amp,.k-js .hero .pals__ph img{animation:none;transform:none;opacity:1}
+  .btn--mag svg,.btn--mag .btn__t,.idx__t .k-arrow,.idx__tt{transition:none}
+}
+.idx__t{padding-inline-end:14px}
+.hero .k-btn:hover,.hero .k-btn:focus-visible{color:#fff}

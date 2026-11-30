@@ -1040,3 +1040,27 @@ html[lang=ar] .hero__mark small{font-family:var(--k-body)}
   .pg--split .pg__main{display:flex;flex-direction:column;justify-content:space-between;gap:40px;padding-bottom:34px}
   .pg--split .pg__t{font-size:clamp(3.6rem,7.6vw,8rem)}
 }
+
+/* r3: heroes sized to their content, no dead space */
+@media (min-width:900px){
+  .hero__grid{align-items:start}
+  .hero__text{align-self:start;justify-content:flex-start;padding-bottom:0}
+  .hero__acts{margin-top:32px;padding-top:0}
+  .hero__hours{margin-top:18px}
+  .pg--split{align-items:stretch;padding-bottom:clamp(20px,3vw,40px)}
+  .pg--split .pg__main{align-self:start;display:block;padding-bottom:0}
+  .pg--split .pg__lead{margin-top:40px}
+  .pg--split .pg__photo{display:flex;flex-direction:column}
+  .pg--split .pg__ph{position:relative;flex:1 1 0;min-height:340px;max-height:none;aspect-ratio:auto}
+  .pg--split .pg__ph img{position:absolute;inset:0}
+  .words__side{position:sticky;top:120px;align-self:start}
+  .founder__ph{align-self:start}
+}
+.people__n,#people-h{letter-spacing:-.025em}
+[lang=ar] .people__n,[lang=ar] #people-h{letter-spacing:0}
+@media (min-width:900px){
+  .hero__grid{align-items:stretch}
+  .hero__photo{aspect-ratio:auto!important;min-height:300px}
+  .hero__photo img{position:absolute;inset:0;object-position:50% 68%}
+  .hero__lead{font-size:clamp(1.15rem,1.55vw,1.4rem)}
+}

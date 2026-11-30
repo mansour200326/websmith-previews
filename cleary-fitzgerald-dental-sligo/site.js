@@ -513,3 +513,20 @@
     });
   }
 })();
+
+/* round 3: the logo "+" turns as you scroll (and a quarter-turn on hover of the name) */
+(function(){
+  var p=document.querySelector('[data-k-plus]'); if(!p) return;
+  if(matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  var hov=0,tick=false;
+  function set(){tick=false;p.style.setProperty('--r',(Math.min(scrollY,600)*0.15+hov)+'deg')}
+  setTimeout(function(){p.classList.add('is-live');set()},1500);
+  addEventListener('scroll',function(){if(!tick){tick=true;requestAnimationFrame(set)}},{passive:true});
+  var h=p.closest('.hgrid');
+  if(h&&matchMedia('(hover:hover)').matches){
+    h.querySelectorAll('.hn1,.hn2,[data-k-plus]').forEach(function(el){
+      el.addEventListener('pointerenter',function(){hov=90;set()});
+      el.addEventListener('pointerleave',function(){hov=0;set()});
+    });
+  }
+})();
