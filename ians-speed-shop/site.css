@@ -270,9 +270,11 @@ figcaption b,.cap b{color:var(--white);font-weight:600}
 .hours tr:not(.is-today) td{color:#c9c9cc}
 .visit__acts{display:flex;flex-wrap:wrap;gap:12px 24px;align-items:center}
 .visit__mail{display:block;margin-top:22px;color:#d9d9dc}
-.map{position:relative;overflow:hidden;aspect-ratio:1/1;background:#1b1b1c}
+.map{position:relative;overflow:hidden;aspect-ratio:4/3;background:#1b1b1c}
+.visit__in{align-items:center}
+@media (max-width:860px){.map{aspect-ratio:1/1}}
 .map img{width:100%;height:100%;object-fit:cover}
-.map__pin{position:absolute;left:46.3%;top:49.4%;transform:translate(-50%,-100%);display:flex;flex-direction:column;align-items:center;pointer-events:none}
+.map__pin{position:absolute;left:46.3%;top:49.2%;transform:translate(-50%,-100%);display:flex;flex-direction:column;align-items:center;pointer-events:none}
 .map__pin span{background:var(--red);color:#fff;font:800 1rem/1 var(--k-display);text-transform:uppercase;letter-spacing:.03em;padding:9px 12px;white-space:nowrap}
 .map__pin i{width:14px;height:14px;background:var(--red);transform:rotate(45deg);margin-top:-8px}
 .map__pin::after{content:"";width:10px;height:10px;border-radius:50%;background:#fff;border:3px solid var(--red);margin-top:4px}

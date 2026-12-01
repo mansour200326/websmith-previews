@@ -71,7 +71,7 @@ a:hover .k-arrow{transform:translateX(5px)}
 .hero{position:relative;padding-top:clamp(14px,3vw,36px)}
 .hero__name{font:700 clamp(4.1rem,12.6vw,13.5rem)/.82 var(--k-display);letter-spacing:-.055em;position:relative;z-index:2;margin-inline-start:-.04em}
 .hero__name .ln{display:block;overflow:hidden;padding-bottom:.05em}
-.hero__name .ln:nth-child(2){padding-inline-start:.9em}
+.hero__name .ln:nth-child(2){padding-inline-start:1.1em}
 :lang(ar) .hero__name{letter-spacing:0;line-height:1.08;font-size:clamp(3.6rem,13vw,12rem);font-weight:700}
 :lang(ar) .hero__name .ln:nth-child(2){padding-inline-start:0;font-size:.42em;color:var(--blue);font-weight:500}
 .hero__photo{position:relative;margin:18px 0 0}
@@ -319,3 +319,4 @@ a:hover .k-arrow{transform:translateX(5px)}
 :lang(ar) .hero__name .ln{padding-bottom:.22em;margin-bottom:-.12em}
 :lang(ar) .shero h1 .ln{padding-bottom:.2em;margin-bottom:-.1em}
 .foot__word span{white-space:nowrap;display:inline-block}
+.nw{white-space:nowrap}

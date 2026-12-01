@@ -280,7 +280,10 @@
     var esc=function(t){return t.replace(/&/g,'&amp;').replace(/</g,'&lt;')},parts=[];
     // multi-word inline elements (e.g. <mark>, <b>) are split per word too, then re-joined per line so they wrap naturally
     [].slice.call(el.childNodes).forEach(function(n,gi){
-      if(n.nodeType===3)n.textContent.split(/\s+/).forEach(function(w){if(w)parts.push({h:esc(w)})});
+      if(n.nodeType===3){var tx=n.textContent,tw=tx.split(/\s+/);
+        // punctuation glued to the previous element ("</mark>," / "</mark>،") stays glued, no stray space
+        if(parts.length&&tw[0]&&!/^\s/.test(tx)){var lp=parts[parts.length-1],gw=esc(tw.shift());lp.h+=gw;if(lp.g!==undefined)lp.t=gw}
+        tw.forEach(function(w){if(w)parts.push({h:esc(w)})})}
       else if(n.nodeType===1&&n.tagName!=='BR'){
         var ws=n.textContent.trim().split(/\s+/);
         if(n.children.length===0&&ws.length>1){var o=n.outerHTML,op=o.slice(0,o.indexOf('>')+1),cl='</'+n.tagName.toLowerCase()+'>';ws.forEach(function(w){parts.push({h:op+esc(w)+cl,g:gi,w:esc(w),op:op,cl:cl})})}
@@ -288,7 +291,7 @@
       }});
     el.innerHTML=parts.map(function(p){return'<span class="k-rv-w">'+p.h+'</span>'}).join(' ');
     var lines=[],top=null;[].forEach.call(el.children,function(w,i){var t=w.getBoundingClientRect().top;if(top===null||Math.abs(t-top)>2){lines.push([]);top=t}lines[lines.length-1].push(parts[i])});
-    lines=lines.map(function(l){var out=[];l.forEach(function(p,i){var q=l[i-1];if(q&&p.g!==undefined&&q.g===p.g){out[out.length-1]=out[out.length-1].slice(0,-p.cl.length)+' '+p.w+p.cl}else out.push(p.h)});return out});
+    lines=lines.map(function(l){var out=[];l.forEach(function(p,i){var q=l[i-1];if(q&&p.g!==undefined&&q.g===p.g){var o=out[out.length-1];o.ws.push(p.w);o.t=p.t||''}else out.push(p.g!==undefined?{op:p.op,cl:p.cl,ws:[p.w],t:p.t||''}:{h:p.h})});return out.map(function(o){return o.h!==undefined?o.h:o.op+o.ws.join(' ')+o.cl+o.t})});
     // screen readers get the text once from a visually hidden copy (aria-label isn't allowed on spans)
     el.innerHTML='<span style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap">'+esc(said)+'</span>'+lines.map(function(l,i){return'<span class="k-rv-line" aria-hidden="true"><span style="--l:'+i+'">'+l.join(' ')+'</span></span>'}).join('');
     el.classList.add('k-rv-ready');

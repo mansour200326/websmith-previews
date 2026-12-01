@@ -451,5 +451,5 @@ html:lang(ar) .hero h1{font-size:clamp(4rem,9.5vw,9.5rem)}
 .phero__txt{justify-content:flex-start}
 .ladder{margin-top:16px}
 .ahero__ph{height:min(60vh,clamp(240px,40vw,560px))}
-.ahero__ph img{object-position:50% 36%}
+.ahero__ph img{object-position:50% 22%}
 .fig--crop img{aspect-ratio:16/10;object-fit:cover;object-position:38% 50%}
