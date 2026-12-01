@@ -148,10 +148,21 @@ a{color:inherit}
 .work__head{display:grid;gap:18px;margin-bottom:clamp(28px,4vw,56px)}
 .work__head p{color:#C5CAE0;max-width:34em}
 @media (min-width:900px){.work__head{grid-template-columns:1fr 1fr;align-items:end}}
-.work__grid{display:grid;gap:clamp(10px,1.4vw,20px)}
+.work__grid{display:grid;gap:clamp(10px,1.4vw,20px);grid-template-columns:minmax(0,1fr)}
+.work figure{position:relative;overflow:hidden;background:var(--navy-2);min-width:0}
+.work figure img{width:100%;height:100%;object-fit:cover;transition:transform 1.2s var(--k-ease)}
+.work figure:hover img{transform:scale(1.04)}
 .work__a,.work__b{aspect-ratio:4/3}
-.work__c{aspect-ratio:16/9}
-@media (min-width:900px){.work__grid{grid-template-columns:7fr 5fr}.work__a{aspect-ratio:auto;min-height:520px}.work__b{aspect-ratio:auto}.work__c{grid-column:1/-1;aspect-ratio:3/1}}
+.work__c{aspect-ratio:16/10}
+@media (min-width:900px){
+  .work__grid{grid-template-columns:minmax(0,5fr) minmax(0,4fr) minmax(0,3fr);align-items:start}
+  .work__a,.work__b{aspect-ratio:auto;height:clamp(340px,34vw,500px)}
+  .work__c{aspect-ratio:auto;height:clamp(300px,28vw,420px);margin-top:clamp(40px,6vw,90px)}
+  .work figure img{position:absolute;inset:0}
+}
+.about-work .work__grid{grid-template-columns:minmax(0,1fr)}
+.about-work .work__c{margin-top:0;height:auto;aspect-ratio:16/9;max-width:760px}
+.about-work .work__c img{position:static}
 .work figcaption{position:absolute;left:0;bottom:0;right:0;display:flex;justify-content:space-between;gap:12px;padding:12px 14px;font:500 .76rem/1.4 var(--mono);background:linear-gradient(0deg,rgba(11,18,51,.88),rgba(11,18,51,0));padding-top:40px}
 .work figcaption b{font-weight:500;color:#fff}
 .work figcaption span{color:#C5CAE0}
@@ -263,19 +274,12 @@ a{color:inherit}
 }
 html:lang(ar) .wm{line-height:.78!important;letter-spacing:-.045em!important}
 .tb dd a{min-width:44px;justify-content:center}
-.work__grid{grid-template-columns:minmax(0,1fr)}
-.work__grid > figure{min-width:0}
-@media (min-width:900px){.work__grid{grid-template-columns:minmax(0,7fr) minmax(0,5fr)}}
-.work,.svc{overflow:clip}.work figure,.svc__fig{overflow:clip}
-@media (min-width:900px){
-  .work__a,.work__b{aspect-ratio:auto;min-height:0;height:clamp(320px,36vw,540px)}
-  .work__c{aspect-ratio:auto;height:clamp(240px,26vw,400px)}
-}
-@media (min-width:900px){
-  .work__grid{grid-template-columns:minmax(0,5fr) minmax(0,4fr) minmax(0,3fr);align-items:stretch}
-  .work__a,.work__b,.work__c{grid-column:auto;height:clamp(340px,34vw,500px);aspect-ratio:auto}
-  .work__c{margin-top:clamp(40px,6vw,90px);height:clamp(300px,28vw,420px)}
-  .work figure img{position:absolute;inset:0}
-}
-.about-work .work__grid{grid-template-columns:minmax(0,1fr)}
-.about-work .work__c{margin-top:0;height:auto;aspect-ratio:16/9;max-width:760px}
+.svc{overflow:clip}
+.work figcaption b{white-space:nowrap}.work__c img{object-position:12% 50%}
+.wm,.wm *{font-family:"Familjen Grotesk",system-ui,sans-serif}
+[dir=rtl] .hero__ticks > :nth-child(2) > span{text-align:left}
+[dir=rtl] .hero__cap,[dir=rtl] .dim__label,[dir=rtl] .work figcaption,[dir=rtl] .k-visit__credit,[dir=rtl] .tb dt,[dir=rtl] .svc__fig figcaption{font-family:"Readex Pro",system-ui,sans-serif;letter-spacing:0}
+[dir=rtl] .k-visit tr.is-today td:first-child::after{content:" · اليوم"}
+[dir=rtl] .proof__q blockquote[dir=ltr] p::before{content:"\201C"}
+[dir=rtl] .proof__q blockquote[dir=ltr] p::after{content:"\201D"}
+@media (max-width:640px){.hero__say{padding-bottom:28px}}

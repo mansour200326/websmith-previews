@@ -1,7 +1,7 @@
 /* Al Arbash Law Firm, concept by Websmith. Type-led, ruled grid, one marine-blue flood. */
 :root{
   --paper:#F9F9F7; --ink:#0C1720; --mute:#4A5661; --line:#D5D8DA; --rule:#0C1720;
-  --marine:#0A3A5E; --marine-dk:#072A45; --rust:#A3422A; --sea:#BFD3E2;
+  --marine:#7E1A16; --marine-dk:#5E120F; --rust:#B0441A; --sea:#F6D7C8; --orange:#F26A21;
   --k-bg:var(--paper); --k-ink:var(--ink); --k-mute:var(--mute); --k-line:var(--line);
   --k-accent:var(--marine); --k-on-accent:#fff; --k-ease:cubic-bezier(.16,1,.3,1);
   --serif:"Instrument Serif",Georgia,serif; --sans:"Instrument Sans",system-ui,sans-serif;
@@ -30,7 +30,8 @@ bdi,.ltr{direction:ltr;unicode-bidi:isolate}
 .hdr__row>.hdr__cell:nth-child(2){display:none}
 .hdr__cell{display:flex;align-items:center;padding:0 var(--pad);border-inline-start:1px solid var(--rule)}
 .hdr__cell:first-child{border-inline-start:0}
-.brand{display:flex;flex-direction:column;justify-content:center;text-decoration:none;line-height:1;gap:4px;min-height:64px}
+.brand{display:grid;grid-template-columns:auto auto;grid-template-rows:auto auto;column-gap:12px;row-gap:4px;align-content:center;text-decoration:none;line-height:1;min-height:64px}
+.brand img{grid-row:1/3;width:44px;height:44px;border-radius:50%;object-fit:cover;object-position:62% 60%;align-self:center}
 .brand b{font:400 1.55rem/1 var(--serif);letter-spacing:-.01em}
 .brand small{font:600 .8rem/1 var(--ar-display);color:var(--marine)}
 .nav{display:none;gap:clamp(16px,2.4vw,34px);font-size:.95rem}
@@ -86,7 +87,7 @@ bdi,.ltr{direction:ltr;unicode-bidi:isolate}
   .hero__ph{grid-column:10/13;grid-row:1/3;margin:calc(clamp(30px,4vw,56px) * -1) calc(var(--pad) * -1) 0 0;aspect-ratio:auto;min-height:100%;border-inline-start:1px solid var(--rule)}
   [dir=rtl] .hero__ph{margin:calc(clamp(30px,4vw,56px) * -1) 0 0 calc(var(--pad) * -1)}
   .hero__ph picture{position:absolute;inset:0}
-  .hero__cap{top:auto;bottom:0;inset-inline:0;max-width:none;padding:12px 16px;background:rgba(7,42,69,.88);text-shadow:none}
+  .hero__cap{top:auto;bottom:0;inset-inline:0;max-width:none;padding:12px 16px;background:rgba(94,18,15,.9);text-shadow:none}
   .hero__foot{grid-column:1/10;grid-row:2;grid-template-columns:1.25fr 1fr;margin:clamp(26px,3vw,40px) 0 0 calc(var(--pad) * -1)}
   [dir=rtl] .hero__foot{margin:clamp(26px,3vw,40px) calc(var(--pad) * -1) 0 0}
   .hero__foot>*{padding:28px var(--pad) 34px}
@@ -178,6 +179,8 @@ h2.h{font:400 clamp(2.6rem,6.4vw,5.6rem)/.95 var(--serif);letter-spacing:-.025em
 [lang=ar] .ppl .nm-ar{font:400 1.25rem/1.3 var(--serif)}
 .ppl .rl{font-size:1rem;color:#E4EDF4}
 .roll a{color:#fff}
+.roll{background:var(--marine)}
+.hist .k-story__media .k-story__prog{background:var(--orange)}
 @media (min-width:900px){.roll__grid{grid-template-columns:1fr 1fr;gap:80px;align-items:start}}
 
 /* abroad: a real number set large */

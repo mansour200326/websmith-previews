@@ -235,7 +235,7 @@ a:hover .k-roll>span{transform:translateY(-50%)}
 .amc tbody th{font-weight:500;color:var(--mute);width:34%}
 .amc td{font-weight:600}
 .amc .y{color:var(--blue-d)}
-.amc .n{color:#8a939c;font-weight:400}
+.amc .n{color:#5f6872;font-weight:400}
 .amc col.hi{background:#f3f7fd}
 .amc-wrap{overflow-x:auto}
 @media (max-width:640px){.amc{font-size:.92rem}.amc th,.amc td{padding:12px 8px}.amc tbody th{width:40%}}
@@ -280,7 +280,7 @@ a:hover .k-roll>span{transform:translateY(-50%)}
 .ft__ar{font:500 1.05rem/1.6 "Readex Pro",sans-serif;margin-top:10px;color:#dfe5ec}
 .ft h3{font:600 1.15rem/1 var(--display);color:#fff;letter-spacing:.02em;margin-bottom:14px}
 .ft ul{list-style:none;padding:0}
-.ft li a,.ft p a{display:inline-block;padding-block:6px;text-decoration:none}
+.ft li a,.ft p a{display:inline-block;padding-block:10px;text-decoration:none}
 .ft p{line-height:1.6}
 .ft__bot{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;border-top:1px solid rgba(255,255,255,.12);margin-top:56px;padding-top:22px;font-size:.86rem;color:#9ba7b4}
 @media (max-width:860px){.ft__top{grid-template-columns:1fr 1fr}.ft__top>div:first-child{grid-column:1/-1}}
@@ -335,3 +335,6 @@ a:hover .k-roll>span{transform:translateY(-50%)}
 [dir=rtl] .ltr{direction:ltr;unicode-bidi:isolate;display:inline-block}
 [dir=rtl] .story__big,[dir=rtl] .rev__score{font-family:var(--display)}
 @media (max-width:900px){[dir=rtl] .hero h1{font-size:clamp(1.8rem,7.4vw,2.6rem)}}
+
+.ft li a,.jump a{min-width:44px}
+[dir=rtl] .visit td+td{direction:ltr;text-align:left}
