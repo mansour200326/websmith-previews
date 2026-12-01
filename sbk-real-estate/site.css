@@ -37,7 +37,7 @@ a{color:inherit}
 .hd__tel{display:flex;align-items:center;gap:8px;text-decoration:none;font-weight:600;font-variant-numeric:tabular-nums;min-height:44px;min-width:44px;justify-content:center}
 .hd__tel svg{width:20px;height:20px;color:var(--red-dk)}
 .hd__tel .t{display:none}
-.hd__lang{display:grid;place-items:center;min-width:44px;min-height:44px;text-decoration:none;font-weight:600;border:1px solid var(--line);padding:0 12px;border-radius:2px}
+.hd__lang.k-lang{display:grid;font:600 .95rem/1 var(--body);border-radius:2px;place-items:center;min-width:44px;min-height:44px;text-decoration:none;font-weight:600;border:1px solid var(--line);padding:0 12px;border-radius:2px}
 .hd__lang:hover{border-color:var(--ink)}
 @media (min-width:980px){.hd__nav{display:flex}.hd__tel .t{display:inline}}
 .subnav{display:flex;gap:4px;overflow-x:auto;padding:0 var(--pad);border-bottom:1px solid var(--line);scrollbar-width:none;font-size:.92rem;background:#fff}
@@ -66,7 +66,7 @@ a{color:inherit}
 /* ---------- HOME HERO: a skyline of their own buildings ---------- */
 .hero{position:relative;padding:clamp(22px,4vw,56px) var(--pad) 0;max-width:1600px;margin:0 auto;display:grid;gap:clamp(22px,3vw,40px);min-height:calc(100svh - var(--hd));grid-template-rows:auto 1fr}
 .hero__top{display:grid;gap:18px;align-content:start}
-.hero h1{font:700 clamp(2.5rem,7.4vw,7.6rem)/.9 var(--display);letter-spacing:-.045em;max-width:12.5em}
+.hero h1{font:700 clamp(2.5rem,5.8vw,5.6rem)/.92 var(--display);letter-spacing:-.045em}
 .hero h1 .ln{display:block;overflow:hidden;padding-bottom:.06em}
 .hero h1 .ln>span{display:block}
 .hero h1 .ln:last-child{color:var(--mute)}
@@ -89,14 +89,14 @@ a{color:inherit}
 [dir=rtl] .door:hover i{transform:scaleX(-1) translateX(8px)}
 .door:hover b{color:var(--red-dk)}
 @media (min-width:1000px){
-  .hero{grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);grid-template-rows:1fr auto;column-gap:clamp(30px,4vw,70px);padding-bottom:0}
+  .hero{grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);grid-template-rows:1fr auto;column-gap:clamp(30px,4vw,70px);padding-bottom:0}
   .hero__top{grid-column:1;grid-row:1;align-self:center;padding-bottom:20px}
   .hero__doors{grid-column:1;grid-row:2;padding-bottom:clamp(24px,4vh,48px)}
   .sky{grid-column:2;grid-row:1/3;margin:0;padding:0;height:100%;min-height:0;align-self:stretch;grid-template-columns:repeat(4,1fr)}
   .sky figure{height:var(--h);min-height:0}
   .sky figure:nth-child(1){--h:74%}.sky figure:nth-child(2){--h:100%}.sky figure:nth-child(3){--h:62%}.sky figure:nth-child(4){--h:86%}
 }
-@media (min-width:1000px) and (max-height:760px){.hero h1{font-size:clamp(2.5rem,6vw,5.6rem)}}
+@media (min-width:1000px) and (max-height:760px){.hero h1{font-size:clamp(2.5rem,5vw,4.6rem)}}
 /* hero motion: lines rise from a mask, buildings open bottom-up one after another, then settle */
 @keyframes sbk-rise{to{transform:none}}
 @keyframes sbk-open{to{clip-path:inset(0 0 0 0)}}
@@ -349,3 +349,5 @@ a{color:inherit}
   .k-js .hero h1 .ln>span,.k-js .sky figure,.k-js .sky img,.k-js .hero .fade,.k-js .shero h1 .ln>span,.k-js .shero__ph,.k-js .shero__ph img,.k-js .ahero h1 .ln>span,.k-js .ahero__yr>span,.k-js .ahero__ph,.k-js .map__pin{animation:none!important;transform:none!important;clip-path:none!important;opacity:1!important}
   .btn::before,.door i,.more i,.toc a i{transition:none}
 }
+
+.ft .k-lang.ft__lang{display:inline-block;border:0;padding:6px 0;border-radius:0;font:inherit}

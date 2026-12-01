@@ -22,3 +22,5 @@
     var b=root.querySelector('.badge');if(b){b.hidden=false;b.classList.add(open?'is-open':'is-shut');b.querySelector('span').textContent=open?(b.dataset.open||'Open now'):(b.dataset.shut||'Closed now')}
   });
 })();
+// load the rest of the photos quietly after the page is up, so clip reveals never open on an empty box
+addEventListener('load',function(){setTimeout(function(){document.querySelectorAll('img[loading=lazy]').forEach(function(i){i.loading='eager'})},1200)});
