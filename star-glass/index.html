@@ -11,7 +11,7 @@
 <script>document.documentElement.classList.add('k-js')</script>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Familjen+Grotesk:wght@400;500;600;700&family=Work+Sans:wght@400;500;600&family=Readex+Pro:wght@500&display=swap">
-<link rel="preload" as="image" href="img/hero-partition.webp" fetchpriority="high">
+<link rel="preload" as="image" href="img/hero-glass.webp" fetchpriority="high">
 <link rel="stylesheet" href="kit.css">
 <link rel="stylesheet" href="site.css">
 </head>
@@ -32,8 +32,8 @@
 <section class="hero wrap" aria-labelledby="h1">
  <h1 class="hero__name" id="h1"><span class="ln"><span style="--i:0">Star</span></span><span class="ln"><span style="--i:1">Glass</span></span></h1>
  <figure class="hero__photo">
-  <img src="img/hero-partition.webp" width="2400" height="1800" fetchpriority="high" alt="A row of frameless glass office partitions with frosted bands and long steel pull handles along a carpeted corridor">
-  <figcaption class="hero__cap">Office partitions, frosted bands and pull handles. Photo from the Star Glass gallery.</figcaption>
+  <div class="hero__frame"><img src="img/hero-glass.webp" width="1600" height="1640" fetchpriority="high" alt="Close view of frameless glass office partitions: frosted bands across the glass and two long steel pull handles, one with a lock"></div>
+  <figcaption class="hero__cap">Office partitions with frosted bands and steel pull handles. Photo from the Star Glass gallery.</figcaption>
  </figure>
  <div class="hero__body">
   <p class="hero__lead hero__fade" style="--i:0">Glass and aluminium works in Abu Dhabi since 2003. <b>Office partitions, shower rooms, mirrors, back-painted, sandblasted and printed glass</b>, made to size at our place in M37, Musaffah.</p>
@@ -45,8 +45,9 @@
  <dl class="hero__meta hero__fade" style="--i:2">
   <div><dt>Workshop</dt><dd>Plot 152, Al Jazzeem 7 St, M37</dd></div>
   <div><dt>Landmark</dt><dd>Near the Irani Masjid, Musaffah</dd></div>
-  <div><dt>Open</dt><dd>Sat–Thu 7am–1pm, 3–5pm</dd></div>
   <div><dt>Email</dt><dd><a href="mailto:info@starglass.ae">info@starglass.ae</a></dd></div>
+  <div><dt>Phone</dt><dd><a href="tel:+971505326634">050 532 6634</a></dd></div>
+  <div class="wide"><dt>Open</dt><dd>Sat, Mon–Thu 7am–1pm &amp; 3–5pm · Fri 7am–12:30pm &amp; 3–5pm · Sun closed</dd></div>
  </dl>
 </section>
 
@@ -87,18 +88,18 @@
 
 <section class="sec wrap" aria-labelledby="feat-h">
  <div class="feat">
-  <figure class="feat__fig" data-reveal="clip"><img src="img/partition-frosted.webp" width="2000" height="1500" loading="lazy" alt="The corner of a glass meeting room with frosted bands, a long steel pull handle with a lock below it, on grey office carpet"></figure>
+  <figure class="feat__fig" data-reveal="clip"><img src="img/s-etched-shower.webp" width="1443" height="1800" loading="lazy" alt="A corner shower enclosure with a frosted mountain landscape etched across the glass panels and the door"></figure>
   <div class="feat__notes">
-   <h2 id="feat-h" class="h3" data-reveal="lines">Glass partitions for offices</h2>
-   <p data-reveal data-reveal-delay="100">Full-height clear glass, so the light from the windows reaches the corridor, with frosted bands at eye level for privacy. What you see in this meeting room:</p>
+   <h2 id="feat-h" class="h3" data-reveal="lines">Shower rooms, clear or etched</h2>
+   <p data-reveal data-reveal-delay="100">A shower enclosure is cut to the size of your opening, then finished the way you want it: plain clear glass, frosted for privacy, or etched with a pattern. What you see in this one:</p>
    <ul data-reveal-stagger>
-    <li data-reveal><span>01</span>Frameless glass panels, floor to ceiling</li>
-    <li data-reveal><span>02</span>Frosted bands, wide and narrow, at sitting and standing height</li>
-    <li data-reveal><span>03</span>A glass door with a long steel pull handle and a lock below it</li>
-    <li data-reveal><span>04</span>Clean corners: glass meets glass, no posts</li>
-       </ul>
-   <p class="cap" data-reveal>Photo from the Star Glass gallery.</p>
-   <p data-reveal><a class="tlink" href="services.html#partitions">Partitions in detail <span class="k-arrow" aria-hidden="true">→</span></a></p>
+    <li data-reveal><span>01</span>A corner enclosure, glass panels and door cut to the opening</li>
+    <li data-reveal><span>02</span>A landscape etched across every panel, deeper and lighter frosting</li>
+    <li data-reveal><span>03</span>Clear glass left above the pattern, so the window light comes in</li>
+    <li data-reveal><span>04</span>Steel hinges and a single pull handle on the door</li>
+   </ul>
+   <p class="cap" data-reveal>Photo from the starglass.ae gallery.</p>
+   <p data-reveal><a class="tlink" href="services.html#showers">Shower rooms in detail <span class="k-arrow" aria-hidden="true">→</span></a></p>
   </div>
  </div>
 </section>
@@ -110,7 +111,7 @@
   <p>A look at the finishes we work with, from the picture gallery on starglass.ae. Drag or swipe.</p>
  </div>
  <div class="k-drag__track" tabindex="0" role="region" aria-label="Finishes gallery, scroll sideways">
-  <figure class="k-drag__card"><div class="k-drag__fig"><img src="img/g-frosted-stripes.webp" alt="A long office corridor lined with clear glass walls carrying horizontal frosted stripes" loading="lazy" draggable="false"></div><figcaption class="k-drag__meta"><h3>Frosted stripes</h3><span>starglass.ae gallery</span></figcaption></figure>
+  <figure class="k-drag__card"><div class="k-drag__fig"><img src="img/s-shower.webp" alt="A clear frameless glass shower enclosure with a hinged door in a marble bathroom" loading="lazy" draggable="false"></div><figcaption class="k-drag__meta"><h3>Clear shower glass</h3><span>starglass.ae gallery</span></figcaption></figure>
   <figure class="k-drag__card"><div class="k-drag__fig"><img src="img/g-etched-doors.webp" alt="A pair of glass doors etched with tall flowers and leaves" loading="lazy" draggable="false"></div><figcaption class="k-drag__meta"><h3>Etched doors</h3><span>starglass.ae gallery</span></figcaption></figure>
   <figure class="k-drag__card"><div class="k-drag__fig"><img src="img/g-cubicles.webp" alt="A row of back-painted glass cubicle doors in pale blue, lime and pink" loading="lazy" draggable="false"></div><figcaption class="k-drag__meta"><h3>Back-painted cubicles</h3><span>starglass.ae gallery</span></figcaption></figure>
   <figure class="k-drag__card"><div class="k-drag__fig"><img src="img/g-etched-cabinet.webp" alt="Wooden cabinet doors fitted with glass panels sandblasted in a swirling pattern" loading="lazy" draggable="false"></div><figcaption class="k-drag__meta"><h3>Sandblasted cabinet glass</h3><span>starglass.ae gallery</span></figcaption></figure>
@@ -124,7 +125,7 @@
  <div class="wrap band__in">
   <div>
    <h2 id="band-h" class="h2" data-reveal="lines">Send us the size and the glass you want.</h2>
-   <p data-reveal data-reveal-delay="120" style="margin-top:18px">A photo of the space and rough measurements on WhatsApp is enough to start. Or call the office, Saturday to Friday.</p>
+   <p data-reveal data-reveal-delay="120" style="margin-top:18px">A photo of the space and rough measurements on WhatsApp is enough to start. Or call the office, Saturday to Friday, except Sunday.</p>
   </div>
   <div style="display:grid;gap:22px">
    <div class="band__acts" data-reveal>
@@ -154,13 +155,13 @@
    <p class="find__land">Near the Irani Masjid. P.O. Box 40119.</p>
    <table class="hours">
     <caption class="vh">Opening hours</caption>
-    <tr data-day="6"><td>Saturday</td><td>7am–1pm, 3–5pm</td></tr>
+    <tr data-day="6"><td>Saturday</td><td>7am–1pm &amp; 3–5pm</td></tr>
     <tr data-day="0"><td>Sunday</td><td>Closed</td></tr>
-    <tr data-day="1"><td>Monday</td><td>7am–1pm, 3–5pm</td></tr>
-    <tr data-day="2"><td>Tuesday</td><td>7am–1pm, 3–5pm</td></tr>
-    <tr data-day="3"><td>Wednesday</td><td>7am–1pm, 3–5pm</td></tr>
-    <tr data-day="4"><td>Thursday</td><td>7am–1pm, 3–5pm</td></tr>
-    <tr data-day="5"><td>Friday</td><td>7am–12:30pm, 3–5pm</td></tr>
+    <tr data-day="1"><td>Monday</td><td>7am–1pm &amp; 3–5pm</td></tr>
+    <tr data-day="2"><td>Tuesday</td><td>7am–1pm &amp; 3–5pm</td></tr>
+    <tr data-day="3"><td>Wednesday</td><td>7am–1pm &amp; 3–5pm</td></tr>
+    <tr data-day="4"><td>Thursday</td><td>7am–1pm &amp; 3–5pm</td></tr>
+    <tr data-day="5"><td>Friday</td><td>7am–12:30pm &amp; 3–5pm</td></tr>
    </table>
    <div class="find__acts">
     <a class="btn" data-k-magnetic="0.25" href="https://www.google.com/maps/dir/?api=1&amp;destination=24.351059,54.497140" target="_blank" rel="noopener">Directions <span class="k-arrow" aria-hidden="true">→</span></a>
@@ -180,7 +181,7 @@
   <div><h3>Phone</h3><a href="tel:+97126315066">Tel 02 631 5066</a><br><a href="tel:+971505326634">Mob 050 532 6634</a><br><a href="tel:+971555326634">Mob 055 532 6634</a><p>Fax 02 631 7535</p></div>
   <div><h3>Pages</h3><a href="index.html">Home</a><br><a href="services.html">Services</a><br><a href="mailto:info@starglass.ae">info@starglass.ae</a><br><a href="ar/" lang="ar">العربية</a></div>
  </div>
- <div class="foot__note"><p>Design concept by Websmith for Star Glass LLC. Not the official site.</p><p>Sat–Thu 7am–1pm and 3–5pm · Fri 7am–12:30pm and 3–5pm · Sun closed</p></div>
+ <div class="foot__note"><p>Design concept by Websmith for Star Glass LLC. Not the official site.</p><p>Sat, Mon–Thu 7am–1pm &amp; 3–5pm · Fri 7am–12:30pm &amp; 3–5pm · Sun closed</p></div>
 </footer>
 <script src="kit.js" defer></script>
 <script src="site.js" defer></script>

@@ -278,9 +278,17 @@
     if(!el.dataset.kTxt)el.dataset.kTxt=el.innerHTML;
     el.innerHTML=el.dataset.kTxt;var said=el.textContent.trim().replace(/\s+/g,' ');
     var esc=function(t){return t.replace(/&/g,'&amp;').replace(/</g,'&lt;')},parts=[];
-    [].slice.call(el.childNodes).forEach(function(n){if(n.nodeType===3)n.textContent.split(/\s+/).forEach(function(w){if(w)parts.push(esc(w))});else if(n.nodeType===1&&n.tagName!=='BR')parts.push(n.outerHTML)});
-    el.innerHTML=parts.map(function(h){return'<span class="k-rv-w">'+h+'</span>'}).join(' ');
-    var lines=[],top=null;[].forEach.call(el.children,function(w){var t=w.getBoundingClientRect().top;if(top===null||Math.abs(t-top)>2){lines.push([]);top=t}lines[lines.length-1].push(w.innerHTML)});
+    // multi-word inline elements (e.g. <mark>, <b>) are split per word too, then re-joined per line so they wrap naturally
+    [].slice.call(el.childNodes).forEach(function(n,gi){
+      if(n.nodeType===3)n.textContent.split(/\s+/).forEach(function(w){if(w)parts.push({h:esc(w)})});
+      else if(n.nodeType===1&&n.tagName!=='BR'){
+        var ws=n.textContent.trim().split(/\s+/);
+        if(n.children.length===0&&ws.length>1){var o=n.outerHTML,op=o.slice(0,o.indexOf('>')+1),cl='</'+n.tagName.toLowerCase()+'>';ws.forEach(function(w){parts.push({h:op+esc(w)+cl,g:gi,w:esc(w),op:op,cl:cl})})}
+        else parts.push({h:n.outerHTML});
+      }});
+    el.innerHTML=parts.map(function(p){return'<span class="k-rv-w">'+p.h+'</span>'}).join(' ');
+    var lines=[],top=null;[].forEach.call(el.children,function(w,i){var t=w.getBoundingClientRect().top;if(top===null||Math.abs(t-top)>2){lines.push([]);top=t}lines[lines.length-1].push(parts[i])});
+    lines=lines.map(function(l){var out=[];l.forEach(function(p,i){var q=l[i-1];if(q&&p.g!==undefined&&q.g===p.g){out[out.length-1]=out[out.length-1].slice(0,-p.cl.length)+' '+p.w+p.cl}else out.push(p.h)});return out});
     // screen readers get the text once from a visually hidden copy (aria-label isn't allowed on spans)
     el.innerHTML='<span style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap">'+esc(said)+'</span>'+lines.map(function(l,i){return'<span class="k-rv-line" aria-hidden="true"><span style="--l:'+i+'">'+l.join(' ')+'</span></span>'}).join('');
     el.classList.add('k-rv-ready');
