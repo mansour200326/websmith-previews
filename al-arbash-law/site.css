@@ -17,8 +17,8 @@ img{max-width:100%;display:block}
 a{color:inherit}
 h1,h2,h3,p,ul,ol,dl,figure{margin:0}
 ul,ol{padding:0;list-style:none}
-.skip{position:absolute;left:-999px;top:0;background:var(--ink);color:#fff;padding:12px 16px;z-index:100}
-.skip:focus{left:8px;top:8px}
+.skip{position:absolute;inset-inline-start:8px;top:-80px;background:var(--ink);color:#fff;padding:12px 16px;z-index:100}
+.skip:focus{top:8px}
 :focus-visible{outline:2px solid var(--rust);outline-offset:3px}
 .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
 .ar{font-family:var(--ar-display);font-weight:600}
@@ -45,7 +45,7 @@ bdi,.ltr{direction:ltr;unicode-bidi:isolate}
 .hdr__clock{display:none!important;flex-direction:column;align-items:flex-start!important;font-size:.78rem;line-height:1.35;color:var(--mute)}
 .hdr__clock b{color:var(--ink);font-weight:600;font-variant-numeric:tabular-nums;font-size:.92rem}
 .mnav{display:flex;gap:0;border-top:1px solid var(--rule)}
-.mnav a{flex:1;text-align:center;padding:12px 6px;text-decoration:none;font-size:.92rem;border-inline-start:1px solid var(--line);min-height:44px}
+.mnav a{flex:1 1 auto;white-space:nowrap;text-align:center;padding:12px 4px;text-decoration:none;font-size:.92rem;border-inline-start:1px solid var(--line);min-height:44px}
 .mnav a:first-child{border-inline-start:0}
 .mnav a[aria-current=page]{background:var(--ink);color:var(--paper)}
 @media (min-width:900px){
@@ -260,4 +260,21 @@ h2.h{font:400 clamp(2.6rem,6.4vw,5.6rem)/.95 var(--serif);letter-spacing:-.025em
 @media (prefers-reduced-motion:reduce){
   .k-js .hero h1 .l>span,.k-js .hero__fade,.k-js .hero__ph,.k-js .hero__ph img{animation:none!important;transform:none!important;opacity:1!important;clip-path:none!important}
   .idx li{transition:none}
+}
+
+/* Arabic pages */
+[lang=ar] .hero h1{font:700 clamp(3.7rem,15vw,10.5rem)/1.2 var(--ar-display);letter-spacing:0}
+[lang=ar] .hero h1 .l{padding-bottom:.08em}
+[lang=ar] .mnav a{font-size:.95rem}
+[lang=ar] .hero__ar{font:400 clamp(2rem,5.2vw,4rem)/1.1 var(--serif);letter-spacing:-.02em;color:var(--marine)}
+[lang=ar] .bigtel{font-family:var(--serif)}
+[lang=ar] .law-no{font-family:var(--serif)}
+[lang=ar] .stmt__side,[lang=ar] .hero__lead{line-height:1.9}
+[lang=ar] .hist .k-story__media figure span{font-size:1.1rem}
+[lang=ar] .hero__cap{font-size:.85rem}
+
+/* 44px tap targets on phones */
+@media (max-width:899px){
+  .bigtel,.mail,.area__call,.more,.ftr__cols a,.dl dd a,.stmt__side a,.ppl a{display:inline-flex;align-items:center;min-height:44px;min-width:44px}
+  .ftr__cols li{padding-block:2px}
 }

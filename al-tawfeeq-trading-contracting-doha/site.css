@@ -14,8 +14,8 @@ a{color:inherit}
 .wrap{max-width:var(--max);margin-inline:auto;padding-inline:var(--pad)}
 .mono{font-family:var(--mono);font-size:.82rem;letter-spacing:0}
 .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
-.skip{position:absolute;left:-999px;top:8px;background:var(--ink);color:#fff;padding:10px 14px;z-index:99}
-.skip:focus{left:8px}
+.skip{position:absolute;inset-inline-start:8px;top:8px;background:var(--ink);color:#fff;padding:10px 14px;z-index:99;transform:translateY(-300%)}
+.skip:focus{transform:none}
 
 /* ---------- header ---------- */
 .hd{position:fixed;inset:0 0 auto;z-index:50;transition:background .4s,color .4s,box-shadow .4s;color:#fff}
@@ -345,3 +345,16 @@ a:hover .k-roll>span{transform:translateY(-50%)}
 .feat b{display:block;font:700 clamp(5rem,12vw,11rem)/.8 var(--disp);color:#F3EDE6}
 .feat span{display:block;margin-top:14px;color:#CDBFB2;max-width:18em;font-size:.98rem}
 .tl__y--w{font-size:clamp(1.9rem,3.6vw,3rem)}
+[dir=rtl] .row__t{text-align:right}
+[dir=rtl] .row__c{text-align:left}
+[dir=rtl] .svc li span[dir=ltr]:first-child{text-align:right}
+.tlink{min-height:44px}
+.hd__brand{min-height:44px}
+.ft li a{padding-block:10px}
+.reg__more{display:none}
+@media (max-width:899px){
+  .reg.is-capped .gb:nth-child(n+3){display:none}
+  .reg.is-capped .reg__more{display:flex;margin-top:22px}
+  .visit__map{min-height:220px}
+  .origin__fig{max-width:240px}
+}
