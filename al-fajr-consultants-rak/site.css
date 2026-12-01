@@ -267,3 +267,15 @@ html:lang(ar) .wm{line-height:.78!important;letter-spacing:-.045em!important}
 .work__grid > figure{min-width:0}
 @media (min-width:900px){.work__grid{grid-template-columns:minmax(0,7fr) minmax(0,5fr)}}
 .work,.svc{overflow:clip}.work figure,.svc__fig{overflow:clip}
+@media (min-width:900px){
+  .work__a,.work__b{aspect-ratio:auto;min-height:0;height:clamp(320px,36vw,540px)}
+  .work__c{aspect-ratio:auto;height:clamp(240px,26vw,400px)}
+}
+@media (min-width:900px){
+  .work__grid{grid-template-columns:minmax(0,5fr) minmax(0,4fr) minmax(0,3fr);align-items:stretch}
+  .work__a,.work__b,.work__c{grid-column:auto;height:clamp(340px,34vw,500px);aspect-ratio:auto}
+  .work__c{margin-top:clamp(40px,6vw,90px);height:clamp(300px,28vw,420px)}
+  .work figure img{position:absolute;inset:0}
+}
+.about-work .work__grid{grid-template-columns:minmax(0,1fr)}
+.about-work .work__c{margin-top:0;height:auto;aspect-ratio:16/9;max-width:760px}
