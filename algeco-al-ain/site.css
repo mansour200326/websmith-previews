@@ -307,3 +307,11 @@ html:lang(ar) .top a.top__lang[lang=en]{display:grid!important}
 /* keep deliberate other-language snippets visible (kit 20 hides them for in-page swaps, which this site doesn't use) */
 html:lang(ar) body [lang=en]:not(.top__lang):not(.k-x):not(.k-y){display:revert!important}
 html:lang(en) body [lang=ar]:not(.top__lang):not(.k-x):not(.k-y){display:revert!important}
+/* tap targets */
+.brand{min-height:44px;align-items:center}
+.tlink{display:inline-block;padding-block:13px 4px}
+.office li a,.foot li a{padding-block:10px;min-height:44px}
+@media (max-width:999px){.office li a,.foot li a{display:inline-flex;align-items:center}}
+.hero h1 .ln,.pintro h1 .ln{padding-bottom:.14em;margin-bottom:-.12em}
+html:lang(ar) .hero h1 .ln,html:lang(ar) .pintro h1 .ln{padding-bottom:.2em;margin-bottom:-.1em}
+html:lang(ar) :is(.hero__cap,.pano figcaption,.svcd figcaption,.svcd__n,.k-acc__n,.work .k-gal__item span i,.office h3 small,.foot h2,.tblock dt,.mk__list li::before){font-family:"IBM Plex Sans Arabic",sans-serif}
