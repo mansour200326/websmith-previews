@@ -106,7 +106,6 @@
 <!-- Kit 09: own photos from ajmansteel.com (props + AC unit covers) -->
 <section class="made-sec" aria-labelledby="made-h">
   <div class="sec__head">
-    <span class="stamp" aria-hidden="true">Made</span>
     <h2 class="h2" id="made-h" data-reveal="lines">Made in our factory</h2>
     <p class="lede" data-reveal data-reveal-delay="150">Not everything comes off a ship. Props, shelving and AC unit covers are made here in Ajman.</p>
   </div>
@@ -151,7 +150,7 @@
 <section class="sec" aria-labelledby="yard-h">
   <div class="yard">
     <figure class="k-fx-wrap" data-reveal>
-      <div class="k-fx" data-k-fx="dither" data-k-fx-ink="#121614" data-k-fx-paper="#e9ecea" data-k-fx-cell="2" data-k-fx-peek style="aspect-ratio:4/3">
+      <div class="k-fx" data-k-fx="dither" data-k-fx-ink="#121614" data-k-fx-paper="#e9ecea" data-k-fx-cell="4" data-k-fx-contrast="1.6" data-k-fx-peek style="aspect-ratio:4/5">
         <img src="img/props-wall.webp" crossorigin="anonymous" alt="Red steel props made in the factory, standing against a block wall" loading="lazy">
       </div>
       <figcaption>Props from our factory, Ajman. <span class="k-fx-tap">Tap for the photo.</span></figcaption>
@@ -216,8 +215,11 @@ Your company and phone:</p>
       <a class="k-visit__call" data-k-magnetic href="tel:+97167435129">Call 06 743 5129</a>
     </div>
   </div>
-  <div class="k-visit__map" data-k-map data-k-map-tap data-src="https://www.google.com/maps?q=25.3740,55.4702&amp;z=15&amp;output=embed">
-    <button type="button">Show the map</button>
+  <!-- Map facade: OpenStreetMap tiles (z16, © OpenStreetMap contributors, ODbL), toned to ink locally; live Google map loads on tap -->
+  <div class="k-visit__map yardmap" data-k-map data-k-map-tap data-src="https://www.google.com/maps?q=25.3740,55.4702&amp;z=15&amp;output=embed">
+    <div class="yardmap__pin" aria-hidden="true"><i></i><span><b>Modern Ajman Steel Factory</b>Ajman Industrial Area 2</span></div>
+    <button type="button">Open the live map <span class="k-arrow" aria-hidden="true">→</span></button>
+    <small class="yardmap__osm">Map data © OpenStreetMap contributors</small>
   </div>
 </section>
 </main>

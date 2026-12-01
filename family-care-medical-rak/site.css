@@ -94,49 +94,54 @@ a:hover .k-roll>span{transform:translateY(-50%)}
 .sec-head{display:grid;gap:18px 40px;margin-bottom:clamp(30px,5vw,70px)}
 @media (min-width:900px){.sec-head{grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);align-items:end}}
 
-/* ---------- hero (kit 02, restyled) ---------- */
-.hero{display:grid;grid-template-columns:1fr;gap:26px;padding:clamp(28px,4vw,56px) var(--pad) clamp(40px,5vw,64px);max-width:1480px;margin:0 auto;min-height:min(calc(100svh - 66px),860px);align-content:center}
-.hero h1{font:500 clamp(4.4rem,15vw,12.5rem)/.84 var(--k-display);letter-spacing:-.045em}
-.hero h1 .k-mask{display:block;overflow:hidden;padding-bottom:.06em}
+/* ---------- hero (kit 02, restyled): photo-dominant split, "Care" overlaps the photo ---------- */
+.hero{display:grid;grid-template-columns:1fr;gap:22px;padding:22px var(--pad) 28px;position:relative}
+.hero>div:first-child{position:relative;z-index:2}
+.hero h1{font:500 clamp(3.6rem,17vw,5rem)/.84 var(--k-display);letter-spacing:-.045em}
+.hero h1 .k-mask{display:block;overflow:hidden;padding-bottom:.14em;margin-bottom:-.14em}
 .hero h1 .ital{font-style:italic;font-weight:400}
-.hero__sub{display:block;font:700 clamp(.95rem,1.3vw,1.1rem)/1.3 var(--k-body);letter-spacing:0;margin-top:18px;color:var(--ink)}
-.hero__lead{max-width:31em;font-size:clamp(1.05rem,1.4vw,1.2rem);color:var(--mute);margin-top:22px}
-.hero__acts{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
-.hero__photo{position:relative;overflow:hidden;aspect-ratio:3/4;background:var(--mist);border-radius:2px;margin:0}
-.hero__photo img{width:100%;height:100%;object-fit:cover;object-position:38% 62%}
+.hero__sub{display:block;font:700 clamp(.95rem,1.3vw,1.1rem)/1.3 var(--k-body);letter-spacing:0;margin-top:14px;color:var(--ink)}
+.hero__lead{max-width:30em;font-size:clamp(1.02rem,1.4vw,1.25rem);line-height:1.5;color:var(--mute);margin-top:12px}
+.hero__acts{display:flex;flex-wrap:wrap;gap:6px 18px;margin-top:18px}
+.hero__line{display:none}
+.hero__photo{position:relative;overflow:hidden;aspect-ratio:4/3;background:var(--mist);border-radius:2px;margin:0}
+.hero__photo img{width:100%;height:100%;object-fit:cover;object-position:50% 75%}
 .hero__photo figcaption{position:absolute;left:0;bottom:0;background:var(--paper);padding:8px 12px 0 0;font-size:.82rem;color:var(--mute)}
 [dir=rtl] .hero__photo figcaption{left:auto;right:0;padding:8px 0 0 12px}
-.hero__meta{display:grid;grid-template-columns:1fr 1fr;gap:16px 20px;font-size:.93rem;border-top:1px solid var(--line);padding-top:16px;align-self:end}
-.hero__meta dt{color:var(--mute);font-size:.82rem}
-.hero__meta dd{font-weight:700}
-.hero__meta dd a{text-decoration:none;display:inline-block;padding-block:4px}
-.hero__meta .ar{font:700 1.15rem/1.5 "Tajawal",system-ui,sans-serif}
 .k-js .k-split__word{display:block;transform:translateY(110%) rotate(2deg);transform-origin:0 100%;animation:k-sw 1.15s var(--k-ease) forwards;animation-delay:calc(.15s + var(--i,0)*.1s)}
 [dir=rtl].k-js .k-split__word{transform-origin:100% 100%}
-.k-js .hero__photo{clip-path:inset(100% 0 0 0);animation:k-clip 1.4s var(--k-ease) .35s forwards}
-.k-js .hero__photo img{transform:scale(1.15);animation:k-settle 2.4s var(--k-ease) .35s forwards}
+.k-js .hero__photo,.k-js .about-hero__ph{clip-path:inset(100% 0 0 0);animation:k-clip 1.4s var(--k-ease) .35s forwards}
+.k-js .hero__photo img,.k-js .about-hero__ph img{transform:scale(1.15);animation:k-settle 2.4s var(--k-ease) .35s forwards}
 .k-js .k-split__fade{opacity:0;transform:translateY(12px);animation:k-sw .9s var(--k-ease) forwards;animation-delay:calc(.6s + var(--i,0)*.08s)}
 @keyframes k-sw{to{transform:none;opacity:1}}
 @keyframes k-clip{to{clip-path:inset(0 0 0 0)}}
 @keyframes k-settle{to{transform:scale(1)}}
 @media (min-width:900px){
-  .hero{grid-template-columns:minmax(0,1.3fr) minmax(0,.85fr) minmax(0,.42fr);align-items:end;gap:clamp(24px,3vw,48px)}
-  .hero__meta{grid-template-columns:1fr;border-top:0;padding-top:0}
+  .hero{grid-template-columns:minmax(0,45fr) minmax(0,55fr);gap:0;padding:0;min-height:calc(100svh - 65px);align-items:stretch}
+  .hero>div:first-child{align-self:center;padding:clamp(40px,5vw,72px) clamp(28px,3vw,48px) clamp(40px,5vw,72px) max(var(--pad),calc((100vw - 1480px)/2 + var(--pad)))}
+  [dir=rtl] .hero>div:first-child{padding-left:clamp(28px,3vw,48px);padding-right:max(var(--pad),calc((100vw - 1480px)/2 + var(--pad)))}
+  .hero h1{font-size:clamp(6rem,10.4vw,12rem)}
+  .hero h1 .k-mask:nth-child(2){width:max-content;margin-inline-start:auto;margin-inline-end:calc(-90px - clamp(28px,3vw,48px));padding-inline:.04em .06em}
+  .hero__lead{margin-top:18px}
+  .hero__acts{margin-top:28px}
+  .hero__line{display:flex;flex-wrap:wrap;gap:4px 0;margin-top:26px;padding-top:16px;border-top:1px solid var(--line);font-size:.92rem;color:var(--mute);max-width:40em}
+  .hero__line>*{white-space:nowrap}
+  .hero__line>*+*::before{content:"\00b7";margin-inline:.7em;color:#a9b5ac}
+  .hero__line a{color:var(--ink);font-weight:700;text-decoration:none}
+  .hero__line .ar{font:700 1rem/1.4 "Tajawal",system-ui,sans-serif;color:var(--ink)}
+  .hero__photo{aspect-ratio:auto;height:100%;min-height:600px;max-height:none;border-radius:0}
+  .hero__photo img{position:absolute;inset:0;object-position:50% 35%}
 }
-@media (prefers-reduced-motion:reduce){.k-js .k-split__word,.k-js .hero__photo,.k-js .hero__photo img,.k-js .k-split__fade{animation:none;transform:none;clip-path:none;opacity:1}}
+@media (prefers-reduced-motion:reduce){.k-js .k-split__word,.k-js .hero__photo,.k-js .hero__photo img,.k-js .about-hero__ph,.k-js .about-hero__ph img,.k-js .k-split__fade{animation:none;transform:none;clip-path:none;opacity:1}}
 /* phone: a docked call card under the photo (Namaha) */
 .dock{display:none}
 @media (max-width:899px){
-  .hero{min-height:0}
   .nav a{font-size:.92rem;padding:0 10px}
-  .hero__lead{font-size:1.02rem}
-  .hero__photo{aspect-ratio:1/1}
-  .dock{display:grid;grid-template-columns:1fr 1fr;gap:1px;background:var(--forest);color:#fff;border-radius:3px;overflow:hidden;margin-top:-6px}
-  .dock a{display:flex;flex-direction:column;gap:2px;padding:16px;text-decoration:none;background:var(--forest)}
+  .dock{display:grid;grid-template-columns:1fr 1fr;gap:1px;background:var(--forest);color:#fff;border-radius:3px;overflow:hidden;margin-top:-22px}
+  .dock a{display:flex;flex-direction:column;gap:2px;padding:12px 16px;text-decoration:none;background:var(--forest)}
   .dock a+a{background:var(--forest-2)}
   .dock small{font-size:.8rem;color:#c9dcc8}
   .dock b{font-size:1.05rem;font-variant-numeric:tabular-nums}
-  .hero__meta{display:none}
 }
 
 /* ---------- clinics index (kit 11, restyled) ---------- */
@@ -162,23 +167,21 @@ a:hover .k-roll>span{transform:translateY(-50%)}
 @media (max-width:600px){.k-acc__body{padding-inline-start:0}}
 @media (prefers-reduced-motion:reduce){.k-acc__row summary,.k-acc__plus::before,.k-acc__plus::after{transition:none}}
 
-/* ---------- doctors (kit 13, restyled) ---------- */
-.k-team__grid{display:grid;grid-template-columns:1fr;gap:clamp(28px,3vw,40px)}
-@media (min-width:700px){.k-team__grid{grid-template-columns:repeat(3,1fr)}.k-team__card:nth-child(2){margin-top:70px}.k-team__card:nth-child(3){margin-top:140px}}
-.k-team__ph{aspect-ratio:4/5;overflow:hidden;border-radius:2px;background:var(--mist);margin-bottom:16px;position:relative}
-.k-team__ph img{width:100%;height:100%;object-fit:cover;object-position:50% 20%;filter:grayscale(.7);transition:filter .7s ease,transform 1.2s var(--k-ease)}
-.k-team__card:hover .k-team__ph img{filter:none;transform:scale(1.03)}
-@media (hover:none){.k-team__ph img{filter:none}}
-.k-team__card.is-mono .k-team__ph{display:grid;place-items:center;background:var(--forest)}
-.k-team__card.is-mono .k-team__ph::before{content:attr(data-initials);font:italic 400 clamp(4rem,9vw,7rem)/1 var(--k-display);color:var(--lime)}
-.k-team__card.is-mono .k-team__ph span{position:absolute;left:14px;bottom:12px;right:14px;font-size:.8rem;color:#c9dcc8}
-.k-team__card h3{font:600 1.35rem/1.2 var(--k-display)}
-.k-team__card h3 span{display:block;font:500 1rem/1.5 "Tajawal",system-ui,sans-serif;color:var(--mute);margin-top:4px}
-.k-team__card .role{font-size:.92rem;color:var(--leaf-dk);font-weight:700;margin-top:6px}
-.k-team__card .bio{font-size:.97rem;color:var(--mute);margin-top:10px}
-.k-js .k-team__card{opacity:0;translate:0 30px;transition:opacity .8s ease,translate 1s var(--k-ease)}
-.k-js .k-team__card.is-in{opacity:1;translate:0 0}
-@media (prefers-reduced-motion:reduce){.k-js .k-team__card{opacity:1;translate:none;transition:none}.k-team__ph img{transition:none}}
+/* ---------- doctors (kit 13, restyled, type-led) ---------- */
+.drs{display:grid;grid-template-columns:1fr;gap:clamp(30px,3vw,48px);align-items:start}
+@media (min-width:700px) and (max-width:1099px){.drs{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (min-width:1100px){.drs{grid-template-columns:200px repeat(3,minmax(0,1fr))}}
+.drs__ph{width:200px;aspect-ratio:4/5;overflow:hidden;border-radius:2px;background:var(--mist);margin:0}
+.drs__ph img{width:100%;height:100%;object-fit:cover;object-position:50% 20%}
+.dr{border-top:2px solid var(--ink);padding-top:18px}
+.dr h3{font:500 2.4rem/1.02 var(--k-display);letter-spacing:-.025em}
+.dr h3 span{display:block;font:500 1rem/1.5 "Tajawal",system-ui,sans-serif;letter-spacing:0;color:var(--mute);margin-top:8px}
+.dr .role{color:var(--leaf-dk);font-weight:700;margin-top:12px;line-height:1.4}
+.dr .yrs{color:var(--mute);font-size:.95rem;margin-top:4px}
+.dr ul{list-style:none;padding:0;margin-top:18px;border-top:1px solid var(--line)}
+.dr li{padding:10px 0;border-bottom:1px solid var(--line);font-size:.98rem}
+html[lang=ar] .dr h3{line-height:1.25}
+@media (max-width:699px){.dr h3{font-size:2.1rem}}
 
 /* ---------- forest flood: paying (LAVA) ---------- */
 .flood{background:var(--forest);color:#eef3ec}
@@ -197,7 +200,7 @@ a:hover .k-roll>span{transform:translateY(-50%)}
 .story{display:grid;gap:30px}
 @media (min-width:900px){.story{grid-template-columns:minmax(0,1.35fr) minmax(0,.65fr);gap:60px;align-items:end}}
 .story figure{overflow:hidden;border-radius:2px}
-.story figure img{width:100%;aspect-ratio:16/10;object-fit:cover;object-position:60% 40%}
+.story figure img{width:100%;aspect-ratio:4/3;object-fit:cover;object-position:50% 50%}
 .story figcaption{font-size:.85rem;color:var(--mute);margin-top:10px}
 .story .txt p{color:var(--mute);margin-top:16px}
 .story .txt .h3{margin-top:12px}
@@ -242,7 +245,7 @@ a:hover .k-roll>span{transform:translateY(-50%)}
 .svc-top{padding:clamp(50px,8vw,110px) 0 clamp(30px,4vw,50px)}
 .svc-top h1{font:500 clamp(3.4rem,10vw,8.5rem)/.9 var(--k-display);letter-spacing:-.04em}
 .svc-top .lede{margin-top:24px}
-.svc-top .lede a{display:inline-block;padding-block:8px}
+.svc-top .lede a{display:inline;line-height:inherit;padding-block:8px}
 .svc{display:grid;gap:40px;padding-bottom:clamp(60px,8vw,120px)}
 @media (min-width:1000px){.svc{grid-template-columns:240px minmax(0,1fr);gap:70px}}
 .svc-index{position:sticky;top:96px;align-self:start;display:none}
@@ -272,12 +275,14 @@ a:hover .k-roll>span{transform:translateY(-50%)}
 [dir=rtl] .band p{right:auto;left:10px}
 
 /* ---------- about page ---------- */
-.about-hero{display:grid;gap:34px;padding:clamp(50px,8vw,110px) 0 clamp(50px,7vw,100px)}
-@media (min-width:900px){.about-hero{grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr);gap:70px;align-items:end}}
+.about-hero{display:grid;gap:34px;padding-block:clamp(50px,8vw,110px) clamp(50px,7vw,100px)}
+@media (min-width:900px){.about-hero{grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:70px;align-items:end}}
 .about-hero h1{font:500 clamp(3.2rem,8vw,7rem)/.92 var(--k-display);letter-spacing:-.04em}
+.about-hero h1 .k-mask{display:block;overflow:hidden;padding-bottom:.14em;margin-bottom:-.14em}
 .about-hero p{margin-top:24px;color:var(--mute);max-width:34em}
-.about-hero figure{overflow:hidden;border-radius:2px}
-.about-hero figure img{width:100%;aspect-ratio:1;object-fit:cover}
+.about-hero__ph{position:relative;overflow:hidden;border-radius:2px;margin:0}
+.about-hero__ph img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.about-hero__ph figcaption{font-size:.85rem;color:var(--mute);margin-top:10px}
 .vm{display:grid;gap:1px;background:rgba(255,255,255,.18)}
 @media (min-width:800px){.vm{grid-template-columns:repeat(3,1fr)}}
 .vm>div{background:var(--forest);padding:clamp(26px,3vw,44px) clamp(0px,2vw,30px) clamp(26px,3vw,44px) 0}
@@ -287,10 +292,9 @@ a:hover .k-roll>span{transform:translateY(-50%)}
 .bio-list{display:grid;gap:0}
 .bio{display:grid;gap:18px 50px;padding:clamp(34px,4vw,56px) 0;border-top:1px solid var(--line)}
 .bio:first-child{border-top:2px solid var(--ink)}
-@media (min-width:900px){.bio{grid-template-columns:260px minmax(0,1fr) minmax(0,1fr)}}
-.bio__ph{aspect-ratio:4/5;overflow:hidden;border-radius:2px;background:var(--forest);display:grid;place-items:center;max-width:260px}
+@media (min-width:900px){.bio{grid-template-columns:minmax(0,1fr) minmax(0,1.1fr)}}
+.bio__ph{width:200px;aspect-ratio:4/5;overflow:hidden;border-radius:2px;background:var(--mist);margin-bottom:22px}
 .bio__ph img{width:100%;height:100%;object-fit:cover;object-position:50% 20%}
-.bio__ph[data-initials]::before{content:attr(data-initials);font:italic 400 5rem/1 var(--k-display);color:var(--lime)}
 .bio h2{font:500 clamp(1.8rem,3.2vw,2.6rem)/1.05 var(--k-display);letter-spacing:-.02em}
 .bio h2 span{display:block;font:500 1.05rem/1.6 "Tajawal",system-ui,sans-serif;color:var(--mute);margin-top:6px}
 .bio .role{color:var(--leaf-dk);font-weight:700;margin-top:10px}
@@ -317,7 +321,8 @@ a:hover .k-roll>span{transform:translateY(-50%)}
 html[lang=ar]{--k-display:"Tajawal",system-ui,sans-serif;--k-body:"Tajawal",system-ui,sans-serif}
 html[lang=ar] body{font-size:18px;line-height:1.8}
 html[lang=ar] h1,html[lang=ar] h2,html[lang=ar] h3,html[lang=ar] .h2,html[lang=ar] .ft__big,html[lang=ar] .k-acc__t,html[lang=ar] .pay b,html[lang=ar] .k-cta h2{letter-spacing:0!important;font-weight:700}
-html[lang=ar] .hero h1{font-size:clamp(4rem,13vw,10.5rem);line-height:1.05}
+html[lang=ar] .hero h1{font-size:clamp(3.6rem,17vw,5rem);line-height:1.05}
+@media (min-width:900px){html[lang=ar] .hero h1{font-size:clamp(5.6rem,9.6vw,10.5rem)}}
 html[lang=ar] .h2{line-height:1.2}
 html[lang=ar] .k-acc__t,html[lang=ar] .clinic h2{line-height:1.3}
 html[lang=ar] .hero h1 .ital,html[lang=ar] .ft__big i{font-style:normal}

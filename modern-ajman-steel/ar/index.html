@@ -102,7 +102,6 @@
 
 <section class="made-sec" aria-labelledby="made-h">
   <div class="sec__head">
-    <span class="stamp" aria-hidden="true">صُنع هنا</span>
     <h2 class="h2" id="made-h" data-reveal="lines">من مصنعنا في عجمان</h2>
     <p class="lede" data-reveal data-reveal-delay="150">مو كل شي يوصل بالباخرة. الدعامات والرفوف وأغطية المكيفات نصنعها هنا في عجمان.</p>
   </div>
@@ -144,7 +143,7 @@
 <section class="sec" aria-labelledby="yard-h">
   <div class="yard">
     <figure class="k-fx-wrap" data-reveal>
-      <div class="k-fx" data-k-fx="dither" data-k-fx-ink="#121614" data-k-fx-paper="#e9ecea" data-k-fx-cell="2" data-k-fx-peek style="aspect-ratio:4/3">
+      <div class="k-fx" data-k-fx="dither" data-k-fx-ink="#121614" data-k-fx-paper="#e9ecea" data-k-fx-cell="4" data-k-fx-contrast="1.6" data-k-fx-peek style="aspect-ratio:4/5">
         <img src="../img/props-wall.webp" crossorigin="anonymous" alt="دعامات حديد حمراء من صنع المصنع واقفة على جدار" loading="lazy">
       </div>
       <figcaption>دعامات من مصنعنا، عجمان. <span class="k-fx-tap">اضغط لرؤية الصورة.</span></figcaption>
@@ -207,8 +206,11 @@
       <a class="k-visit__call" data-k-magnetic href="tel:+97167435129">اتصل <span class="ltr">06 743 5129</span></a>
     </div>
   </div>
-  <div class="k-visit__map" data-k-map data-k-map-tap data-src="https://www.google.com/maps?q=25.3740,55.4702&amp;z=15&amp;hl=ar&amp;output=embed">
-    <button type="button">اعرض الخريطة</button>
+  <!-- Map facade: OpenStreetMap tiles (© OpenStreetMap contributors, ODbL), toned locally; Google map loads on tap -->
+  <div class="k-visit__map yardmap" data-k-map data-k-map-tap data-src="https://www.google.com/maps?q=25.3740,55.4702&amp;z=15&amp;hl=ar&amp;output=embed">
+    <div class="yardmap__pin" aria-hidden="true"><i></i><span><b><bdi>Modern Ajman Steel Factory</bdi></b>المنطقة الصناعية 2، عجمان</span></div>
+    <button type="button">افتح الخريطة <span class="k-arrow" aria-hidden="true">→</span></button>
+    <small class="yardmap__osm" dir="ltr">Map data © OpenStreetMap contributors</small>
   </div>
 </section>
 </main>

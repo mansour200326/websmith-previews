@@ -65,38 +65,24 @@ a:hover .k-arrow{transform:translateX(5px)}
 :lang(ar) a:hover .k-arrow{transform:scaleX(-1) translateX(5px)}
 .sec{padding-block:clamp(72px,10vw,150px)}
 
-/* ---------- hero ---------- */
-.hero{padding-block:clamp(20px,3vw,40px) clamp(40px,6vw,80px)}
-.hero__grid{display:grid;gap:28px}
-.hero h1{font:600 clamp(3rem,7vw,7rem)/.92 var(--k-display);letter-spacing:-.03em;margin-top:clamp(14px,2.6vw,36px)}
+/* ---------- hero: full-width title, then the Mazyad yard full-bleed ---------- */
+.hero{padding-top:clamp(22px,3.4vw,52px)}
+.hero h1{font:600 clamp(3rem,8.1vw,9.5rem)/.9 var(--k-display);letter-spacing:-.035em}
 .hero h1 .ln{display:block;overflow:hidden;padding-bottom:.05em}
 .hero h1 .k-split__word{display:block}
-.hero__lead{font-size:clamp(1.06rem,1.45vw,1.25rem);max-width:31em;margin-top:clamp(20px,2.6vw,34px);color:#26332C}
-.hero__act{display:flex;flex-wrap:wrap;align-items:center;gap:14px 26px;margin-top:28px}
-.hero__photo{position:relative;margin:0}
-.hero__photo .k-split__photo{aspect-ratio:4/4.4;border-radius:0;background:#cfd6cf}
-.hero__photo img{object-position:62% 50%}
-.hero__cap{display:flex;justify-content:space-between;gap:12px;margin-top:10px;font:500 .76rem/1.4 var(--mono);color:var(--mute)}
-.hero__thumbs{display:flex;gap:8px;margin-top:14px}
-.hero__thumbs a{display:block;width:64px;height:48px;overflow:hidden;border:1px solid var(--line)}
-.hero__thumbs a img{width:100%;height:100%;object-fit:cover;transition:transform .8s var(--k-ease)}
-.hero__thumbs a:hover img{transform:scale(1.1)}
-.hero__thumbs .more{display:grid;place-items:center;font:500 .76rem var(--mono);text-decoration:none;color:var(--mute);background:var(--paper)}
-/* title block, like the corner of a drawing sheet */
-.tblock{display:grid;grid-template-columns:1fr 1fr;border:1px solid var(--ink);margin-top:clamp(30px,4vw,52px);background:var(--paper)}
-.tblock div{padding:10px 14px 12px;border-inline-end:1px solid var(--ink);border-bottom:1px solid var(--ink)}
-.tblock div:nth-child(2n){border-inline-end:0}
-.tblock div:nth-last-child(-n+2){border-bottom:0}
-.tblock dt{font:500 .7rem/1.3 var(--mono);color:var(--mute)}
-.tblock dd{font-size:.92rem;font-weight:500;line-height:1.35;margin-top:4px}
-.tblock a{text-decoration:none}
+.hero__col{max-width:34rem;margin-top:clamp(22px,2.8vw,40px)}
+.hero__lead{font-size:clamp(1.06rem,1.4vw,1.22rem);color:#26332C}
+.hero__act{display:flex;flex-wrap:wrap;align-items:center;gap:14px 26px;margin-top:26px}
+.hero__pano{margin:clamp(30px,3.6vw,52px) 0 0;width:100%}
+.hero__win.k-split__photo{aspect-ratio:auto;height:clamp(260px,44vh,520px);border-radius:0;background:var(--ink)}
+.hero__win img{width:100%;height:100%;object-fit:cover;object-position:50% 58%;transform-origin:55% 60%}
+.k-js .hero__win img{animation:hero-kb 22s cubic-bezier(.25,.1,.25,1) .35s both}
+@keyframes hero-kb{from{transform:scale(1.16)}to{transform:scale(1.02)}}
+.hero__cap{display:block;padding-block:12px 14px;font:500 .76rem/1.5 var(--mono);color:var(--mute);border-bottom:1px solid var(--line)}
 @media (min-width:980px){
-  .hero__grid{grid-template-columns:minmax(0,1.25fr) minmax(0,.9fr);gap:clamp(36px,4vw,72px);align-items:start}
-  .tblock{grid-template-columns:1.3fr 1.2fr 1fr .6fr}
-  .tblock div{border-bottom:0}
-  .tblock div:nth-child(2n){border-inline-end:1px solid var(--ink)}
-  .tblock div:last-child{border-inline-end:0}
+  .hero__col{display:block;margin-inline-start:auto;margin-inline-end:clamp(0px,6vw,120px)}
 }
+@media (max-width:640px){.hero__win img{object-position:40% 50%}.hero__win.k-split__photo{height:260px}}
 
 /* ---------- since 1968 ---------- */
 .since{display:grid;gap:clamp(28px,4vw,64px)}
@@ -106,9 +92,10 @@ a:hover .k-arrow{transform:translateX(5px)}
 @media (min-width:980px){.since{grid-template-columns:1.6fr 1fr;align-items:end}}
 
 /* ---------- panorama ---------- */
-.pano{margin:0;position:relative;overflow:hidden;background:#d9d2c2}
-.pano__win{height:clamp(230px,30vw,470px);overflow:hidden}
-.pano__win img{width:100%;height:112%;object-fit:cover;object-position:50% 35%}
+.pano{margin:0;position:relative;overflow:hidden;background:var(--ink)}
+.pano__win{height:clamp(230px,30vw,470px);overflow:hidden;position:relative;background:var(--ink)}
+.pano__win img{position:absolute;inset-inline:0;top:-12%;width:100%;height:124%;max-width:none;object-fit:cover;object-position:50% 35%}
+@media (max-width:639px){.pano figcaption span:nth-child(2){display:none}}
 .pano figcaption{display:flex;justify-content:space-between;gap:16px;padding:12px var(--pad);font:500 .76rem/1.4 var(--mono);color:var(--mute);background:var(--bg);border-bottom:1px solid var(--line)}
 
 /* ---------- work ---------- */
@@ -275,7 +262,7 @@ a:hover .k-arrow{transform:translateX(5px)}
 .foot li a{display:inline-block;padding-block:6px;text-decoration:none}
 .foot li a:hover{text-decoration:underline}
 @media (min-width:900px){.foot__grid{grid-template-columns:1.3fr 1fr 1fr .8fr}}
-.foot .foot__sign{display:flex;justify-content:space-between;gap:10px;margin-top:clamp(40px,6vw,80px);font:600 clamp(2.6rem,7.6vw,8.4rem)/.9 var(--k-display);letter-spacing:-.035em;color:var(--green);overflow:hidden;padding-bottom:.08em}
+.foot .foot__sign{display:flex;justify-content:space-between;gap:10px;margin-top:clamp(40px,6vw,80px);font:600 clamp(2.6rem,7.6vw,8.4rem)/.9 var(--k-display);letter-spacing:-.035em;color:var(--green);overflow:hidden;padding-bottom:.2em}
 .foot__sign span:nth-child(even){color:var(--ink)}
 .foot__base{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 24px;border-top:1px solid var(--line);padding-block:18px 26px;font-size:.82rem;color:var(--mute)}
 @media (max-width:640px){.foot .foot__sign{flex-wrap:wrap;justify-content:flex-start;gap:0 .3em;font-size:clamp(2.4rem,13vw,4rem)}}
@@ -283,12 +270,13 @@ a:hover .k-arrow{transform:translateX(5px)}
 /* ---------- Arabic tweaks ---------- */
 html:lang(ar) .hero h1,html:lang(ar) .pintro h1{line-height:1.2!important;font-weight:700}
 html:lang(ar) .h2{line-height:1.25}
-html:lang(ar) .mono,html:lang(ar) .sheet,html:lang(ar) .tblock dt{font-family:"IBM Plex Sans Arabic",sans-serif;font-size:.82rem}
+html:lang(ar) .mono,html:lang(ar) .sheet{font-family:"IBM Plex Sans Arabic",sans-serif;font-size:.82rem}
 html:lang(ar) .dim__num{line-height:1}
 html:lang(ar) .foot__sign{line-height:1.15}
 
 @media (prefers-reduced-motion:reduce){
-  .btn::before,.tlink,.k-arrow,.mk__list li,.hero__thumbs a img{transition:none}
+  .btn::before,.tlink,.k-arrow,.mk__list li{transition:none}
+  .k-js .hero__win img{animation:none;transform:none}
   .k-js .dim__line i{transform:none;transition:none}
 }
 
@@ -296,13 +284,6 @@ html:lang(ar) .foot__sign{line-height:1.15}
 html:lang(en) .top .brand span[lang=ar],html:lang(en) .top a.top__lang[lang=ar]{display:revert!important}
 html:lang(en) .top a.top__lang[lang=ar]{display:grid!important}
 html:lang(ar) .top a.top__lang[lang=en]{display:grid!important}
-@media (max-width:979px){
-  .hero__photo{order:-1}
-  .hero__photo .k-split__photo{aspect-ratio:4/3}
-  .hero__thumbs{display:none}
-  .hero__grid{gap:6px}
-  .hero h1{margin-top:14px}
-}
 @media (min-width:480px) and (max-width:899px){.foot__grid{grid-template-columns:1fr 1fr}}
 /* keep deliberate other-language snippets visible (kit 20 hides them for in-page swaps, which this site doesn't use) */
 html:lang(ar) body [lang=en]:not(.top__lang):not(.k-x):not(.k-y){display:revert!important}
@@ -314,4 +295,25 @@ html:lang(en) body [lang=ar]:not(.top__lang):not(.k-x):not(.k-y){display:revert!
 @media (max-width:999px){.office li a,.foot li a{display:inline-flex;align-items:center}}
 .hero h1 .ln,.pintro h1 .ln{padding-bottom:.14em;margin-bottom:-.12em}
 html:lang(ar) .hero h1 .ln,html:lang(ar) .pintro h1 .ln{padding-bottom:.2em;margin-bottom:-.1em}
-html:lang(ar) :is(.hero__cap,.pano figcaption,.svcd figcaption,.svcd__n,.k-acc__n,.work .k-gal__item span i,.office h3 small,.foot h2,.tblock dt,.mk__list li::before){font-family:"IBM Plex Sans Arabic",sans-serif}
+html:lang(ar) :is(.hero__cap,.pano figcaption,.svcd figcaption,.svcd__n,.k-acc__n,.work .k-gal__item span i,.office h3 small,.foot h2,.mk__list li::before){font-family:"IBM Plex Sans Arabic",sans-serif}
+
+/* ---------- round 2 ---------- */
+/* mobile header: a compact Call between the logo and Menu */
+.top__call{display:inline-flex;align-items:center;justify-content:center;min-height:44px;min-width:44px;padding:0 14px;background:var(--green);color:#fff;text-decoration:none;font-weight:600;font-size:.92rem}
+.top__call:hover{background:var(--ink)}
+@media (min-width:1000px){.top__call{display:none}}
+@media (max-width:999px){.top__in{gap:8px}.top__lang{min-width:40px}}
+html:lang(ar) .clock{font-family:"IBM Plex Sans Arabic",sans-serif;letter-spacing:0}
+html:lang(ar) .clock b{font-family:var(--mono)}
+html:lang(ar) .hero__cap{font-family:"IBM Plex Sans Arabic",sans-serif;font-size:.82rem}
+/* "What we do": 48px from the intro to the list */
+.work__head:has(+ .svc){margin-bottom:48px}
+/* gallery cut-out (03.3) sits on paper with a hairline frame */
+.work .w3 .ph{background:var(--paper);border:1px solid var(--line)}
+.work .w3 img{object-fit:contain;object-position:50% 100%}
+@media (min-width:760px){.w3 .ph{aspect-ratio:2/1!important}.w6{grid-column:4/12;margin-top:clamp(30px,5vw,70px)}}
+/* map: a small strip until asked */
+.mapbox .k-visit__map{height:200px}
+.mapbox .k-visit__map:has(iframe.is-on){height:clamp(280px,36vw,460px)}
+/* label and number in contact lists keep a space */
+.foot li a,.office li a{display:inline-flex;align-items:center;gap:.35em}

@@ -82,11 +82,22 @@
   var fr=[].slice.call(h.querySelectorAll('.hero__photo .fr')),cap=h.querySelector('[data-cap]');
   if(!fr.length)return;fr[0].classList.add('is-on');
   if(RM||fr.length<2)return;
+  // cycle only on wide screens; phones keep Dr. Saby still with a slow 1.04 scale (CSS)
+  if(!matchMedia('(min-width:900px)').matches)return;
   var i=0,steps=0,total=fr.length;
   function go(){
-    fr[i].classList.remove('is-on');i=(i+1)%total;fr[i].classList.add('is-on');
-    var im=fr[i].querySelector('img');if(cap&&im){cap.style.opacity=0;setTimeout(function(){cap.innerHTML='<b>'+im.getAttribute('data-name')+'</b>'+im.getAttribute('data-role');cap.style.opacity=1},600)}
-    if(++steps<total)setTimeout(go,3600);
+    var prev=fr[i];i=(i+1)%total;var nx=fr[i],im=nx.querySelector('img'),done=false;
+    fr.forEach(function(f){f.classList.remove('is-prev')});
+    prev.classList.remove('is-on');prev.classList.add('is-prev');
+    if(cap)cap.style.opacity=0;
+    nx.classList.add('is-on');
+    function end(e){
+      if(e&&(e.target!==nx||e.propertyName!=='opacity'))return;if(done)return;done=true;
+      nx.removeEventListener('transitionend',end);prev.classList.remove('is-prev');
+      if(cap&&im){cap.innerHTML='<b lang="en">'+im.getAttribute('data-name')+'</b>'+im.getAttribute('data-role');cap.style.opacity=1}
+      if(++steps<total)setTimeout(go,3600);
+    }
+    nx.addEventListener('transitionend',end);setTimeout(end,1300);
   }
   addEventListener('load',function(){fr.forEach(function(f){var im=f.querySelector('img');if(im)im.loading='eager'});setTimeout(go,4200)});
 })();
@@ -105,6 +116,6 @@
   });
   document.querySelectorAll('[data-map]').forEach(function(m){
     var btn=m.querySelector('button');
-    btn.addEventListener('click',function(){var f=document.createElement('iframe');f.src=m.getAttribute('data-src');f.title=m.getAttribute('data-title')||'Map';f.loading='lazy';f.referrerPolicy='no-referrer-when-downgrade';f.onload=function(){f.classList.add('is-on');btn.remove()};m.appendChild(f)});
+    btn.addEventListener('click',function(){var f=document.createElement('iframe');f.src=m.getAttribute('data-src');f.title=m.getAttribute('data-title')||'Map';f.loading='lazy';f.referrerPolicy='no-referrer-when-downgrade';f.onload=function(){f.classList.add('is-on');var ph=m.querySelector('.map__ph');(ph||btn).remove()};m.appendChild(f)});
   });
 })();
