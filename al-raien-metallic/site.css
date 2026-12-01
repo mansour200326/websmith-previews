@@ -319,7 +319,7 @@ html:lang(en) body .hd .hd__ar[lang=ar]{display:inline-flex!important}
 html:lang(en) body .ft .ft__ar[lang=ar]{display:block!important}
 html:lang(en) body .ft li a[lang=ar]{display:inline-block!important;font-family:"Readex Pro",sans-serif}
 .hero .k-seq__count{white-space:nowrap}
-@media (max-width:640px){.hero h1{font-size:23vw;line-height:.82}}
+@media (max-width:640px){.hero h1{font-size:25vw;line-height:.82}}
 .strip .k-drag__meta{flex-direction:column;gap:4px;align-items:flex-start}
 .strip .k-drag__meta span{text-align:start;color:var(--mute)}
 .rx__name sup{font-size:.2em;vertical-align:top;position:relative;top:.35em;margin-left:.1em}
@@ -328,3 +328,12 @@ html:lang(en) body .ft li a[lang=ar]{display:inline-block!important;font-family:
 .wide__cols{display:grid;gap:24px}
 @media (min-width:980px){.wide__cols{grid-template-columns:minmax(0,1fr) minmax(0,1.1fr)}.wide__cols .food__list{grid-column:1/-1}}
 .wide .duo img{aspect-ratio:16/9}
+.ct__tel{min-height:44px}
+.ct__people a,.ft ul li a{min-height:44px;display:inline-flex;align-items:center;padding-block:0}
+@media (max-width:440px){.hd__in{gap:8px}.hd__menu,.hd__ar,.hd__en{padding:0 10px!important}.hd__logo{gap:8px;min-width:0}.hd__logo b{font-size:1rem}}
+@media (max-width:400px){html:lang(ar) .hd__logo b{display:none}}
+[data-reveal=clip],.k-drag__fig,.k-seq__frame,.k-story__media figure,.sh__ph{overflow:hidden}
+html{overflow-x:clip}
+.sh__cta .k-btn{background:var(--cyan);color:var(--ink);font-weight:700;border-radius:0;padding:17px 24px}
+.sh__cta .k-btn::before{background:#fff}
+@media (max-width:979px){.sh__ph{min-height:34svh}.sh__txt h1{font-size:clamp(3.6rem,19vw,6rem)}}
