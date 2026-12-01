@@ -409,7 +409,8 @@ a:hover .k-roll>span{transform:translateY(-50%)}
 .flood .amc thead th span,.flood .amc tbody th{color:#e3ecfa}
 .flood .amc .y{color:#fff}
 .flood .amc .n{color:#dce6f7}
-.flood .amc col.hi{background:rgba(255,255,255,.08)}
+.flood .amc col.hi{background:rgba(6,13,21,.14)}
+.flood .amc thead th span{color:#fff}
 @media (max-width:900px){
   .shero{min-height:calc(78svh - var(--hd))}
   .shero__txt{padding-top:160px}
@@ -438,13 +439,13 @@ a:hover .k-roll>span{transform:translateY(-50%)}
 .ahero__ph .ph{position:absolute;inset:0}
 .ahero__ph img{width:100%;height:100%;object-fit:cover;object-position:50% 88%}
 .k-js .ahero__ph .ph{clip-path:inset(0 0 0 100%);animation:wipe 1.3s .1s var(--ease) forwards}
-.ahero__ph figcaption{position:absolute;inset:auto var(--pad) 22px auto;max-width:26em;font-size:.88rem;background:rgba(6,13,21,.6);padding:6px 12px}
+.ahero__ph figcaption{position:absolute;inset:22px var(--pad) auto auto;max-width:26em;font-size:.88rem;background:rgba(6,13,21,.6);padding:6px 12px}
 .facts__src{display:block;font-weight:400;font-size:.85rem;color:var(--mute);margin-top:4px}
 @media (max-width:900px){
   .ahero{grid-template-columns:1fr;min-height:0}
   .ahero__ph{order:-1;height:52svh;min-height:300px}
   .ahero__txt{padding-top:30px}
   .ahero h1{font-size:clamp(3.4rem,16vw,5.4rem)}
-  .ahero__ph figcaption{inset:auto 12px 12px 12px}
+  .ahero__ph figcaption{inset:12px 12px auto 12px}
 }
 @media (prefers-reduced-motion:reduce){.k-js .ahero__ph .ph{animation:none;clip-path:none}}
