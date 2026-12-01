@@ -425,3 +425,10 @@ html:lang(ar) .ft__name{line-height:1.15;font-weight:700}
 @media (prefers-reduced-motion:reduce){.k-js .ahero__ph{animation:none;clip-path:none}.ahero__ph img{animation:none}}
 .ahero__box{align-content:end}
 @media (max-width:959px){.ahero{min-height:0}}
+/* tap targets */
+.hd__logo{min-height:44px}
+.hd__lang{min-width:44px}
+@media (max-width:999px){.hd__lang{min-width:44px}.ft a{min-height:44px;display:inline-flex;align-items:center;padding-block:0}}
+.k-visit__acts a,.more{min-height:44px}
+.motto__big em{color:#fff}
+.ft a{min-width:44px}
