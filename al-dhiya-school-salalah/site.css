@@ -410,3 +410,18 @@ html:lang(ar) .ft__name{line-height:1.15;font-weight:700}
 .ladder b{font:500 1.05rem/1.4 var(--k-display);color:#fff}
 .phero__txt>div{display:flex;flex-direction:column;gap:18px}
 @media (max-width:959px){.ladder{display:none}}
+
+/* about hero v2: photo band + plum block */
+.ahero{display:grid;grid-template-rows:auto 1fr;min-height:calc(100svh - 68px);background:var(--plum);color:#fff;overflow:hidden;align-items:stretch}
+.ahero::after{display:none}
+.ahero__ph{position:relative;margin:0;height:clamp(220px,36vw,500px);overflow:hidden}
+.ahero__ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 75%;animation:kb 20s var(--k-ease) both}
+.k-js .ahero__ph{clip-path:inset(0 0 100% 0);animation:wipe 1.3s .15s var(--k-ease) forwards}
+.ahero__cap{position:absolute;inset-inline-end:var(--pad);top:auto;bottom:14px;font-size:.8rem;background:rgba(30,21,25,.72);padding:6px 10px;color:#fff}
+.ahero__box{position:static;max-width:var(--max);width:100%;margin:0 auto;background:none;padding:clamp(30px,4.5vw,64px) var(--pad);display:grid;gap:18px 60px;align-items:end}
+.ahero__box p{margin-top:0;max-width:32em;font-size:clamp(1.05rem,1.4vw,1.2rem)}
+.ahero__motto{font:italic 400 clamp(1.4rem,2.4vw,2rem)/1.2 var(--k-display);color:#F3C766;margin-top:18px!important}
+@media (min-width:960px){.ahero{min-height:calc(100vh - 84px)}.ahero__box{grid-template-columns:1.1fr 1fr}}
+@media (prefers-reduced-motion:reduce){.k-js .ahero__ph{animation:none;clip-path:none}.ahero__ph img{animation:none}}
+.ahero__box{align-content:end}
+@media (max-width:959px){.ahero{min-height:0}}

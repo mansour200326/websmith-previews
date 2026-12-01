@@ -6,7 +6,7 @@
   document.querySelectorAll('[data-hours]').forEach(function(o){
     var h={};try{h=JSON.parse(o.getAttribute('data-hours'))}catch(e){}
     var spans=h[day]||[],open=spans.some(function(s){return now>=s[0]&&now<s[1]});
-    var row=o.querySelector('tr[data-day="'+day+'"]');if(row)row.classList.add('is-today');
+    o.querySelectorAll('tr[data-days]').forEach(function(r){if(r.getAttribute('data-days').split(',').indexOf(String(day))>-1)r.classList.add('is-today')});
     var b=o.querySelector('.badge');if(b){b.hidden=false;b.classList.add(open?'is-open':'is-shut');b.textContent=open?(o.getAttribute('data-open')||'Open now'):(o.getAttribute('data-shut')||'Closed now')}
   });
   var maps=document.querySelectorAll('.map');

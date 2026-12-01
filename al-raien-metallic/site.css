@@ -323,3 +323,8 @@ html:lang(en) body .ft li a[lang=ar]{display:inline-block!important;font-family:
 .strip .k-drag__meta{flex-direction:column;gap:4px;align-items:flex-start}
 .strip .k-drag__meta span{text-align:start;color:var(--mute)}
 .rx__name sup{font-size:.2em;vertical-align:top;position:relative;top:.35em;margin-left:.1em}
+.arch__cols li.h{font:500 .8rem var(--mono);color:var(--mute);border:0;padding:16px 0 4px;grid-column:1/-1}
+.wide{gap:clamp(24px,3vw,40px)}
+.wide__cols{display:grid;gap:24px}
+@media (min-width:980px){.wide__cols{grid-template-columns:minmax(0,1fr) minmax(0,1.1fr)}.wide__cols .food__list{grid-column:1/-1}}
+.wide .duo img{aspect-ratio:16/9}

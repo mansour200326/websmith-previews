@@ -171,7 +171,7 @@ p+p{margin-top:.9em}
 .mnav__panel a[aria-current=page]{color:var(--rose)}
 .mnav__panel a:hover{background:var(--paper)}
 @media (max-width:1060px){.hd__nav{display:none}.mnav{display:block}.hd__tools{margin-inline-start:auto}}
-@media (max-width:560px){.hd__in{height:64px;gap:10px}.hd__logo .mark{height:38px}.hd__name{font-size:.9rem}.hd__name small{font-size:.66rem}.hd__tel{display:none}}
+@media (max-width:560px){.hd__logo{flex:0 1 auto;min-width:0;gap:8px}.hd__tools{gap:0}.hd__lang{padding:12px 6px}html:lang(ar) .hd__name{font-size:.86rem}.hd__in{height:64px;gap:6px}.hd__logo .mark{height:38px}.hd__name{font-size:.9rem}.hd__name small{font-size:.66rem}.hd__tel{display:none}}
 
 /* ---------- buttons ---------- */
 .k-btn{border-radius:12px;font-weight:800;letter-spacing:.005em;min-height:52px}
@@ -494,3 +494,4 @@ bdi,.ltr{direction:ltr;unicode-bidi:isolate}
   .k-js .age__stack i{transform:none;transition:none}
   .tile--go,.tile--go:hover{transition:none;transform:none}
 }
+.dl dd{min-width:0;overflow-wrap:anywhere}
