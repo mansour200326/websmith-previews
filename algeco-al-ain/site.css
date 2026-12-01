@@ -303,3 +303,4 @@ html:lang(ar) .top a.top__lang[lang=en]{display:grid!important}
   .hero__grid{gap:6px}
   .hero h1{margin-top:14px}
 }
+@media (min-width:480px) and (max-width:899px){.foot__grid{grid-template-columns:1fr 1fr}}

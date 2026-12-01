@@ -25,7 +25,7 @@ a{color:inherit}
 .brand b{display:block;font:600 1.18rem/1 var(--k-display);letter-spacing:-.01em}
 .brand small{display:block;font-size:.74rem;color:var(--mute);margin-top:3px;letter-spacing:.01em}
 .nav{display:flex;gap:4px;margin-inline-start:auto}
-.nav a{display:inline-flex;align-items:center;min-height:44px;padding:0 12px;text-decoration:none;font-weight:700;font-size:.95rem;color:var(--ink)}
+.nav a{display:inline-flex;align-items:center;min-height:44px;padding:0 12px;white-space:nowrap;text-decoration:none;font-weight:700;font-size:.95rem;color:var(--ink)}
 .nav a[aria-current=page]{color:var(--leaf-dk);box-shadow:inset 0 -2px 0 var(--lime)}
 .hd__tel{display:inline-flex;align-items:center;min-height:44px;font-weight:700;text-decoration:none;font-variant-numeric:tabular-nums;white-space:nowrap}
 .hd__lang{display:inline-flex;align-items:center;justify-content:center;min-height:44px;min-width:44px;padding:0 10px;text-decoration:none;font:600 1rem "Tajawal",system-ui,sans-serif;border:1px solid var(--line);border-radius:3px}
@@ -95,14 +95,14 @@ a:hover .k-roll>span{transform:translateY(-50%)}
 @media (min-width:900px){.sec-head{grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);align-items:end}}
 
 /* ---------- hero (kit 02, restyled) ---------- */
-.hero{display:grid;grid-template-columns:1fr;gap:26px;padding:clamp(28px,4vw,56px) var(--pad) clamp(40px,5vw,64px);max-width:1480px;margin:0 auto;min-height:calc(100svh - 66px);align-content:end}
+.hero{display:grid;grid-template-columns:1fr;gap:26px;padding:clamp(28px,4vw,56px) var(--pad) clamp(40px,5vw,64px);max-width:1480px;margin:0 auto;min-height:min(calc(100svh - 66px),860px);align-content:center}
 .hero h1{font:500 clamp(4.4rem,15vw,12.5rem)/.84 var(--k-display);letter-spacing:-.045em}
 .hero h1 .k-mask{display:block;overflow:hidden;padding-bottom:.06em}
-.hero h1 .ital{font-style:italic;font-weight:400;color:var(--leaf)}
+.hero h1 .ital{font-style:italic;font-weight:400}
 .hero__sub{display:block;font:700 clamp(.95rem,1.3vw,1.1rem)/1.3 var(--k-body);letter-spacing:0;margin-top:18px;color:var(--ink)}
 .hero__lead{max-width:31em;font-size:clamp(1.05rem,1.4vw,1.2rem);color:var(--mute);margin-top:22px}
 .hero__acts{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
-.hero__photo{position:relative;overflow:hidden;aspect-ratio:4/5;background:var(--mist);border-radius:2px;margin:0}
+.hero__photo{position:relative;overflow:hidden;aspect-ratio:3/4;background:var(--mist);border-radius:2px;margin:0}
 .hero__photo img{width:100%;height:100%;object-fit:cover;object-position:38% 62%}
 .hero__photo figcaption{position:absolute;left:0;bottom:0;background:var(--paper);padding:8px 12px 0 0;font-size:.82rem;color:var(--mute)}
 [dir=rtl] .hero__photo figcaption{left:auto;right:0;padding:8px 0 0 12px}
@@ -128,6 +128,8 @@ a:hover .k-roll>span{transform:translateY(-50%)}
 .dock{display:none}
 @media (max-width:899px){
   .hero{min-height:0}
+  .nav a{font-size:.92rem;padding:0 10px}
+  .hero__lead{font-size:1.02rem}
   .hero__photo{aspect-ratio:1/1}
   .dock{display:grid;grid-template-columns:1fr 1fr;gap:1px;background:var(--forest);color:#fff;border-radius:3px;overflow:hidden;margin-top:-6px}
   .dock a{display:flex;flex-direction:column;gap:2px;padding:16px;text-decoration:none;background:var(--forest)}
@@ -301,13 +303,13 @@ a:hover .k-roll>span{transform:translateY(-50%)}
 /* ---------- footer ---------- */
 .ft{background:var(--forest);color:#d7e4d6;padding:clamp(60px,8vw,100px) 0 30px;font-size:.96rem}
 .ft__big{font:500 clamp(3rem,9vw,8rem)/.9 var(--k-display);letter-spacing:-.04em;color:#fff}
-.ft__big i{color:var(--lime);font-weight:400}
+.ft__big i{font-weight:400}
 .ft__ar{font:700 clamp(1.3rem,2.4vw,1.8rem)/1.5 "Tajawal",system-ui,sans-serif;color:var(--lime);margin-top:10px}
 .ft__grid{display:grid;gap:30px;margin-top:clamp(40px,6vw,70px);padding-top:30px;border-top:1px solid rgba(255,255,255,.16)}
 @media (min-width:800px){.ft__grid{grid-template-columns:repeat(4,1fr)}}
 .ft h3{font:700 .9rem var(--k-body);color:#fff;margin-bottom:10px}
 .ft ul{list-style:none;padding:0}
-.ft li a,.ft p a{display:inline-block;padding-block:11px;text-decoration:none}
+.ft li a,.ft p a{display:inline-block;padding-block:11px;min-width:44px;text-decoration:none}
 .ft li a:hover,.ft p a:hover{color:var(--lime)}
 .ft__note{margin-top:50px;padding-top:20px;border-top:1px solid rgba(255,255,255,.16);display:flex;flex-wrap:wrap;gap:10px 30px;justify-content:space-between;font-size:.84rem;color:#b5c8b4}
 

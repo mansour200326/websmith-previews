@@ -291,3 +291,9 @@ a:hover .k-roll>span{transform:translateY(-50%)}
 [lang=ar] .hd__lang{font-family:var(--body)}
 [dir=rtl] .hero__name .ln--3{text-align:start}
 .ltr{direction:ltr;unicode-bidi:isolate;display:inline-block}
+/* tap targets */
+.hd__book{min-height:46px}
+.hd__logo{padding-block:4px}
+.tlink{display:inline-flex;align-items:flex-end;min-height:44px;background-position:0 calc(100% - 6px)}
+.tlink:hover{animation:none;background-size:0 1px;transition:background-size .5s var(--ease)}
+.tlink{transition:background-size .5s var(--ease)}
