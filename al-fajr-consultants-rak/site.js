@@ -9,7 +9,12 @@
     var cs=getComputedStyle(wm),avail=wm.clientWidth-parseFloat(cs.paddingLeft)-parseFloat(cs.paddingRight);
     row.style.display='inline-block';wm.style.fontSize='100px';
     var w=row.getBoundingClientRect().width;row.style.display='';
-    if(w>0)wm.style.fontSize=Math.floor(avail/w*100*0.995*10)/10+'px';
+    if(w>0){
+      var fs=avail/w*100*0.995;
+      // Desktop: keep the wordmark short enough that the render gets about half of the first screen.
+      if(innerWidth>=900)fs=Math.min(fs,innerHeight*0.38);
+      wm.style.fontSize=Math.floor(fs*10)/10+'px';
+    }
   }
   if(wm){
     (document.fonts&&document.fonts.ready?document.fonts.ready:Promise.resolve()).then(fit);

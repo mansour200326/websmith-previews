@@ -36,12 +36,14 @@
 </nav>
 <main id="main">
 <section class="hero" aria-labelledby="hero-h">
+  <div class="hero__top">
   <h1 class="wm" id="hero-h"><span class="wm__row" aria-hidden="true" lang="en"><span class="wm__ch" style="--i:0">A</span><span class="wm__ch" style="--i:1">l</span><span class="wm__ch" style="--i:2">&nbsp;</span><span class="wm__ch" style="--i:3">F</span><span class="wm__ch" style="--i:4">a</span><span class="wm__ch" style="--i:5">j</span><span class="wm__ch" style="--i:6">r</span><span class="wm__ch wm__dot" style="--i:7">.</span></span><span class="sr">Al Fajr للاستشارات المعمارية والهندسية، رأس الخيمة</span></h1>
-  <div class="hero__ticks">
-    <p><span>استشارات معمارية وهندسية</span></p>
-    <p><span class="m">السير، رأس الخيمة</span></p>
-    <p><span class="m">الاثنين – السبت، <bdi dir="ltr">9:00–18:00</bdi></span></p>
-    <p><span><a class="k-link" href="tel:+97172082908">اتصل <bdi dir="ltr">07 208 2908</bdi></a></span></p>
+  <div class="hero__meta">
+    <p>استشارات معمارية وهندسية</p>
+    <p>السير، رأس الخيمة</p>
+    <p>الاثنين – السبت، <bdi dir="ltr">9:00–18:00</bdi></p>
+    <a class="k-btn hero__call" data-k-magnetic href="tel:+97172082908">اتصل <bdi dir="ltr">07 208 2908</bdi> <span class="k-arrow" aria-hidden="true">→</span></a>
+  </div>
   </div>
   <figure class="hero__fig">
     <img src="../img/render.webp" width="2400" height="1175" alt="تصميم ليلي من معرض أعمال Al Fajr: واجهة تجارية من طابقين بمداخل مقوّسة مضاءة ونوافذ بارزة وساحة مواقف" fetchpriority="high">
@@ -58,46 +60,30 @@
 </section>
 
 <section class="sec who" aria-labelledby="who-h">
-  <div class="who__h"><h2 class="h2" id="who-h" data-reveal="lines">من نحن</h2></div>
-  <div>
-    <p class="lede" data-reveal>فريق من المعماريين والمهندسين يعمل في كل مراحل التصميم وإدارة المشاريع، في مشاريع تجارية وسكنية لعملاء من القطاعين الحكومي والخاص.</p>
-    <div class="cols" style="margin-top:clamp(22px,3vw,40px)" data-reveal data-reveal-delay="100">
-      <p>في كل مشروع نجمع المالك ومن سيستخدم المبنى والمختصين على طاولة واحدة، ليشارك كل طرف ما يعرفه وما يحتاجه. البيت المستقل يأخذ نفس الاهتمام الذي يأخذه مشروع تخطيط عمراني كبير.</p>
-      <p>نعتبر أنفسنا عائلة من المختصين في مكتب بسيط قائم على العمل الجماعي، ويواصل فريقنا التعلّم بالتدريب والإرشاد والتعليم المستمر.</p>
-    </div>
-    <ul class="who__for" aria-label="لمن نعمل" data-reveal-stagger>
-      <li data-reveal><span>01</span>من يبني لأول مرة</li>
-      <li data-reveal><span>02</span>من يبني بيته</li>
-      <li data-reveal><span>03</span>المؤسسات الخدمية</li>
-      <li data-reveal><span>04</span>المطوّرون العقاريون</li>
-    </ul>
+  <div class="who__top">
+    <h2 class="h2" id="who-h" data-reveal="lines">من نحن</h2>
+    <p class="lede" data-reveal>معماريون ومهندسون في مكتب واحد، نتابع المشاريع التجارية والسكنية لعملاء من القطاعين الحكومي والخاص من أول رسمة حتى إدارة المشروع.</p>
   </div>
+  <ul class="who__for" aria-label="لمن نعمل" data-reveal-stagger>
+    <li data-reveal><span>01</span>من يبني لأول مرة</li>
+    <li data-reveal><span>02</span>من يبني بيته</li>
+    <li data-reveal><span>03</span>المؤسسات الخدمية</li>
+    <li data-reveal><span>04</span>المطوّرون العقاريون</li>
+  </ul>
 </section>
 
-<section class="k-acc" data-k-acc aria-labelledby="k-acc-h">
-  <div class="k-acc__head"><h2 class="h2" id="k-acc-h" data-reveal="lines">ماذا نقدّم</h2><a class="txtlink k-link" href="services.html">كل الخدمات <span class="k-arrow" aria-hidden="true">→</span></a></div>
-  <div class="k-acc__list">
-    <details class="k-acc__row" data-img="../img/render.webp">
-      <summary><span class="k-acc__n" dir="ltr">A-01</span><span class="k-acc__t">التصميم المعماري<small>بيوت ومبانٍ تجارية، تصميم يبدأ من الأرض والموقع</small></span><span class="k-acc__plus" aria-hidden="true"></span></summary>
-      <div class="k-acc__body"><ul><li>دراسة البرنامج والموقع والهوية والجوانب الفنية</li><li>من البيت المستقل إلى مشاريع التخطيط العمراني الكبيرة</li><li>مراجعة من لجنة التصميم العليا لدينا</li><li>الاستدامة جزء من التصميم من البداية</li></ul><p><a href="https://wa.me/971527600555?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20Al%20Fajr%D8%8C%20%D8%A3%D8%AD%D8%A8%20%D8%A3%D8%B3%D8%A3%D9%84%20%D8%B9%D9%86%20%D8%A7%D9%84%D8%AA%D8%B5%D9%85%D9%8A%D9%85%20%D8%A7%D9%84%D9%85%D8%B9%D9%85%D8%A7%D8%B1%D9%8A%20%D9%84%D9%85%D8%B4%D8%B1%D9%88%D8%B9%D9%8A.">اسأل عن التصميم على واتساب ←</a></p></div>
-    </details>
-    <details class="k-acc__row">
-      <summary><span class="k-acc__n" dir="ltr">S-02</span><span class="k-acc__t">الهندسة الإنشائية<small>الإنشاء يُدرس في نفس المكتب الذي يصمّم المبنى</small></span><span class="k-acc__plus" aria-hidden="true"></span></summary>
-      <div class="k-acc__body"><ul><li>التصميم المعماري والإنشائي يسيران معاً</li><li>مراجعة فنية في كل مرحلة</li></ul><p><a href="https://wa.me/971527600555?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20Al%20Fajr%D8%8C%20%D8%A3%D8%AD%D8%A8%20%D8%A3%D8%B3%D8%A3%D9%84%20%D8%B9%D9%86%20%D8%A7%D9%84%D9%87%D9%86%D8%AF%D8%B3%D8%A9%20%D8%A7%D9%84%D8%A5%D9%86%D8%B4%D8%A7%D8%A6%D9%8A%D8%A9.">اسأل عن الهندسة على واتساب ←</a></p></div>
-    </details>
-    <details class="k-acc__row" data-img="../img/detail-arches.webp">
-      <summary><span class="k-acc__n" dir="ltr">I-03</span><span class="k-acc__t">التصميم الداخلي<small>التصميم الداخلي من نفس المكتب</small></span><span class="k-acc__plus" aria-hidden="true"></span></summary>
-      <div class="k-acc__body"><ul><li>تصميم داخلي متناسق مع العمارة والإنشاء</li><li>للبيوت والمساحات التجارية</li></ul><p><a href="https://wa.me/971527600555?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20Al%20Fajr%D8%8C%20%D8%A3%D8%AD%D8%A8%20%D8%A3%D8%B3%D8%A3%D9%84%20%D8%B9%D9%86%20%D8%A7%D9%84%D8%AA%D8%B5%D9%85%D9%8A%D9%85%20%D8%A7%D9%84%D8%AF%D8%A7%D8%AE%D9%84%D9%8A.">اسأل عن التصميم الداخلي على واتساب ←</a></p></div>
-    </details>
-    <details class="k-acc__row" data-img="../img/detail-bay.webp">
-      <summary><span class="k-acc__n" dir="ltr">V-04</span><span class="k-acc__t">BIM ومناظير ثلاثية الأبعاد وجولات<small>شاهد المبنى قبل أن يُبنى</small></span><span class="k-acc__plus" aria-hidden="true"></span></summary>
-      <div class="k-acc__body"><ul><li>نماذج BIM</li><li>مناظير للمبنى بعد اكتماله</li><li>جولات مصوّرة داخل التصميم</li></ul><p><a href="https://wa.me/971527600555?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20Al%20Fajr%D8%8C%20%D8%A3%D8%AD%D8%A8%20%D8%A3%D8%B3%D8%A3%D9%84%20%D8%B9%D9%86%20%D8%A7%D9%84%D9%85%D9%86%D8%A7%D8%B8%D9%8A%D8%B1%20%D8%AB%D9%84%D8%A7%D8%AB%D9%8A%D8%A9%20%D8%A7%D9%84%D8%A3%D8%A8%D8%B9%D8%A7%D8%AF%20%D9%84%D9%85%D8%B4%D8%B1%D9%88%D8%B9%D9%8A.">اسأل عن المناظير على واتساب ←</a></p></div>
-    </details>
-    <details class="k-acc__row">
-      <summary><span class="k-acc__n" dir="ltr">P-05</span><span class="k-acc__t">إدارة المشروع والتنفيذ<small>نبقى مع المشروع بعد الرسومات</small></span><span class="k-acc__plus" aria-hidden="true"></span></summary>
-      <div class="k-acc__body"><ul><li>إدارة المشروع في كل مراحله</li><li>إدارة التنفيذ</li><li>لمن يبني لأول مرة وللمطوّرين</li></ul><p><a href="https://wa.me/971527600555?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20Al%20Fajr%D8%8C%20%D8%A3%D8%AD%D8%A8%20%D8%A3%D8%B3%D8%A3%D9%84%20%D8%B9%D9%86%20%D8%A5%D8%AF%D8%A7%D8%B1%D8%A9%20%D8%A7%D9%84%D9%85%D8%B4%D8%A7%D8%B1%D9%8A%D8%B9.">اسأل عن إدارة المشروع على واتساب ←</a></p></div>
-    </details>
+<section class="idx" aria-labelledby="idx-h">
+  <div class="idx__head">
+    <h2 class="h2" id="idx-h" data-reveal="lines">ماذا نقدّم</h2>
+    <p data-reveal>خمس خدمات من مكتب واحد في السير. نفس الفريق يرسم ويراجع ويدير العمل. <a class="k-link" href="services.html">كل الخدمات <span class="k-arrow" aria-hidden="true">→</span></a></p>
   </div>
+  <ol class="idx__list">
+    <li data-reveal><a href="services.html#architecture"><span class="idx__tag" aria-hidden="true" dir="ltr">A-01</span><span class="idx__t"><b>التصميم المعماري</b><span>بيوت ومبانٍ تجارية، تصميم يبدأ من الأرض والشارع واحتياجك.</span></span><span class="idx__dwg"><svg class="dwg" viewBox="0 0 200 120" aria-hidden="true" focusable="false"><path class="ax" pathLength="1" d="M4 108H196"/><path pathLength="1" d="M22 108V42H178V108"/><path pathLength="1" d="M22 48H178M22 76H178"/><path pathLength="1" d="M40 108V90A12 12 0 0 1 64 90V108M136 108V90A12 12 0 0 1 160 90V108"/><path pathLength="1" d="M91 108V88H109V108"/><path pathLength="1" d="M34 54H58V70H34ZM88 54H112V70H88ZM142 54H166V70H142Z"/><path pathLength="1" d="M31 70H61M85 70H115M139 70H169"/><path class="ax" pathLength="1" d="M22 26H178M22 22V30M178 22V30"/></svg></span><span class="idx__go k-arrow" aria-hidden="true">→</span></a></li>
+    <li data-reveal><a href="services.html#structure"><span class="idx__tag" aria-hidden="true" dir="ltr">S-02</span><span class="idx__t"><b>الهندسة الإنشائية</b><span>الإنشاء يُدرس في نفس المكتب الذي يصمّم المبنى.</span></span><span class="idx__dwg"><svg class="dwg" viewBox="0 0 200 120" aria-hidden="true" focusable="false"><path class="ax" pathLength="1" d="M40 24V112M100 24V112M160 24V112M22 44H178M22 94H178"/><path pathLength="1" d="M40 44H160M40 94H160M40 44V94M160 44V94M100 44V94"/><path pathLength="1" d="M100 44L160 94M160 44L100 94"/><path class="col" pathLength="1" d="M36 40h8v8h-8zM96 40h8v8h-8zM156 40h8v8h-8zM36 90h8v8h-8zM96 90h8v8h-8zM156 90h8v8h-8z"/><circle class="ax" pathLength="1" cx="40" cy="14" r="7"/><circle class="ax" pathLength="1" cx="100" cy="14" r="7"/><circle class="ax" pathLength="1" cx="160" cy="14" r="7"/><circle class="ax" pathLength="1" cx="12" cy="44" r="7"/><circle class="ax" pathLength="1" cx="12" cy="94" r="7"/><g class="lbl"><text x="40" y="17">A</text><text x="100" y="17">B</text><text x="160" y="17">C</text><text x="12" y="47">1</text><text x="12" y="97">2</text></g></svg></span><span class="idx__go k-arrow" aria-hidden="true">→</span></a></li>
+    <li data-reveal><a href="services.html#interiors"><span class="idx__tag" aria-hidden="true" dir="ltr">I-03</span><span class="idx__t"><b>التصميم الداخلي</b><span>التصميم الداخلي من نفس الفريق الذي يصمّم المبنى، للبيوت والمساحات التجارية.</span></span><span class="idx__dwg"><svg class="dwg" viewBox="0 0 200 120" aria-hidden="true" focusable="false"><path pathLength="1" d="M20 12H180V108H20Z"/><path pathLength="1" d="M25 17H175V103H25Z"/><path class="ax" pathLength="1" d="M118 12V17M162 12V17M118 14.5H162"/><path pathLength="1" d="M42 103V83M42 83A20 20 0 0 1 62 103"/><path pathLength="1" d="M36 32H76V58H36Z"/><path pathLength="1" d="M40 26H50V30H40ZM62 26H72V30H62ZM40 60H50V64H40ZM62 60H72V64H62Z"/><path pathLength="1" d="M108 76H164V96H108ZM108 82H164"/><circle pathLength="1" cx="136" cy="52" r="10"/></svg></span><span class="idx__go k-arrow" aria-hidden="true">→</span></a></li>
+    <li data-reveal><a href="services.html#visualisation"><span class="idx__tag" aria-hidden="true" dir="ltr">V-04</span><span class="idx__t"><b>BIM ومناظير ثلاثية الأبعاد وجولات</b><span>شاهد المبنى قبل أن يُبنى: نماذج ومناظير وجولات داخل التصميم.</span></span><span class="idx__dwg"><svg class="dwg" viewBox="0 0 200 120" aria-hidden="true" focusable="false"><path class="hid" d="M44 84L100 56L156 84M100 56V10"/><path pathLength="1" d="M44 84L100 112L156 84"/><path pathLength="1" d="M44 84V38M100 112V66M156 84V38"/><path pathLength="1" d="M44 38L100 10L156 38L100 66Z"/><path pathLength="1" d="M44 61L100 89L156 61"/><path pathLength="1" d="M58 76V58L72 65V83ZM128 83V65L142 58V76Z"/></svg></span><span class="idx__go k-arrow" aria-hidden="true">→</span></a></li>
+    <li data-reveal><a href="services.html#management"><span class="idx__tag" aria-hidden="true" dir="ltr">P-05</span><span class="idx__t"><b>إدارة المشروع والتنفيذ</b><span>نبقى مع المشروع بعد الرسومات، في كل مراحله.</span></span><span class="idx__dwg"><svg class="dwg" viewBox="0 0 200 120" aria-hidden="true" focusable="false"><path class="ax" pathLength="1" d="M18 106H186M18 102V110M50 102V110M82 102V110M114 102V110M146 102V110M178 102V110"/><path pathLength="1" d="M18 16H70V26H18Z"/><path pathLength="1" d="M52 36H112V46H52Z"/><path pathLength="1" d="M94 56H148V66H94Z"/><path pathLength="1" d="M134 76H178V86H134Z"/><path class="ax" pathLength="1" d="M70 21H76V41H52M112 41H118V61M148 61H154V81"/><path class="ms" pathLength="1" d="M184 75L190 81L184 87L178 81Z"/><path class="ax" pathLength="1" d="M100 8V98"/></svg></span><span class="idx__go k-arrow" aria-hidden="true">→</span></a></li>
+  </ol>
 </section>
 
 <section class="method" aria-labelledby="method-h">
@@ -115,18 +101,6 @@
       </div>
       <p class="method__note" data-reveal>في مراحل أساسية تراجع لجان التصميم العليا العمل، وندعو مراجعين من خارج المكتب لرأي مستقل.</p>
     </div>
-  </div>
-</section>
-
-<section class="work" aria-labelledby="work-h">
-  <div class="work__head">
-    <h2 class="h2" id="work-h" data-reveal="lines">من معرض أعمالنا</h2>
-    <p data-reveal>ثلاث لقطات قريبة من التصميم الليلي أعلى الصفحة: واجهة تجارية بمداخل مقوّسة، ونوافذ بارزة في الطابق العلوي، وساحة مواقف أمامها.</p>
-  </div>
-  <div class="work__grid">
-    <figure class="work__a" data-reveal="clip"><img src="../img/detail-arches.webp" width="1600" height="1080" loading="lazy" alt="تفصيل من التصميم: مدخلان مقوّسان بزخارف وإضاءة علوية"><figcaption><b>تفصيل A</b><span>مداخل مقوّسة تحت الإضاءة</span></figcaption></figure>
-    <figure class="work__b" data-reveal="clip" data-reveal-delay="120"><img src="../img/detail-bay.webp" width="2080" height="1600" loading="lazy" alt="تفصيل من التصميم: نوافذ بارزة في الطابق العلوي فوق نوافذ مقوّسة"><figcaption><b>تفصيل B</b><span>نوافذ بارزة في الطابق العلوي</span></figcaption></figure>
-    <figure class="work__c" data-reveal="clip" data-reveal-delay="60"><img src="../img/detail-lamps.webp" width="1320" height="920" loading="lazy" alt="تفصيل من التصميم: أعمدة إنارة وأشجار وإضاءة أرضية على امتداد الواجهة"><figcaption><b>تفصيل C</b><span>أعمدة إنارة ونباتات على الواجهة</span></figcaption></figure>
   </div>
 </section>
 

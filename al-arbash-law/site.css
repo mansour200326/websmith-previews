@@ -67,10 +67,12 @@ bdi,.ltr{direction:ltr;unicode-bidi:isolate}
 .hero h1 .l2{padding-inline-start:12vw}
 .hero h1 em{font-style:italic}
 .hero__ar{font:600 clamp(1.9rem,5.6vw,3.6rem)/1.3 var(--ar-display);color:var(--marine);margin-top:clamp(10px,2vw,22px)}
-.hero__ph{position:relative;overflow:hidden;margin:22px calc(var(--pad) * -1) 0;aspect-ratio:16/7;background:var(--marine)}
-.hero__ph img{width:100%;height:100%;object-fit:cover}
-.hero__ph picture{display:block;width:100%;height:100%}
-.hero__cap{position:absolute;inset-inline-start:var(--pad);top:12px;color:#fff;font-size:.76rem;line-height:1.35;max-width:24em;text-shadow:0 1px 8px rgba(0,0,0,.5)}
+.hero__ph{position:relative;overflow:hidden;margin:22px calc(var(--pad) * -1) 0;background:var(--paper)}
+.hero__ph img{width:100%;height:100%;object-fit:cover;object-position:60% 30%}
+.hero__ph picture{display:block;width:100%;aspect-ratio:4/3;overflow:hidden;background:#6E9BC4}
+.hero__cap{position:static;padding:10px var(--pad) 12px;background:var(--paper);color:var(--mute);font-size:.8rem;line-height:1.45;border-top:1px solid var(--rule)}
+.hero__credit{display:block;font-size:.74rem;color:var(--mute)}
+.hero__credit a{color:inherit;text-decoration:underline;text-underline-offset:2px}
 .hero__foot{display:grid;grid-template-columns:1fr;border-top:1px solid var(--rule);margin:0 calc(var(--pad) * -1)}
 .hero__foot>*{padding:20px var(--pad)}
 .hero__lead{font-size:clamp(1.05rem,1.5vw,1.25rem);line-height:1.55;max-width:31em}
@@ -86,8 +88,10 @@ bdi,.ltr{direction:ltr;unicode-bidi:isolate}
   .hero__ar{padding-inline-start:16%}
   .hero__ph{grid-column:10/13;grid-row:1/3;margin:calc(clamp(30px,4vw,56px) * -1) calc(var(--pad) * -1) 0 0;aspect-ratio:auto;min-height:100%;border-inline-start:1px solid var(--rule)}
   [dir=rtl] .hero__ph{margin:calc(clamp(30px,4vw,56px) * -1) 0 0 calc(var(--pad) * -1)}
-  .hero__ph picture{position:absolute;inset:0}
-  .hero__cap{top:auto;bottom:0;inset-inline:0;max-width:none;padding:12px 16px;background:rgba(94,18,15,.9);text-shadow:none}
+  .hero__ph picture{position:absolute;inset:0;aspect-ratio:auto}
+  .hero__ph img{object-position:62% 50%}
+  .hero__cap{position:absolute;bottom:0;inset-inline:0;padding:12px 16px;background:rgba(94,18,15,.92);color:#fff;border-top:0}
+  .hero__credit{color:#F6D7C8}
   .hero__foot{grid-column:1/10;grid-row:2;grid-template-columns:1.25fr 1fr;margin:clamp(26px,3vw,40px) 0 0 calc(var(--pad) * -1)}
   [dir=rtl] .hero__foot{margin:clamp(26px,3vw,40px) calc(var(--pad) * -1) 0 0}
   .hero__foot>*{padding:28px var(--pad) 34px}
@@ -163,7 +167,7 @@ h2.h{font:400 clamp(2.6rem,6.4vw,5.6rem)/.95 var(--serif);letter-spacing:-.025em
 .hist .k-story__step p{font-size:1.05rem;color:var(--mute)}
 .hist .k-story__n{color:var(--rust)}
 .hist .k-story__step:not(.is-on) .k-story__n{color:var(--mute)}
-@media (min-width:900px){.year{display:none}.hist .k-story__step{min-height:52vh}}
+@media (min-width:900px){.year{display:none}.hist .k-story__step{min-height:40vh}.hist .k-story__steps{padding:10vh 0 22vh}}
 
 /* partners: the one flooded section */
 .roll{background:var(--marine);color:#fff;border-bottom:0}
@@ -275,9 +279,17 @@ h2.h{font:400 clamp(2.6rem,6.4vw,5.6rem)/.95 var(--serif);letter-spacing:-.025em
 [lang=ar] .stmt__side,[lang=ar] .hero__lead{line-height:1.9}
 [lang=ar] .hist .k-story__media figure span{font-size:1.1rem}
 [lang=ar] .hero__cap{font-size:.85rem}
+[lang=ar] .hero__credit{font-family:var(--sans);font-size:.74rem}
 
 /* 44px tap targets on phones */
 @media (max-width:899px){
   .bigtel,.mail,.area__call,.more,.ftr__cols a,.dl dd a,.stmt__side a,.ppl a{display:inline-flex;align-items:center;min-height:44px;min-width:44px;gap:.35em}
   .ftr__cols li{padding-block:2px}
 }
+
+/* map: the button stays at every width until the map is loaded */
+.find .k-visit__map button{position:relative;z-index:2}
+.find .k-visit__map iframe:not(.is-on){pointer-events:none}
+/* stacked statement (about: the office) */
+.stmt--stack{grid-template-columns:1fr!important;align-items:start!important;gap:clamp(22px,3vw,36px)!important}
+.stmt--stack .stmt__big{max-width:26em}

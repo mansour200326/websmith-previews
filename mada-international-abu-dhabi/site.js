@@ -82,6 +82,8 @@
   if(RM||!('IntersectionObserver' in window)){els.forEach(function(e){e.classList.add('is-in')});return}
   // clip reveals are fully clipped (zero visible area), which IntersectionObserver never reports, so watch their parent
   var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){(e.target.__kRv||[e.target]).forEach(function(x){x.classList.add('is-in')});io.unobserve(e.target)}})},{rootMargin:'0px 0px -10% 0px',threshold:0});
+  // hero items sit at the bottom edge of the first screen (inside the -10% margin): reveal them on load
+  [].forEach.call(document.querySelectorAll('.hero [data-reveal]:not([data-reveal=lines])'),function(e){requestAnimationFrame(function(){e.classList.add('is-in')})});
   els.forEach(function(e){var t=e.getAttribute('data-reveal')==='clip'&&e.parentElement?e.parentElement:e;(t.__kRv=t.__kRv||[]).push(e);io.observe(t)});
   // parallax
   var px=[].slice.call(document.querySelectorAll('[data-speed]'));

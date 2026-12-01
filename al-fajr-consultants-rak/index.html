@@ -38,12 +38,14 @@
 <main id="main">
 <!-- Hero: edge-to-edge wordmark (ref: SANTAL, Awwwards SOTD) + their own render, kit 01 Ken Burns inside a clip wipe. -->
 <section class="hero" aria-labelledby="hero-h">
+  <div class="hero__top">
   <h1 class="wm" id="hero-h"><span class="wm__row" aria-hidden="true"><span class="wm__ch" style="--i:0">A</span><span class="wm__ch" style="--i:1">l</span><span class="wm__ch" style="--i:2">&nbsp;</span><span class="wm__ch" style="--i:3">F</span><span class="wm__ch" style="--i:4">a</span><span class="wm__ch" style="--i:5">j</span><span class="wm__ch" style="--i:6">r</span><span class="wm__ch wm__dot" style="--i:7">.</span></span><span class="sr">Al Fajr Architectural &amp; Engineering Consultants LLC, Ras Al Khaimah</span></h1>
-  <div class="hero__ticks">
-    <p><span>Architectural &amp; engineering consultants</span></p>
-    <p><span class="m">Al Seer, Ras Al Khaimah</span></p>
-    <p><span class="m">Mon–Sat, 9:00–18:00</span></p>
-    <p><span><a class="k-link" href="tel:+97172082908">Call 07 208 2908</a></span></p>
+  <div class="hero__meta">
+    <p>Architectural &amp; engineering consultants</p>
+    <p>Al Seer, Ras Al Khaimah</p>
+    <p>Mon–Sat, 9:00–18:00</p>
+    <a class="k-btn hero__call" data-k-magnetic href="tel:+97172082908">Call 07 208 2908 <span class="k-arrow" aria-hidden="true">→</span></a>
+  </div>
   </div>
   <figure class="hero__fig">
     <img src="img/render.webp" width="2400" height="1175" alt="Night render from Al Fajr's gallery: a two-storey commercial frontage with lit arched entrances, bay windows and a parking court" fetchpriority="high">
@@ -59,49 +61,33 @@
   </div>
 </section>
 
-<!-- Who we are: their own about text, rewritten plainly -->
+<!-- Who we are: one sentence from their about text + the four client types from their mission -->
 <section class="sec who" aria-labelledby="who-h">
-  <div class="who__h"><h2 class="h2" id="who-h" data-reveal="lines">Who we are</h2></div>
-  <div>
-    <p class="lede" data-reveal>A team of architects and engineers working across every phase of design and project management, on commercial and residential projects for public and private clients.</p>
-    <div class="cols" style="margin-top:clamp(22px,3vw,40px)" data-reveal data-reveal-delay="100">
-      <p>On each project we bring the owner, the people who will use the building and the professionals around one table, so everyone shares what they know and what they need. A single-family house gets the same approach as a large urban design project.</p>
-      <p>We think of ourselves as a family of professionals in an informal, team-based office. Our staff keep learning through training, coaching and continued education. <a class="k-link" href="about.html">More about us</a></p>
-    </div>
-    <ul class="who__for" aria-label="Who we work for" data-reveal-stagger>
-      <li data-reveal><span>01</span>First-time clients</li>
-      <li data-reveal><span>02</span>Home-builders</li>
-      <li data-reveal><span>03</span>Service organisations</li>
-      <li data-reveal><span>04</span>Property developers</li>
-    </ul>
+  <div class="who__top">
+    <h2 class="h2" id="who-h" data-reveal="lines">Who we are</h2>
+    <p class="lede" data-reveal>Architects and engineers in one office, taking commercial and residential projects for public and private clients from the first drawing through project management. <a class="k-link who__more" href="about.html">More about us</a></p>
   </div>
+  <ul class="who__for" aria-label="Who we work for" data-reveal-stagger>
+    <li data-reveal><span>01</span>First-time clients</li>
+    <li data-reveal><span>02</span>Home-builders</li>
+    <li data-reveal><span>03</span>Service organisations</li>
+    <li data-reveal><span>04</span>Property developers</li>
+  </ul>
 </section>
 
-<!-- Services: kit 11 accordion, restyled as a drawing schedule. Previews are their own render and crops. -->
-<section class="k-acc" data-k-acc aria-labelledby="k-acc-h">
-  <div class="k-acc__head"><h2 class="h2" id="k-acc-h" data-reveal="lines">What we do</h2><a class="txtlink k-link" href="services.html">All services <span class="k-arrow" aria-hidden="true">→</span></a></div>
-  <div class="k-acc__list">
-    <details class="k-acc__row" data-img="img/render.webp">
-      <summary><span class="k-acc__n">A-01</span><span class="k-acc__t">Architectural design<small>Homes and commercial buildings, designed from the site up</small></span><span class="k-acc__plus" aria-hidden="true"></span></summary>
-      <div class="k-acc__body"><ul><li>Research into program, context, image and technical needs</li><li>Single-family houses to larger urban design projects</li><li>Checked by our senior design review committee</li><li>Sustainability built in from the start</li></ul><p><a href="https://wa.me/971527600555?text=Hello%20Al%20Fajr%2C%20I%20would%20like%20to%20ask%20about%20architectural%20design%20for%20my%20project.">Ask about a design on WhatsApp →</a></p></div>
-    </details>
-    <details class="k-acc__row">
-      <summary><span class="k-acc__n">S-02</span><span class="k-acc__t">Structural engineering<small>The engineering worked out in the same office as the design</small></span><span class="k-acc__plus" aria-hidden="true"></span></summary>
-      <div class="k-acc__body"><ul><li>Architecture and structure developed together</li><li>Technical checks at each design review</li></ul><p><a href="https://wa.me/971527600555?text=Hello%20Al%20Fajr%2C%20I%20would%20like%20to%20ask%20about%20structural%20engineering.">Ask about engineering on WhatsApp →</a></p></div>
-    </details>
-    <details class="k-acc__row" data-img="img/detail-arches.webp">
-      <summary><span class="k-acc__n">I-03</span><span class="k-acc__t">Interior design<small>Interiors from the same office as the architecture</small></span><span class="k-acc__plus" aria-hidden="true"></span></summary>
-      <div class="k-acc__body"><ul><li>Interior design alongside the architecture and structure</li><li>For homes and commercial spaces</li></ul><p><a href="https://wa.me/971527600555?text=Hello%20Al%20Fajr%2C%20I%20would%20like%20to%20ask%20about%20interior%20design.">Ask about interiors on WhatsApp →</a></p></div>
-    </details>
-    <details class="k-acc__row" data-img="img/detail-bay.webp">
-      <summary><span class="k-acc__n">V-04</span><span class="k-acc__t">BIM, 3D renders and walk-throughs<small>See the building before it is built</small></span><span class="k-acc__plus" aria-hidden="true"></span></summary>
-      <div class="k-acc__body"><ul><li>BIM models of the design</li><li>Rendered views of the finished building</li><li>Walk-through renders you can move through</li></ul><p><a href="https://wa.me/971527600555?text=Hello%20Al%20Fajr%2C%20I%20would%20like%20to%20ask%20about%203D%20renders%20for%20my%20project.">Ask about renders on WhatsApp →</a></p></div>
-    </details>
-    <details class="k-acc__row">
-      <summary><span class="k-acc__n">P-05</span><span class="k-acc__t">Project and construction management<small>We stay with the project after the drawings</small></span><span class="k-acc__plus" aria-hidden="true"></span></summary>
-      <div class="k-acc__body"><ul><li>Project management through every phase</li><li>Construction management</li><li>For owners building for the first time and for developers</li></ul><p><a href="https://wa.me/971527600555?text=Hello%20Al%20Fajr%2C%20I%20would%20like%20to%20ask%20about%20project%20management.">Ask about project management on WhatsApp →</a></p></div>
-    </details>
+<!-- Services index: type-led drawing schedule. Line drawings are illustrative schematics drawn for this concept, not their projects. -->
+<section class="idx" aria-labelledby="idx-h">
+  <div class="idx__head">
+    <h2 class="h2" id="idx-h" data-reveal="lines">What we do</h2>
+    <p data-reveal>Five services from one office in Al Seer. The same team draws, checks and manages the work. <a class="k-link" href="services.html">All services <span class="k-arrow" aria-hidden="true">→</span></a></p>
   </div>
+  <ol class="idx__list">
+    <li data-reveal><a href="services.html#architecture"><span class="idx__tag" aria-hidden="true" dir="ltr">A-01</span><span class="idx__t"><b>Architectural design</b><span>Homes and commercial buildings, designed from the plot, the street and the brief.</span></span><span class="idx__dwg"><svg class="dwg" viewBox="0 0 200 120" aria-hidden="true" focusable="false"><path class="ax" pathLength="1" d="M4 108H196"/><path pathLength="1" d="M22 108V42H178V108"/><path pathLength="1" d="M22 48H178M22 76H178"/><path pathLength="1" d="M40 108V90A12 12 0 0 1 64 90V108M136 108V90A12 12 0 0 1 160 90V108"/><path pathLength="1" d="M91 108V88H109V108"/><path pathLength="1" d="M34 54H58V70H34ZM88 54H112V70H88ZM142 54H166V70H142Z"/><path pathLength="1" d="M31 70H61M85 70H115M139 70H169"/><path class="ax" pathLength="1" d="M22 26H178M22 22V30M178 22V30"/></svg></span><span class="idx__go k-arrow" aria-hidden="true">→</span></a></li>
+    <li data-reveal><a href="services.html#structure"><span class="idx__tag" aria-hidden="true" dir="ltr">S-02</span><span class="idx__t"><b>Structural engineering</b><span>The structure worked out in the same office as the architecture.</span></span><span class="idx__dwg"><svg class="dwg" viewBox="0 0 200 120" aria-hidden="true" focusable="false"><path class="ax" pathLength="1" d="M40 24V112M100 24V112M160 24V112M22 44H178M22 94H178"/><path pathLength="1" d="M40 44H160M40 94H160M40 44V94M160 44V94M100 44V94"/><path pathLength="1" d="M100 44L160 94M160 44L100 94"/><path class="col" pathLength="1" d="M36 40h8v8h-8zM96 40h8v8h-8zM156 40h8v8h-8zM36 90h8v8h-8zM96 90h8v8h-8zM156 90h8v8h-8z"/><circle class="ax" pathLength="1" cx="40" cy="14" r="7"/><circle class="ax" pathLength="1" cx="100" cy="14" r="7"/><circle class="ax" pathLength="1" cx="160" cy="14" r="7"/><circle class="ax" pathLength="1" cx="12" cy="44" r="7"/><circle class="ax" pathLength="1" cx="12" cy="94" r="7"/><g class="lbl"><text x="40" y="17">A</text><text x="100" y="17">B</text><text x="160" y="17">C</text><text x="12" y="47">1</text><text x="12" y="97">2</text></g></svg></span><span class="idx__go k-arrow" aria-hidden="true">→</span></a></li>
+    <li data-reveal><a href="services.html#interiors"><span class="idx__tag" aria-hidden="true" dir="ltr">I-03</span><span class="idx__t"><b>Interior design</b><span>Interiors from the team that designs the building, for homes and commercial spaces.</span></span><span class="idx__dwg"><svg class="dwg" viewBox="0 0 200 120" aria-hidden="true" focusable="false"><path pathLength="1" d="M20 12H180V108H20Z"/><path pathLength="1" d="M25 17H175V103H25Z"/><path class="ax" pathLength="1" d="M118 12V17M162 12V17M118 14.5H162"/><path pathLength="1" d="M42 103V83M42 83A20 20 0 0 1 62 103"/><path pathLength="1" d="M36 32H76V58H36Z"/><path pathLength="1" d="M40 26H50V30H40ZM62 26H72V30H62ZM40 60H50V64H40ZM62 60H72V64H62Z"/><path pathLength="1" d="M108 76H164V96H108ZM108 82H164"/><circle pathLength="1" cx="136" cy="52" r="10"/></svg></span><span class="idx__go k-arrow" aria-hidden="true">→</span></a></li>
+    <li data-reveal><a href="services.html#visualisation"><span class="idx__tag" aria-hidden="true" dir="ltr">V-04</span><span class="idx__t"><b>BIM, 3D renders and walk-throughs</b><span>See the building before it is built: models, rendered views, walk-throughs.</span></span><span class="idx__dwg"><svg class="dwg" viewBox="0 0 200 120" aria-hidden="true" focusable="false"><path class="hid" d="M44 84L100 56L156 84M100 56V10"/><path pathLength="1" d="M44 84L100 112L156 84"/><path pathLength="1" d="M44 84V38M100 112V66M156 84V38"/><path pathLength="1" d="M44 38L100 10L156 38L100 66Z"/><path pathLength="1" d="M44 61L100 89L156 61"/><path pathLength="1" d="M58 76V58L72 65V83ZM128 83V65L142 58V76Z"/></svg></span><span class="idx__go k-arrow" aria-hidden="true">→</span></a></li>
+    <li data-reveal><a href="services.html#management"><span class="idx__tag" aria-hidden="true" dir="ltr">P-05</span><span class="idx__t"><b>Project and construction management</b><span>We stay with the project after the drawings, through every phase.</span></span><span class="idx__dwg"><svg class="dwg" viewBox="0 0 200 120" aria-hidden="true" focusable="false"><path class="ax" pathLength="1" d="M18 106H186M18 102V110M50 102V110M82 102V110M114 102V110M146 102V110M178 102V110"/><path pathLength="1" d="M18 16H70V26H18Z"/><path pathLength="1" d="M52 36H112V46H52Z"/><path pathLength="1" d="M94 56H148V66H94Z"/><path pathLength="1" d="M134 76H178V86H134Z"/><path class="ax" pathLength="1" d="M70 21H76V41H52M112 41H118V61M148 61H154V81"/><path class="ms" pathLength="1" d="M184 75L190 81L184 87L178 81Z"/><path class="ax" pathLength="1" d="M100 8V98"/></svg></span><span class="idx__go k-arrow" aria-hidden="true">→</span></a></li>
+  </ol>
 </section>
 
 <!-- Method: blue flood. Four words are their own ("program, context, image and technical considerations"). Ref: LPAS (Awwwards SOTD). -->
@@ -120,19 +106,6 @@
       </div>
       <p class="method__note" data-reveal>At key points, senior design review committees go through the work, and we invite experienced reviewers from outside the firm for an independent view.</p>
     </div>
-  </div>
-</section>
-
-<!-- Gallery: their only published render, shown whole and as two crops -->
-<section class="work" aria-labelledby="work-h">
-  <div class="work__head">
-    <h2 class="h2" id="work-h" data-reveal="lines">From our gallery</h2>
-    <p data-reveal>Three close-ups from the night render at the top of this page: a commercial frontage with arched entrances, bay windows on the upper floor and a parking court in front.</p>
-  </div>
-  <div class="work__grid">
-    <figure class="work__a" data-reveal="clip"><img src="img/detail-arches.webp" width="1600" height="1080" loading="lazy" alt="Detail of the render: two arched entrances with decorative panels, downlights and a car parked in front"><figcaption><b>Detail A</b><span>Arched entrances under lit canopies</span></figcaption></figure>
-    <figure class="work__b" data-reveal="clip" data-reveal-delay="120"><img src="img/detail-bay.webp" width="2080" height="1600" loading="lazy" alt="Detail of the render: framed bay windows on the upper floor above arched ground-floor windows"><figcaption><b>Detail B</b><span>Upper-floor bay windows</span></figcaption></figure>
-    <figure class="work__c" data-reveal="clip" data-reveal-delay="60"><img src="img/detail-lamps.webp" width="1320" height="920" loading="lazy" alt="Detail of the render: street lamps, trimmed trees and ground lights along the facade"><figcaption><b>Detail C</b><span>Lamps and planting</span></figcaption></figure>
   </div>
 </section>
 
