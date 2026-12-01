@@ -299,8 +299,11 @@ a{color:inherit}
 @media (max-width:760px){.made-sec .k-drag__card,.made-sec .k-drag__card:nth-child(3n+2){flex-basis:78vw}}
 /* yard: figure top-aligned with 1984, about 60% of the column */
 .yard{align-items:start;grid-template-columns:minmax(0,.8fr) minmax(0,1.05fr)}
-.yard .k-fx-wrap{margin-top:.6rem;position:sticky;top:96px}
-@media (max-width:860px){.yard .k-fx-wrap{position:static;max-width:520px}}
+.yard__fig{margin:.6rem 0 0}
+.yard__fig img{width:100%;aspect-ratio:4/5;object-fit:cover;object-position:50% 40%}
+.yard__fig figcaption{font:500 .8rem/1.4 var(--mono);color:var(--mute);padding-top:10px}
+:lang(ar) .yard__fig figcaption{font:500 .9rem/1.5 var(--body)}
+@media (max-width:860px){.yard__fig img{aspect-ratio:4/3}}
 /* yard map facade: ink map tile + pin */
 .yardmap{background:#151816 url(img/yard-map.webp) center/cover;min-height:460px;overflow:hidden;display:block}
 .yardmap__pin{position:absolute;left:50%;top:50%;display:flex;align-items:center;gap:14px;transform:translate(-11px,-11px)}
@@ -328,3 +331,15 @@ a{color:inherit}
 @media (max-width:860px){.how{grid-template-columns:1fr}}
 /* catalogue illustrations on services */
 .fam__media figcaption.illus{background:none}
+.yard .yard__year{margin-bottom:clamp(28px,4vw,56px)}
+.yard .h2{margin-bottom:22px}
+/* about: h1 and own photo share the first screen */
+.pi--photo{padding-top:clamp(28px,4vw,56px);row-gap:clamp(18px,3vw,36px)}
+.pi--photo .pi__text p{margin-top:0}
+.pi--photo .pi__fig img{aspect-ratio:auto;height:min(64vh,640px);max-height:none}
+@media (max-width:760px){.pi--photo .pi__fig img{height:auto;aspect-ratio:4/3}}
+.yardmap__osm{bottom:auto;top:8px}
+@media (max-width:860px){
+  .yardmap__pin,[dir=rtl] .yardmap__pin{left:50%;right:auto;top:42%;flex-direction:column;gap:12px;transform:translate(-50%,-11px)}
+  .yardmap__pin span{text-align:center;white-space:normal;width:max-content;max-width:min(300px,80vw)}
+}

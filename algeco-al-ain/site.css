@@ -302,19 +302,19 @@ html:lang(ar) :is(.hero__cap,.pano figcaption,.svcd figcaption,.svcd__n,.k-acc__
 .top__call{display:inline-flex;align-items:center;justify-content:center;min-height:44px;min-width:44px;padding:0 14px;background:var(--green);color:#fff;text-decoration:none;font-weight:600;font-size:.92rem}
 .top__call:hover{background:var(--ink)}
 @media (min-width:1000px){.top__call{display:none}}
-@media (max-width:999px){.top__in{gap:8px}.top__lang{min-width:40px}}
+@media (max-width:999px){.top__in{gap:8px}}
 html:lang(ar) .clock{font-family:"IBM Plex Sans Arabic",sans-serif;letter-spacing:0}
-html:lang(ar) .clock b{font-family:var(--mono)}
 html:lang(ar) .hero__cap{font-family:"IBM Plex Sans Arabic",sans-serif;font-size:.82rem}
 /* "What we do": 48px from the intro to the list */
 .work__head:has(+ .svc){margin-bottom:48px}
 /* gallery cut-out (03.3) sits on paper with a hairline frame */
 .work .w3 .ph{background:var(--paper);border:1px solid var(--line)}
 .work .w3 img{object-fit:contain;object-position:50% 100%}
-@media (min-width:760px){.w3 .ph{aspect-ratio:2/1!important}.w6{grid-column:4/12;margin-top:clamp(30px,5vw,70px)}}
+.work .w3 .ph{aspect-ratio:2/1!important}
+@media (min-width:760px){.w6{grid-column:4/12;margin-top:clamp(30px,5vw,70px)}}
 /* map: a small strip until asked */
 .mapbox .k-visit__map{height:200px}
 .mapbox .k-visit__map:has(iframe.is-on){height:clamp(280px,36vw,460px)}
 /* label and number in contact lists keep a space */
-.foot li a,.office li a{display:inline-flex;align-items:center;gap:.35em}
+.foot li a,.office li a{display:inline-flex;align-items:center;gap:.35em;min-width:44px}
 .hero > .wrap,.hero__cap.wrap{max-width:none}
