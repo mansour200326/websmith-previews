@@ -283,3 +283,4 @@ html:lang(ar) .wm{line-height:.78!important;letter-spacing:-.045em!important}
 [dir=rtl] .proof__q blockquote[dir=ltr] p::before{content:"\201C"}
 [dir=rtl] .proof__q blockquote[dir=ltr] p::after{content:"\201D"}
 @media (max-width:640px){.hero__say{padding-bottom:28px}}
+.wm{font-size:18vw;overflow-x:clip;overflow-y:visible}.hero{overflow-x:clip}
