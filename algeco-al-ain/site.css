@@ -341,10 +341,10 @@ html:lang(ar) .hero__cap{font-family:"IBM Plex Sans Arabic",sans-serif;font-size
 .pintro__ph figcaption{padding-top:10px;font:500 .76rem/1.5 var(--mono);color:var(--mute)}
 html:lang(ar) .pintro__ph figcaption{font-family:"IBM Plex Sans Arabic",sans-serif;font-size:.82rem}
 @media (min-width:1024px){
-  .pintro:has(.pintro__ph){display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);column-gap:clamp(36px,4.5vw,80px);align-items:start}
+  .pintro:has(.pintro__ph){display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);grid-template-rows:auto auto 1fr;column-gap:clamp(36px,4.5vw,80px);align-items:start}
   .pintro:has(.pintro__ph) .sheet{grid-column:1/-1}
   .pintro:has(.pintro__ph) h1{grid-column:1;font-size:clamp(3rem,5.4vw,6.4rem)}
-  .pintro:has(.pintro__ph) .lead{grid-column:1;max-width:34em}
+  .pintro:has(.pintro__ph) .lead{grid-column:1;grid-row:3;align-self:start;max-width:34em;margin-top:clamp(24px,2.4vw,36px)}
   .pintro__ph{grid-column:2;grid-row:2/span 2;margin-top:clamp(20px,3vw,40px)}
   .pintro__ph .k-split__photo{height:auto;aspect-ratio:5/4}
 }
