@@ -63,7 +63,7 @@ a{color:inherit}
 .k-kb__body{max-width:none;padding:0 var(--pad) clamp(22px,4vh,40px)}
 .k-kb h1{font:900 clamp(3.1rem,11.2vw,11.5rem)/.84 var(--display);font-stretch:112%;letter-spacing:-.045em;text-transform:uppercase;margin-bottom:.32em}
 :lang(ar) .k-kb h1{font-stretch:100%;letter-spacing:0;line-height:1.05;text-transform:none}
-.k-kb h1 .l2{color:var(--green-hi)}
+.k-kb h1 .l2{color:#fff}
 .hero__row{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:clamp(20px,5vw,80px);align-items:end;margin-bottom:clamp(22px,4vh,34px)}
 .k-kb__sub{font-size:clamp(1.05rem,1.35vw,1.22rem);line-height:1.55;max-width:36em;margin:0;opacity:1}
 .hero__act{display:flex;flex-direction:column;align-items:flex-start;gap:14px;justify-self:end}
@@ -277,3 +277,17 @@ a{color:inherit}
   html{scroll-behavior:auto}
   .idx__a,.idx__float,.btn::before{transition:none}
 }
+
+/* language links use .k-lang only so the kit's language-hiding rule leaves them visible; drop its pill look */
+.hd__lang.k-lang{display:flex;border:0;border-inline-start:1px solid var(--line);border-radius:0;gap:0;font:600 1rem/1 var(--body);padding:0 clamp(16px,2vw,26px)}
+.hd__lang.k-lang [lang]{font-size:1rem}
+.ft .k-lang{display:list-item;border:0;border-radius:0;padding:0;font:inherit}
+.ft .k-lang a{color:inherit;padding:6px 0;border-radius:0;font:inherit}
+.ft .k-lang a::after{content:none}
+.ft .k-lang [lang]{font-size:1rem}
+/* keep the huge outline words from widening the page */
+.sec,.shop,.made-sec,.pi{overflow-x:clip}
+@media (max-width:760px){.k-kb__media::after{background:linear-gradient(180deg,rgba(10,14,12,.1) 0,rgba(10,14,12,.2) 30%,rgba(10,14,12,.78) 55%,rgba(10,14,12,.93) 100%)}}
+.pi h1{font-size:clamp(2.5rem,6.2vw,6.2rem);font-stretch:100%;overflow-wrap:break-word}
+.crumbs{align-items:baseline}.crumbs a{font:inherit;color:var(--ink)}
+@media (max-width:900px){.ft li a{padding-block:12px;min-height:44px}.hero__mail{padding:12px 0}.crumbs a{padding:12px 4px}}
