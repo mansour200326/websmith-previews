@@ -317,3 +317,4 @@ html:lang(ar) .hero__cap{font-family:"IBM Plex Sans Arabic",sans-serif;font-size
 .mapbox .k-visit__map:has(iframe.is-on){height:clamp(280px,36vw,460px)}
 /* label and number in contact lists keep a space */
 .foot li a,.office li a{display:inline-flex;align-items:center;gap:.35em}
+.hero > .wrap,.hero__cap.wrap{max-width:none}
