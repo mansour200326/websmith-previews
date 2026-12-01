@@ -282,7 +282,7 @@ figcaption b,.cap b{color:var(--white);font-weight:600}
 .map__osm a{display:inline-block;padding:4px 0}
 .visit__row{grid-column:1/-1;display:grid;grid-template-columns:minmax(0,900px) minmax(0,1fr);gap:clamp(30px,5vw,90px);align-items:start;margin-top:clamp(20px,4vw,40px)}
 .visit__ext{margin:0}
-.visit__ext .ph{overflow:hidden;aspect-ratio:910/440}
+.visit__ext .ph{overflow:hidden;aspect-ratio:910/300}.visit__ext .ph img{width:100%;height:100%;object-fit:cover;display:block}
 .visit__ext img{width:100%;height:100%;object-fit:cover;display:block}
 .visit__ext figcaption{margin-top:14px;color:#c9c9cc}
 .visit__ext figcaption b{color:#fff}
@@ -381,11 +381,19 @@ figcaption b,.cap b{color:var(--white);font-weight:600}
 .ft__logo{width:min(320px,40vw);height:auto}
 @media (max-width:760px){
   .hd__logo{font-size:1.3rem;gap:10px}.hd__mark{width:28px;height:28px}
-  .hero__img{position:absolute;left:0;bottom:0;height:128%;object-position:24% 100%}
   .ft__top{grid-template-columns:1fr}
 }
 @media (max-width:860px){.words{grid-template-columns:1fr}}
-@media (max-width:760px){.hero__img{height:112%}}
 .hd__logo{min-height:44px}
 .visit__mail{display:inline-flex;align-items:center;min-height:44px}
 .ft li a,.ft p a{padding-block:10px}
+/* r3: mobile hero — whole photo height, Corvette + DeLorean in a shorter frame, gentle Ken Burns */
+@media (max-width:760px){
+  .hero{min-height:0}
+  .hero__media{inset:0 0 auto 0;height:430px;overflow:hidden}
+  .hero__body{padding-top:330px}
+  .hero__img{position:static;height:100%;width:100%;object-fit:cover;object-position:44% 100%;transform-origin:50% 80%}
+  .hero__media::after{background:linear-gradient(180deg,rgba(11,11,12,.55) 0,rgba(11,11,12,0) 22%,rgba(11,11,12,0) 70%,rgba(11,11,12,.75) 88%,var(--ink) 100%)}
+  .k-js .hero__img{animation-name:kb-s}
+}
+@keyframes kb-s{from{transform:scale(1.05)}to{transform:none}}
