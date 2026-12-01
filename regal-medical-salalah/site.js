@@ -85,7 +85,7 @@
   var i=0,steps=0,total=fr.length;
   function go(){
     fr[i].classList.remove('is-on');i=(i+1)%total;fr[i].classList.add('is-on');
-    var im=fr[i].querySelector('img');if(cap&&im){cap.innerHTML='<b>'+im.getAttribute('data-name')+'</b>'+im.getAttribute('data-role')}
+    var im=fr[i].querySelector('img');if(cap&&im){cap.style.opacity=0;setTimeout(function(){cap.innerHTML='<b>'+im.getAttribute('data-name')+'</b>'+im.getAttribute('data-role');cap.style.opacity=1},600)}
     if(++steps<total)setTimeout(go,3600);
   }
   addEventListener('load',function(){fr.forEach(function(f){var im=f.querySelector('img');if(im)im.loading='eager'});setTimeout(go,4200)});

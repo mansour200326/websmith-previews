@@ -304,3 +304,6 @@ html:lang(ar) .top a.top__lang[lang=en]{display:grid!important}
   .hero h1{margin-top:14px}
 }
 @media (min-width:480px) and (max-width:899px){.foot__grid{grid-template-columns:1fr 1fr}}
+/* keep deliberate other-language snippets visible (kit 20 hides them for in-page swaps, which this site doesn't use) */
+html:lang(ar) body [lang=en]:not(.top__lang):not(.k-x):not(.k-y){display:revert!important}
+html:lang(en) body [lang=ar]:not(.top__lang):not(.k-x):not(.k-y){display:revert!important}
