@@ -439,3 +439,4 @@ a{color:inherit}
 .k-drag__card .k-drag__fig,.k-drag__card:nth-child(3n+1) .k-drag__fig{aspect-ratio:4/5}
 @media (max-width:600px){[lang=ar] .hero__lead{font-size:1rem;line-height:1.6}}
 @media (max-width:979px){[lang=ar] .subnav{gap:6px;font-size:.86rem}}
+.subnav a{min-width:44px;justify-content:center}
