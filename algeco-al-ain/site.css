@@ -77,7 +77,7 @@ a:hover .k-arrow{transform:translateX(5px)}
 .hero__win.k-split__photo{aspect-ratio:auto;height:clamp(260px,44vh,520px);border-radius:0;background:var(--ink)}
 .hero__win img{width:100%;height:100%;object-fit:cover;object-position:50% 58%;transform-origin:55% 60%}
 .k-js .hero__win img{animation:hero-kb 22s cubic-bezier(.25,.1,.25,1) .35s both}
-@keyframes hero-kb{from{transform:scale(1.16)}to{transform:scale(1.02)}}
+@keyframes hero-kb{from{transform:scale(1.06)}to{transform:scale(1)}}
 .hero__cap{display:block;padding-block:12px 14px;font:500 .76rem/1.5 var(--mono);color:var(--mute);border-bottom:1px solid var(--line)}
 @media (min-width:980px){
   .hero__col{display:block;margin-inline-start:auto;margin-inline-end:clamp(0px,6vw,120px)}
@@ -307,10 +307,9 @@ html:lang(ar) .clock{font-family:"IBM Plex Sans Arabic",sans-serif;letter-spacin
 html:lang(ar) .hero__cap{font-family:"IBM Plex Sans Arabic",sans-serif;font-size:.82rem}
 /* "What we do": 48px from the intro to the list */
 .work__head:has(+ .svc){margin-bottom:48px}
-/* gallery cut-out (03.3) sits on paper with a hairline frame */
-.work .w3 .ph{background:var(--paper);border:1px solid var(--line)}
-.work .w3 img{object-fit:contain;object-position:50% 100%}
+/* 03.3: sky recovered in r3, shown as a normal photo */
 .work .w3 .ph{aspect-ratio:2/1!important}
+.work .w3 img{object-position:50% 40%}
 @media (min-width:760px){.w6{grid-column:4/12;margin-top:clamp(30px,5vw,70px)}}
 /* map: a small strip until asked */
 .mapbox .k-visit__map{height:200px}
@@ -318,3 +317,34 @@ html:lang(ar) .hero__cap{font-family:"IBM Plex Sans Arabic",sans-serif;font-size
 /* label and number in contact lists keep a space */
 .foot li a,.office li a{display:inline-flex;align-items:center;gap:.35em;min-width:44px}
 .hero > .wrap,.hero__cap.wrap{max-width:none}
+
+/* ---------- round 3 ---------- */
+/* phone hero: pano no more than ~1.6x its native crop */
+@media (max-width:640px){
+  .hero__win.k-split__photo{height:56vw}
+  .hero__win img{object-position:40% 60%;transform-origin:40% 60%}
+}
+/* desktop hero: lead + call beside line 2 of the h1, yard photo fills the lower half of the first screen */
+@media (min-width:1024px){
+  .hero > .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);column-gap:clamp(32px,4vw,72px)}
+  .hero h1{grid-column:1/-1;grid-row:1}
+  .hero__col{grid-column:2;grid-row:2;margin:calc(clamp(3rem,8.1vw,9.5rem) * -.9 + .9rem) 0 0;max-width:36rem;position:relative}
+  html:lang(ar) .hero__col{margin-top:calc(clamp(3rem,8.1vw,9.5rem) * -1.2 + 1.4rem)}
+  .hero__act{margin-top:20px}
+  .hero__pano{margin-top:clamp(22px,2.4vw,34px)}
+  .hero__win.k-split__photo{height:min(660px,max(420px,calc(100svh - 440px)))}
+}
+/* services + about: the photo takes the empty right half of the intro */
+.pintro__ph{margin:clamp(26px,5vw,40px) 0 0}
+.pintro__ph .k-split__photo{aspect-ratio:auto;height:60vw;border-radius:0;background:var(--ink)}
+.pintro__ph img{width:100%;height:100%;object-fit:cover}
+.pintro__ph figcaption{padding-top:10px;font:500 .76rem/1.5 var(--mono);color:var(--mute)}
+html:lang(ar) .pintro__ph figcaption{font-family:"IBM Plex Sans Arabic",sans-serif;font-size:.82rem}
+@media (min-width:1024px){
+  .pintro:has(.pintro__ph){display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);column-gap:clamp(36px,4.5vw,80px);align-items:start}
+  .pintro:has(.pintro__ph) .sheet{grid-column:1/-1}
+  .pintro:has(.pintro__ph) h1{grid-column:1;font-size:clamp(3rem,5.4vw,6.4rem)}
+  .pintro:has(.pintro__ph) .lead{grid-column:1;max-width:34em}
+  .pintro__ph{grid-column:2;grid-row:2/span 2;margin-top:clamp(20px,3vw,40px)}
+  .pintro__ph .k-split__photo{height:auto;aspect-ratio:5/4}
+}

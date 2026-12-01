@@ -464,3 +464,27 @@ a{color:inherit}
 /* footer: big word full width, clear of the copyright line */
 .ft p.ft__big{font-size:23.2vw;line-height:.9;letter-spacing:-.055em;margin:clamp(40px,6vw,80px) 0 0 -.04em;padding-bottom:.06em}
 .ft__base{margin-top:clamp(18px,2.4vw,34px)}
+/* ---------- r3 fixes ---------- */
+.k-split__type h1{font-size:clamp(4.5rem,11vw,11.5rem);letter-spacing:-.03em}
+.k-sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.hero__pin a{display:block;text-decoration:none;color:inherit;max-width:200px}
+.hero__pin img{display:block;width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;border:1px solid var(--k-line);transition:transform .8s var(--k-ease)}
+.hero__pin a:hover img,.hero__pin a:focus-visible img{transform:scale(1.03)}
+.hero__pincap{display:block;font-weight:600;padding-top:10px;min-height:44px}
+.hero__osm{display:block;font-size:.72rem;font-weight:400;color:var(--k-mute)}
+@media (max-width:899px){.hero__pin{grid-column:1/-1}}
+/* services band: max 60vh */
+.band{height:clamp(200px,40vw,620px);max-height:60vh}
+/* about cred panel: 4/3 desktop, type at the top beside the facts table */
+@media (min-width:900px){.cred{aspect-ratio:4/3;align-content:start;align-self:start}}
+@media (min-width:900px){
+  .k-split{grid-template-columns:max-content minmax(0,1fr) minmax(190px,.42fr)}
+  .k-split__type{max-width:min(46vw,620px)}
+  .k-split__type .k-split__lead{max-width:22.5em}
+  .k-split__meta .hero__hours,.k-split__meta dd{white-space:nowrap}
+}
+@media (min-width:900px){
+  .k-split__type h1{line-height:.84}
+  .k-split__type .k-split__lead{padding-top:clamp(18px,2vw,28px);font-size:clamp(1.05rem,1.25vw,1.18rem)}
+}
+@media (max-width:899px){.k-split__meta .hero__hours{font-size:1.05rem;white-space:nowrap}}

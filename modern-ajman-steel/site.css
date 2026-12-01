@@ -95,7 +95,7 @@ a{color:inherit}
 .h2{position:relative;font:800 clamp(2.2rem,5.2vw,4.6rem)/.95 var(--display);font-stretch:95%;letter-spacing:-.035em}
 :lang(ar) .h2{letter-spacing:0;line-height:1.2}
 .lede{position:relative;font-size:clamp(1rem,1.25vw,1.12rem);color:var(--ink-2);max-width:34em}
-@media (max-width:760px){.sec__head{grid-template-columns:1fr}.stamp{top:-.5em}}
+@media (max-width:760px){.sec__head{grid-template-columns:1fr}.stamp{display:none}}
 
 /* ---------- Stock index: numbered rows, hover photo ---------- */
 .idx{list-style:none;border-top:1px solid var(--ink);position:relative}
@@ -252,7 +252,6 @@ a{color:inherit}
 /* ---------- Footer ---------- */
 .ft{background:var(--ink);color:#e7ebe8;padding:clamp(60px,8vw,110px) var(--pad) 28px}
 .ft__big{font:900 clamp(2.6rem,9.5vw,9rem)/.85 var(--display);font-stretch:118%;letter-spacing:-.05em;text-transform:uppercase;color:#fff;margin-bottom:clamp(40px,6vw,80px)}
-.ft__big span{color:var(--green-hi)}
 .ft__grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:30px;border-top:1px solid #3a423e;padding-top:30px}
 .ft h3{font:600 .76rem/1 var(--mono);text-transform:uppercase;color:#a9b3ae;margin-bottom:14px;letter-spacing:.02em}
 :lang(ar) .ft h3{font:600 .9rem/1.2 var(--body);text-transform:none}
