@@ -136,7 +136,7 @@ a:hover .k-roll>span{transform:translateY(-50%)}
 
 /* ---------- hero ---------- */
 .hero{display:grid;gap:18px;padding:clamp(14px,3vw,44px) var(--pad) clamp(40px,6vw,80px)}
-.hero h1{font-size:clamp(2.6rem,7.2vw,8.5rem);font-weight:600;letter-spacing:-.05em;line-height:.9;max-width:9.5em}
+.hero h1{font-size:clamp(2.6rem,6.2vw,7.5rem);text-wrap:balance;font-weight:600;letter-spacing:-.05em;line-height:.9;max-width:9.5em}
 html:lang(ar) .hero h1{font-size:clamp(2.3rem,5.6vw,6rem);line-height:1.2;font-weight:600}
 .hero__lead{max-width:31em;font-size:clamp(1.02rem,1.3vw,1.18rem);color:var(--mute)}
 .lead-short{display:none}
@@ -382,3 +382,7 @@ html:lang(ar) .about__txt p.big{letter-spacing:0;line-height:1.6}
   .svc--strip .svc__pics figure:first-child{grid-column:auto}
   .svc--strip .svc__pics img,.svc--strip .svc__pics figure:first-child img{aspect-ratio:3/4}
 }
+
+/* round 2: Arabic line masks keep the dots under ي and the shadda; jump links don't split */
+[dir=rtl] .k-rv-line{padding-top:.1em;padding-bottom:.35em;margin-bottom:-.35em}
+.jump a{white-space:nowrap}
