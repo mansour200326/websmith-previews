@@ -6,6 +6,9 @@
   if(hd){var on=false;addEventListener('scroll',function(){var s=scrollY>8;if(s!==on){on=s;hd.classList.toggle('is-scrolled',s)}},{passive:true})}
 
   // line drawings draw themselves when they come into view (hero: straight away)
+  // phones: crop the hero elevation to a 150px band instead of shrinking it
+  var he=document.querySelector('.hero__elev svg');
+  if(he){var mq=matchMedia('(max-width:999px)');var fit=function(){he.setAttribute('preserveAspectRatio',mq.matches?'xMidYMax slice':'xMidYMax meet')};fit();mq.addEventListener&&mq.addEventListener('change',fit)}
   var draws=[].slice.call(document.querySelectorAll('.draw'));
   // non-scaling strokes measure dashes in screen space, so drop the dash once the line has drawn
   draws.forEach(function(d){new MutationObserver(function(m,o){if(d.classList.contains('is-in')){o.disconnect();setTimeout(function(){d.classList.add('done')},2400)}}).observe(d,{attributes:true,attributeFilter:['class']})});
@@ -32,6 +35,9 @@
       var first=null;rows.forEach(function(r){var ok=f==='all'||r.getAttribute('data-group')===f;r.hidden=!ok;if(ok&&!first)first=r});
       show(first);
     })});
+    var all=document.querySelector('[data-showall]');
+    if(all)all.addEventListener('click',function(){reg.classList.add('is-all');all.setAttribute('aria-expanded','true');all.parentNode.hidden=true});
+    btns.forEach(function(b){b.addEventListener('click',function(){if(b.getAttribute('data-filter')!=='all'&&all){reg.classList.add('is-all');all.parentNode.hidden=true}})});
     show(rows[0]);
   }
 })();

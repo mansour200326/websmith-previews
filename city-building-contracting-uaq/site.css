@@ -406,3 +406,23 @@ a:hover .k-roll>span,.k-roll:hover>span{transform:translateY(-50%)}
 .lang{min-height:44px;display:inline-flex;align-items:center;justify-content:center}
 .ft__cols li a{padding-block:10px}
 .tb dd a{display:inline-block;padding-block:8px;margin-block:-8px}
+
+/* Fannan round 1 fixes */
+.hero h1 .w,.k-rv-line{padding-bottom:.24em;margin-bottom:-.24em}
+.h2,.pi h1,.det h3,.co h3,.gq blockquote,.vision,.k-acc__t,.how li{text-wrap:balance}
+p,.intro,.det p,li span{text-wrap:pretty}
+.det__fig,.k-acc__body .fig,.reg__panel figure{background:none!important;padding:0!important}
+.det__fig{aspect-ratio:3/2;border-bottom:0}
+.det__no{inset-inline-start:0;top:0}
+.reg__all{display:none;margin-top:18px}
+.reg__all button{font:600 1rem var(--body);background:var(--ink);color:#fff;border:0;padding:14px 20px;min-height:48px;border-radius:2px;cursor:pointer}
+@media (max-width:999px){
+  .hero{grid-template-areas:"elev" "name" "lead" "tb";row-gap:14px;padding-top:12px}
+  .hero__elev svg{height:150px}
+  .hero__elev figcaption{display:none}
+  .hero h1{margin-top:0}
+  .reg__all{display:block}
+  .tbl:not(.is-all) tr.more{display:none}
+}
+.k-visit__map{align-items:end;justify-items:center}
+.k-visit__map button{margin-bottom:clamp(28px,6%,48px)}
