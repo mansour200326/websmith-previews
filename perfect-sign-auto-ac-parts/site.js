@@ -10,7 +10,7 @@
     fs[0].classList.add('is-kb');
     var go=function(){
       var prev=fs[i];i=(i+1)%fs.length;var f=fs[i];
-      f.classList.remove('is-kb');void f.offsetWidth;f.classList.add('is-kb','is-on');prev.classList.remove('is-on');
+      f.classList.remove('is-kb');void f.offsetWidth;f.classList.add('is-kb','is-on');prev.classList.remove('is-on');f.removeAttribute('aria-hidden');prev.setAttribute('aria-hidden','true');
       setTimeout(function(){prev.classList.remove('is-kb')},950);
       if(cap)cap.textContent=f.getAttribute('data-cap');if(num)num.textContent='0'+(i+1)+'/0'+fs.length;
     };
