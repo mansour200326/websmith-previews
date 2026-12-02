@@ -19,9 +19,9 @@
   document.querySelectorAll('[data-k-hours]').forEach(function(root){var row=root.querySelector('tr[data-day="'+day+'"]');if(row)row.classList.add('is-today')});
   document.querySelectorAll('[data-k-map]').forEach(function(m){
     var btn=m.querySelector('button');
-    function load(){if(m.querySelector('iframe'))return;var f=document.createElement('iframe');f.src=m.getAttribute('data-src');f.title=AR?'الخريطة':'Map of the workshop';f.loading='lazy';f.referrerPolicy='no-referrer-when-downgrade';f.onload=function(){f.classList.add('is-on');if(btn)btn.remove()};m.appendChild(f)}
+    function load(){if(m.querySelector('iframe'))return;var f=document.createElement('iframe');f.src=m.getAttribute('data-src');f.title=AR?'الخريطة':'Map of the workshop';f.loading='lazy';f.referrerPolicy='no-referrer-when-downgrade';f.onload=function(){f.classList.add('is-on');m.classList.add('is-loaded')};m.insertBefore(f,m.firstChild)}
     if(btn)btn.addEventListener('click',load);
-    if(matchMedia('(min-width:1000px)').matches)new IntersectionObserver(function(e,o){if(e[0].isIntersecting){o.disconnect();load()}},{rootMargin:'200px'}).observe(m);
+    // tap to load on every screen: the poster is the fallback and keeps ~400KB of Google JS off the page
   });
 
   /* ---- kit 18: reveals ---- */
