@@ -361,3 +361,9 @@ a:hover .k-roll>span{transform:translateY(-50%)}
 .ct{grid-template-columns:minmax(0,1fr)}.ct>*{min-width:0}
 .ct__list li{grid-template-columns:6.5em minmax(0,1fr)}.ct__list a{overflow-wrap:anywhere}
 @media (min-width:1000px){.ct{grid-template-columns:minmax(0,6fr) minmax(0,5fr)}}
+.hdr__logo img,.ftr__logo img{mix-blend-mode:normal}
+.ftr__logo{display:inline-block;background:#fff;padding:10px 14px}
+@media (min-width:1000px){.hero h1{font-size:clamp(2.6rem,3.9vw,4.3rem)}}
+.reg caption{caption-side:top}
+@media (max-width:899px){.reg caption{display:block;width:100%}}
+@media (max-width:999px){.ftr li a,.ftr address a{min-height:44px;display:inline-flex;align-items:center;padding-block:0}}
