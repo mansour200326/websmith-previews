@@ -439,3 +439,9 @@ a:hover .k-roll>span{transform:translateY(-50%)}
 @media (max-width:760px){.hero__media{inset:auto 0 0 0;height:100%}.hero__media img{position:absolute;bottom:0;left:0;height:128%;width:100%;object-position:62% 100%}}
 [lang=ar] .hero h1 .ln{padding-bottom:.18em;margin-bottom:-.12em}
 [lang=ar] .k-rv-line{padding-bottom:.2em;margin-bottom:-.2em}
+.hdr__menu{flex:none}
+.hdr__lang .t-short{display:none}
+@media (max-width:980px){.hdr__lang .t-full{display:none}.hdr__lang .t-short{display:inline}}
+.visit__mail{display:inline-flex;align-items:center;min-height:44px}
+.ftr ul li a{padding-block:10px}
+.mv h2{font:500 .85rem var(--body);color:var(--leaf-d);margin-bottom:12px}

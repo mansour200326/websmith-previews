@@ -317,3 +317,6 @@ html[lang=ar] .ft .fh{font-family:var(--body)}
 .mark{min-height:44px;justify-content:center}
 .lines a{min-height:44px}
 @media (max-width:899px){.ft a{padding-block:10px}.ft li{line-height:1.2}}
+@media (min-width:1100px){.wall article:nth-child(4),.wall article:nth-child(5){grid-column:span 3}.wall article:nth-child(n+4) figure{aspect-ratio:16/10}}
+html[lang=ar] .hero h1{font-size:clamp(2.6rem,6.2vw,6.4rem);max-width:none;line-height:1.12}
+html[lang=ar] .ph h1{font-size:clamp(3rem,8vw,8rem)}
