@@ -360,3 +360,4 @@ bdi,.num{font-variant-numeric:tabular-nums}
 [dir="rtl"] .hero .k-kb__img{object-position:0% 45%}
 .svc.svc--wide .svc__media,.svc.svc--flood .svc__media,.svc.svc--compact .svc__media{order:-1}
 @media (max-width:900px){.svc.svc .svc__media{order:-1}}
+.k-js .reviews .k-quotes__slide .k-w{opacity:1}
