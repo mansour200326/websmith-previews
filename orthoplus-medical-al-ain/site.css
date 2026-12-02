@@ -280,3 +280,5 @@ bdi,.num{font-variant-numeric:tabular-nums}
 .hdr__logo{min-height:44px;display:flex;align-items:center}
 .ftr li a,.ftr p a{padding-block:10px;min-height:44px}
 .hero__card a{padding-block:10px}
+@media (max-width:900px){.hdr__acts .hdr__book{display:none}}
+@media (max-width:900px){.hero .k-kb__media{overflow:hidden}.hero .k-kb__media::after{display:none}.hero .k-kb__img{display:block;height:100%;width:100%}}
