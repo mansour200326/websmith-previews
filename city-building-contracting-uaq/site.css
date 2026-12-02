@@ -421,8 +421,17 @@ p,.intro,.det p,li span{text-wrap:pretty}
   .hero__elev svg{height:150px}
   .hero__elev figcaption{display:none}
   .hero h1{margin-top:0}
-  .reg__all{display:block}
-  .tbl:not(.is-all) tr.more{display:none}
+  .k-js .reg__all{display:block}
+  .k-js .tbl:not(.is-all) tr.more{display:none}
+  .hero h1 .w{margin-bottom:-.08em}
 }
 .k-visit__map{align-items:end;justify-items:center}
 .k-visit__map button{margin-bottom:clamp(28px,6%,48px)}
+
+/* Fannan round 2 fixes */
+.nw{white-space:nowrap}
+@media (min-width:1000px){.ft__name{font-size:min(7.2vw,9rem);white-space:nowrap}}
+@media (max-width:899px){
+  .mnav{-webkit-mask:linear-gradient(to right,#000 82%,transparent);mask:linear-gradient(to right,#000 82%,transparent);padding-inline-end:48px}
+  [dir=rtl] .mnav{-webkit-mask:linear-gradient(to left,#000 82%,transparent);mask:linear-gradient(to left,#000 82%,transparent)}
+}
