@@ -1,7 +1,7 @@
 /* Four Square Building Materials, concept by Websmith. Loads after kit.css.
    The name is the grid: four squares split by a white cross (their logo), shop-sign teal + logo navy. */
 :root{
-  --bg:#fff;--stone:#EEF2F3;--ink:#0B1A2C;--navy:#15336B;--navy-dk:#0E2450;--teal:#0D7D89;--teal-dk:#0A6670;--teal-hi:#5FD0DC;
+  --bg:#fff;--stone:#EEF2F3;--ink:#0B1A2C;--navy:#15336B;--navy-dk:#0E2450;--teal:#0C7681;--teal-dk:#0A6670;--teal-hi:#5FD0DC;
   --mute:#4A5965;--line:#D3DBDF;--cross:6px;
   --k-bg:var(--bg);--k-ink:var(--ink);--k-mute:var(--mute);--k-line:var(--line);--k-accent:var(--teal);--k-on-accent:#fff;
   --k-display:"Barlow Condensed","Arial Narrow",sans-serif;--k-body:"Barlow",system-ui,sans-serif;
@@ -19,8 +19,8 @@ ul,ol{padding:0;list-style:none}
 a{color:inherit}
 b,strong{font-weight:600}
 .wrap{max-width:var(--max);margin-inline:auto;padding-inline:var(--pad)}
-.skip{position:absolute;left:-9999px;top:0;background:var(--ink);color:#fff;padding:12px 16px;z-index:100}
-.skip:focus{left:12px;top:12px}
+.skip{position:absolute;top:0;inset-inline-start:12px;background:var(--ink);color:#fff;padding:12px 16px;z-index:100;transform:translateY(-140%)}
+.skip:focus{transform:translateY(12px)}
 :focus-visible{outline:3px solid var(--teal);outline-offset:3px}
 .ltr{direction:ltr;unicode-bidi:isolate;display:inline-block}
 .wa-ico{width:1.15em;height:1.15em;flex:none}
@@ -69,7 +69,7 @@ b,strong{font-weight:600}
 .cta:hover .cta__arrow span{transform:translateX(4px)}
 [dir=rtl] .cta:hover .cta__arrow span{transform:scaleX(-1) translateX(4px)}
 .cta--light .cta__label{background:#fff;color:var(--navy)}
-.cta--light .cta__arrow{background:var(--navy)}
+.cta--light .cta__arrow{background:var(--teal)}
 .cta--light:hover .cta__label{background:var(--stone)}
 .textlink{font-weight:600;text-decoration:none;background:linear-gradient(currentColor,currentColor) 0 100%/100% 1px no-repeat;padding-block:6px;transition:background-size .5s var(--k-ease)}
 .textlink:hover{background-size:0 1px;background-position:100% 100%}
@@ -81,8 +81,8 @@ b,strong{font-weight:600}
 .q--name{grid-area:name;background:var(--teal);color:#fff;padding:22px 20px 22px;display:flex;flex-direction:column;justify-content:flex-end}
 .q--name h1{font:800 clamp(3.7rem,17.5vw,11.5rem)/.82 var(--k-display);letter-spacing:-.02em;text-transform:uppercase}
 .q--name h1 .fs-mask{display:block;overflow:hidden;padding-bottom:.05em;margin-bottom:-.05em}
-.q--name h1 small{display:block;font:600 clamp(1.15rem,2.2vw,1.9rem)/1.1 var(--k-display);letter-spacing:.005em;text-transform:none;margin-top:.55em;color:#E6F6F8}
-.q--name .ar-name{font:600 clamp(1rem,1.6vw,1.3rem)/1.5 "Cairo",sans-serif;margin-top:6px;color:#E6F6F8}
+.q--name h1 small{display:block;font:600 clamp(1.15rem,2.2vw,1.9rem)/1.1 var(--k-display);letter-spacing:.005em;text-transform:none;margin-top:.55em;color:#fff}
+.q--name .ar-name{font:600 clamp(1rem,1.6vw,1.3rem)/1.5 "Cairo",sans-serif;margin-top:6px;color:#fff}
 .q--text{grid-area:text;background:var(--stone);padding:22px 20px 24px;display:flex;flex-direction:column;justify-content:space-between;gap:18px}
 .q--text .lead{font-size:1.06rem;line-height:1.5;max-width:34em}
 .q--text .lead b{font-weight:600;color:var(--navy)}
@@ -232,7 +232,7 @@ b,strong{font-weight:600}
 .pintro__type{background:var(--teal);color:#fff;padding:clamp(30px,5vw,64px) var(--pad);display:flex;flex-direction:column;justify-content:flex-end;min-height:clamp(220px,34vw,440px)}
 .pintro__type h1{font:800 clamp(3.2rem,9vw,8.5rem)/.85 var(--k-display);text-transform:uppercase;letter-spacing:-.015em}
 :lang(ar) .pintro__type h1{text-transform:none;letter-spacing:0;line-height:1.15}
-.pintro__type p{margin-top:18px;max-width:36em;font-size:1.1rem;color:#EAF7F8}
+.pintro__type p{margin-top:18px;max-width:36em;font-size:1.1rem;color:#fff}
 .pintro__photo{overflow:hidden;min-height:260px;background:#333}
 .pintro__photo img{width:100%;height:100%;object-fit:cover}
 @media (min-width:1000px){.pintro{grid-template-columns:1.3fr .7fr}}
@@ -282,7 +282,31 @@ b,strong{font-weight:600}
 @media (min-width:900px){.foot__top{grid-template-columns:1.4fr 1fr 1fr 1fr}}
 .vh{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
 /* this concept uses separate EN/AR pages: show inline Arabic/English bits (kit 20's in-page swap hides them) */
-html:lang(en) [lang=ar]:not(html):not(.k-lang *),html:lang(ar) [lang=en]:not(html):not(.k-lang *){display:revert!important}
 @media (min-width:1000px){
   .q--name .ar-name{position:absolute;top:clamp(28px,3.4vw,56px);right:clamp(28px,3.4vw,56px);left:auto;font-size:clamp(1.5rem,2.2vw,2.2rem);line-height:1.4;max-width:9em;text-align:right;margin:0}
 }
+/* Arabic pages */
+:lang(ar) .q--name h1{font-weight:800;font-size:clamp(3.3rem,15vw,9.5rem);line-height:1.15;text-transform:none;letter-spacing:0}
+:lang(ar) .q--name h1 small{font-family:"Cairo",sans-serif;font-weight:600;line-height:1.5;margin-top:.3em}
+.q--name .en-name{font:700 clamp(1.3rem,2vw,2rem)/1 "Barlow Condensed",sans-serif;text-transform:uppercase;letter-spacing:.01em}
+@media (min-width:1000px){.q--name .en-name{right:auto;left:clamp(28px,3.4vw,56px);text-align:left}}
+:lang(ar) .cell__n,:lang(ar) .dept__n,:lang(ar) .score{font-family:"Barlow Condensed",sans-serif}
+:lang(ar) .q__tag,:lang(ar) .band figcaption{font-size:.92rem}
+:lang(ar) .trade__list li::before{font-family:"Barlow Condensed",sans-serif}
+:lang(ar) .cta__label{font-weight:700}
+/* services: compact departments between the photo rows */
+.dept-grid{display:grid;grid-template-columns:1fr;gap:0 40px;border-top:1px solid var(--line)}
+.dept--mini{display:block;border-top:0;border-bottom:1px solid var(--line);padding-block:30px}
+.dept--mini .dept__n{font-size:1.6rem;margin-bottom:10px}
+.dept--mini .dept__acts{margin-top:16px}
+@media (min-width:700px){.dept-grid{grid-template-columns:repeat(2,1fr)}}
+@media (min-width:1200px){.dept-grid{grid-template-columns:repeat(auto-fit,minmax(260px,1fr))}}
+/* header language link: keep the kit's lang swap from showing it on phones */
+
+@media (hover:none){.fs-hover{display:none}}
+.brand span{white-space:nowrap}
+@media (max-width:420px){.brand small{display:none}}
+.top__wa,.top__lang,.menu{flex:none}
+.textlink{display:inline-block;padding-block:10px 9px;background-position:0 calc(100% - 6px)}
+.textlink:hover{background-position:100% calc(100% - 6px)}
+.facts a,.find__contact a{display:inline-block;padding-block:10px}
