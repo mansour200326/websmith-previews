@@ -111,6 +111,8 @@ a:hover .k-roll>span{transform:translateY(-50%)}
 @media (min-width:960px){
   .hero{margin-bottom:0}
   .hero__media{height:min(78svh,760px)}
+  .hero__media img{object-position:0% 30%;transform-origin:0 30%;transform:scale(1.35);animation-name:kb-d}
+  @keyframes kb-d{from{transform:scale(1.45)}to{transform:scale(1.35)}}
   .hero__slab{position:absolute;left:var(--pad);bottom:-96px;z-index:5;max-width:46%;padding:clamp(32px,3.4vw,52px);gap:26px;box-shadow:0 30px 60px -30px rgba(0,0,0,.45)}
   .hero h1{font-size:clamp(3rem,4.9vw,7rem);line-height:.94}
   .hero__acts .btn{width:auto}
@@ -173,7 +175,7 @@ a:hover .k-roll>span{transform:translateY(-50%)}
 
 /* ---------- process, flooded yellow (kit 05) ---------- */
 .flood{background:var(--yellow);color:var(--ink)}
-.k-story{padding:clamp(64px,9vw,132px) var(--pad)}
+.k-story{padding:clamp(64px,9vw,132px) var(--pad) clamp(64px,8vw,112px)}
 .k-story__head{max-width:var(--max);margin:0 auto clamp(30px,5vw,60px);display:grid;gap:14px 60px}
 .k-story__head h2{font-size:clamp(2.3rem,5.2vw,5rem)}
 .k-story__head p{max-width:30em;font-size:1.08rem}
@@ -195,7 +197,8 @@ a:hover .k-roll>span{transform:translateY(-50%)}
   .k-story__media figure.is-on{opacity:1;transform:scale(1)}
   .k-story__media img{width:100%;height:100%;object-fit:cover}
   .k-story__media .k-story__prog{position:absolute;inset-inline-start:0;bottom:0;height:6px;background:var(--ink);width:calc(var(--k-story-p,0) * 100%);transition:width .6s var(--ease);z-index:2}
-  .k-story__steps{padding:8vh 0 12vh}
+  .k-story__steps{padding:8vh 0 0}
+  .k-story__step:last-child{min-height:auto;padding-top:18vh}
   .k-story__step{min-height:46vh;display:flex;flex-direction:column;justify-content:center;padding:0}
   .k-story__step :is(h3,.k-story__n){transition:color .6s ease}
   .k-story__step:not(.is-on) :is(h3,.k-story__n){color:#5A4708}
@@ -257,13 +260,13 @@ a:hover .k-roll>span{transform:translateY(-50%)}
 .k-visit__more{margin-top:26px;display:grid;grid-template-columns:auto 1fr;gap:6px 18px;font-size:.98rem}
 .k-visit__more dt{color:var(--mute)}
 .k-visit__more a{font-weight:600;padding-block:3px;display:inline-block}
-.k-visit__map{position:relative;min-height:380px;background:#2a2d31 url(img/yard-mountain.webp) 50% 40%/cover;display:grid;place-items:center}
+.k-visit__map{position:relative;min-height:380px;background:#2a2d31 url(img/yard-mountain.webp) 50% 38%/cover;display:grid;place-items:center}
 
 .k-visit__map::before{content:"";position:absolute;inset:0;background:rgba(0,0,0,.35)}
 .k-visit__map button{position:relative;z-index:1;background:#fff;color:var(--ink);border:0;padding:15px 24px;font:700 1.2rem var(--display);border-radius:2px;cursor:pointer;min-height:48px}
 .k-visit__map iframe{position:absolute;inset:0;width:100%;height:100%;border:0;opacity:0;transition:opacity .8s;z-index:2}
 .k-visit__map iframe.is-on{opacity:1}
-@media (min-width:960px){.k-visit{grid-template-columns:1fr 1.1fr}.k-visit__map{min-height:560px}}
+@media (min-width:960px){.k-visit{grid-template-columns:1fr 1.1fr}.k-visit__map{min-height:0;align-self:start;height:min(720px,calc(100vh - 120px));position:sticky;top:96px}}
 @media (prefers-reduced-motion:reduce){.k-visit__badge.is-open i::after{animation:none}}
 
 /* ---------- footer ---------- */
@@ -324,11 +327,11 @@ a:hover .k-roll>span{transform:translateY(-50%)}
 
 .tl{list-style:none;border-top:2px solid var(--ink)}
 .tl li{display:grid;grid-template-columns:1fr;gap:8px 40px;padding:clamp(24px,3vw,40px) 0;border-bottom:1px solid var(--line)}
-.tl__y{font:800 clamp(3.4rem,8vw,7rem)/.85 var(--display);font-stretch:112%;letter-spacing:-.04em}
+.tl__y{font:800 clamp(3.2rem,5.8vw,6.2rem)/.85 var(--display);font-stretch:112%;letter-spacing:-.04em}
 .tl h3{font-size:clamp(1.6rem,2.8vw,2.6rem);margin-bottom:12px}
 .tl p{font-size:1.1rem}
 .tl p{max-width:34em}
-@media (min-width:860px){.tl li{grid-template-columns:minmax(180px,.6fr) 1.4fr}}
+@media (min-width:860px){.tl li{grid-template-columns:minmax(0,1.25fr) minmax(0,1.4fr)}.tl__y{white-space:nowrap}}
 .two{display:grid;grid-template-columns:1fr;gap:clamp(30px,5vw,80px);align-items:start}
 .two h2{font-size:clamp(2rem,4vw,3.8rem);margin-bottom:20px}
 .two p{max-width:34em;margin-bottom:14px}
@@ -342,3 +345,7 @@ a:hover .k-roll>span{transform:translateY(-50%)}
 /* tap targets */
 .nav a{min-width:44px;justify-content:center}
 :is(.pghead__acts,.svc__act,.band__in,.svc-more,.rev__src,.hist__rmi) a.k-link,.k-visit__more a{display:inline-flex;align-items:center;min-height:44px;padding-block:0;background-position:0 calc(100% - 8px)}
+
+/* about: RMI block photo */
+.two--land{align-items:center}
+.two--land .ph{aspect-ratio:4/3}
