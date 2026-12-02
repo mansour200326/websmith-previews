@@ -335,3 +335,48 @@ a:hover .k-roll>span,.k-roll:hover>span{transform:translateY(-50%)}
 @media (max-width:699px){.mast{font-size:calc((100vw - 2 * var(--pad)) / 6.45);line-height:.86;white-space:normal}.mast .w{display:block}.brand{font-size:.9rem}.brand img{width:34px;height:34px}}
 /* tap targets */
 .tlink,.foot li a,.foot p a,.k-visit__phones a,.foot__note a{min-height:44px;display:inline-flex;align-items:center}
+
+/* ---------- Fannan round 1 ---------- */
+.ico--tel{display:inline-grid}
+@media (min-width:980px){.ico--tel{display:none}}
+.hero__lede{font-size:clamp(1.14rem,1.75vw,1.62rem)}
+.hero__score{display:flex;align-items:baseline;gap:12px;margin-top:26px}
+.hero__score b{font:700 clamp(2.4rem,3.6vw,3.4rem)/1 var(--k-body);letter-spacing:-.04em}
+.hero__score span{color:var(--k-mute);font-size:.98rem}
+@media (max-width:899px){.hero__score{display:none}}
+@media (max-width:599px){
+  .hero__lede span{display:none}
+  .hero__text{gap:14px;padding-bottom:20px}
+  .hero__pic{aspect-ratio:1/1}
+}
+/* section heads, varied */
+@media (min-width:900px){
+  .sec__head--split{grid-template-columns:2fr 1fr;align-items:end}
+  .sec__head--split .sec__no{grid-column:1/-1;padding:0}
+  .sec__head--mini{grid-template-columns:auto 1fr;gap:10px 40px;align-items:baseline;border-top:1px solid var(--k-line);margin:0 var(--pad) 28px;padding:22px 0 0}
+  .sec__head--mini .sec__no{display:none}
+  .sec__head--mini .h2{font-size:clamp(1.8rem,2.6vw,2.6rem)}
+  .sec__head--mini .sec__intro{justify-self:end;text-align:end;padding:0}
+  .sec--side{display:grid;grid-template-columns:1fr 2fr;align-items:end}
+  .sec--side .sec__head{grid-template-columns:1fr;padding-bottom:0}
+  .sec--side .people{padding-inline-start:0}
+}
+.revs__lead{display:grid;gap:26px;align-content:start}
+.h2--sm{font-size:clamp(2rem,3.4vw,3.2rem)}
+@media (min-width:1000px){.revs{grid-template-columns:1fr 1fr 1fr}.revs .revs__lead{grid-row:span 2}.revs .score{grid-row:auto}}
+/* services chips: one scroll row on phones */
+@media (max-width:899px){
+  .toc{flex-wrap:nowrap;overflow-x:auto;scroll-snap-type:x proximity;-webkit-overflow-scrolling:touch;scrollbar-width:none;padding-bottom:28px}
+  .toc::-webkit-scrollbar{display:none}
+  .toc a{flex:none;scroll-snap-align:start}
+}
+.pagehead__cta{margin-top:4px}
+@media (min-width:900px){.pagehead__cta{grid-column:2}}
+/* Arabic masthead */
+[lang=ar] .mast.mast--ar{direction:rtl;text-align:right;font:700 min(calc((100vw - 2 * var(--pad)) / 5.2),10.5rem)/1.12 "Readex Pro",var(--k-body);letter-spacing:0;text-transform:none;white-space:nowrap;margin:0 var(--pad)}
+.mast--ar .m{padding-bottom:.12em}
+
+.mast--ar .mast__sub{font-weight:300;font-size:.42em;vertical-align:baseline}
+@media (max-width:699px){[lang=ar] .mast.mast--ar{font-size:calc((100vw - 2 * var(--pad)) / 4.6);white-space:normal}.mast--ar .mast__sub{display:block;font-size:.38em}}
+@media (min-width:700px){[lang=ar] .mast.mast--ar{font-size:min(calc((100vw - 2 * var(--pad)) / 7),8rem);line-height:1.05}}
+@media (max-width:420px){.brand{font-size:.84rem;gap:8px}.brand>span{white-space:nowrap}.top__in{gap:10px}}
