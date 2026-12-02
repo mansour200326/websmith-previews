@@ -921,3 +921,52 @@ html:lang(ar) .pintro h1 .k-mask,html:lang(ar) .hero2 h1 .k-mask{padding-top:.18
 .hdr__call svg{width:18px;height:18px;fill:currentColor}
 @media (min-width:1000px){.hdr__call{display:none}}
 @media (max-width:380px){.brand__txt b{font-size:.92rem}}
+
+/* ===== Round 3 (Fannan r2) ===== */
+/* 1. desktop hero: the name is the event, full width on one line; below it 7fr/5fr */
+@media (min-width:900px){
+  .hero2__in{grid-template-columns:minmax(0,7fr) minmax(0,5fr);min-height:0;align-items:end;row-gap:clamp(22px,2.6vw,40px);padding-top:clamp(24px,3vw,44px);padding-bottom:clamp(30px,3.6vw,52px)}
+  .hero2__type{display:contents}
+  .hero2 h1{grid-column:1/-1;grid-row:1;font-size:clamp(3rem,11.5vw,10.5rem);white-space:nowrap;line-height:.92}
+  .hero2__lead{grid-column:1;grid-row:2;margin-top:0;align-self:start}
+  .hero2__acts{grid-column:1;grid-row:3;margin-top:0;align-self:start}
+  .hero2__sig{grid-column:1;grid-row:4;width:120px;margin:6px 0 0}
+  .hero2__photo{grid-column:2;grid-row:2/5;height:52svh;max-height:470px;max-width:560px;width:100%;justify-self:end;align-self:end}
+}
+[lang=ar] .hero2 h1{font-size:clamp(3rem,10vw,9rem)}
+@media (min-width:900px){[lang=ar] .hero2 h1{line-height:1.25!important}}
+/* 2. mobile hero: CTA inside the first screen */
+@media (max-width:899px){
+  .hero2__in{padding-top:14px;padding-bottom:36px;gap:16px}
+  .hero2__photo{aspect-ratio:4/3}
+  .hero2__sig{display:none}
+  .hero2__more{display:none}
+  .hero2 h1{font-size:clamp(2.3rem,10.4vw,3.6rem);white-space:nowrap}
+  .hero2__lead{margin-top:10px;font-size:1.02rem}
+  .hero2__acts{margin-top:18px;gap:6px 22px}
+  .hero2__acts .btn{min-height:50px}
+}
+/* 3. services: slider for Invisalign, ink panel for 11-14, rows 02 and 04 without the card */
+.svc__ba{margin:0}
+.svc__ba .k-ba{aspect-ratio:1280/780;border-radius:0}
+.svc__ba figcaption{font-size:.82rem;color:var(--mute);margin-top:8px}
+.svc__type--ink{background:var(--ink)!important;color:var(--gold);font-size:clamp(6rem,12vw,10rem)}
+.svc:nth-of-type(2),.svc:nth-of-type(4){background:none;border-top:1.5px solid var(--ink);padding-inline:0}
+/* 4. hero photo never shown wider than its sharp size */
+.hero2__photo img{image-rendering:auto}
+/* 5. mobile header: 40px icons, one-line name, language link moves into the menu under 420px */
+.mnav__lang{display:none!important}
+@media (max-width:999px){
+  .hdr__in{gap:8px}
+  .hdr__call,.hdr__wa,.hdr__lang,.menu-btn{width:40px;height:40px;min-width:40px;min-height:40px;padding:0}
+  .hdr__wa{justify-content:center}
+  .brand__txt b{white-space:nowrap;font-size:1rem}
+  .brand__txt span{display:none}
+}
+@media (max-width:420px){
+  .hdr__lang{display:none}
+  .mnav__lang{display:block!important;font-family:"IBM Plex Sans Arabic",var(--k-body)!important}
+  .brand{gap:8px}
+  .brand__mark{width:20px}
+}
+@media (max-width:999px){.hdr__wa b{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}}
