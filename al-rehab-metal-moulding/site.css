@@ -248,13 +248,13 @@ ul{padding:0;list-style:none}
 .grp__hd .num{color:var(--gold-ink);font-size:.9rem}
 .grp__hd h2{font:800 clamp(2.2rem,5.4vw,5rem)/.92 var(--display);letter-spacing:-.04em}
 /* group A: two big entrances, side by side, tall photos */
-.big{display:grid;gap:44px}
+.grp .big{display:grid;gap:44px}
 .big article{display:grid;gap:18px;align-content:start}
 .big figure{overflow:hidden;aspect-ratio:4/5}
 .big figure img{width:100%;height:100%;object-fit:cover}
 .big .duo{display:grid;grid-template-columns:2fr 1fr;gap:10px}
 .big .duo figure:last-child{aspect-ratio:auto}
-@media (min-width:900px){.big{grid-template-columns:1fr 1fr;gap:clamp(30px,4vw,64px)}.big article:nth-child(2){margin-top:clamp(60px,9vw,140px)}}
+@media (min-width:900px){.grp .big{grid-template-columns:1fr 1fr;gap:clamp(30px,4vw,64px)}.big article:nth-child(2){margin-top:clamp(60px,9vw,140px)}}
 .svc h3{font:700 clamp(1.7rem,3vw,2.6rem)/1 var(--display);letter-spacing:-.03em}
 .svc p{color:var(--mute);max-width:34em}
 .svc ul{display:grid;gap:0;border-top:1px solid var(--line)}
@@ -290,7 +290,7 @@ ul{padding:0;list-style:none}
 .ab{display:grid;gap:40px}
 .ab__txt{display:grid;gap:20px;max-width:40em}
 .ab__txt p{font-size:1.08rem}
-.ab__txt p.big{font:600 clamp(1.4rem,2.6vw,2.2rem)/1.25 var(--display);letter-spacing:-.02em}
+.ab__txt p.ab__lead{font:600 clamp(1.4rem,2.6vw,2.2rem)/1.25 var(--display);letter-spacing:-.02em}
 .ab__img{overflow:hidden}
 .ab__img img{width:100%;height:100%;object-fit:cover}
 @media (min-width:900px){.ab{grid-template-columns:1fr 1fr;gap:clamp(40px,6vw,100px);align-items:start}.ab__img{position:sticky;top:110px;height:78vh}}
@@ -320,3 +320,12 @@ html[lang=ar] .ft .fh{font-family:var(--body)}
 @media (min-width:1100px){.wall article:nth-child(4),.wall article:nth-child(5){grid-column:span 3}.wall article:nth-child(n+4) figure{aspect-ratio:16/10}}
 html[lang=ar] .hero h1{font-size:clamp(2.6rem,6.2vw,6.4rem);max-width:none;line-height:1.12}
 html[lang=ar] .ph h1{font-size:clamp(3rem,8vw,8rem)}
+/* r1 fixes */
+@media (min-width:900px){.idx__top{justify-items:start;text-align:start}}
+.proc .k-story__head{text-align:start}
+.proc .k-story__head .h2{margin-inline:0}
+.proc .k-story__head p{margin:22px 0 0}
+@media (min-width:1100px){
+  .wall article:first-child{display:flex;flex-direction:column;gap:12px}
+  .wall article:first-child figure{flex:1 1 auto;height:auto;min-height:560px;margin-bottom:2px}
+}
