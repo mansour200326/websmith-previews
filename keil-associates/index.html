@@ -10,7 +10,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Familjen+Grotesk:wght@500;600&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap" rel="stylesheet">
-<link rel="preload" as="image" href="img/sign-tall.webp" fetchpriority="high">
+<link rel="preload" as="image" href="img/sign-hero.webp" fetchpriority="high">
 <link rel="stylesheet" href="kit.css">
 <link rel="stylesheet" href="site.css">
 </head>
@@ -39,27 +39,27 @@
 <main id="main">
 <!-- HERO: their name, set big and anchored to the bottom (Ario Law, Awwwards HM), their own sign photo -->
 <section class="hero wrap" aria-labelledby="hero-h">
+  <figure class="hero__photo">
+    <img src="img/sign-hero.webp" width="2400" height="1523" alt="The Keil &amp; Associates, Barristers &amp; Solicitors sign with the indigo k roundel, behind glass" fetchpriority="high">
+  </figure>
   <h1 class="hero__name" id="hero-h"><span class="ln"><span style="--i:0">Keil <span class="amp">&amp;</span></span></span> <span class="ln"><span style="--i:1">Associates</span></span></h1>
   <div class="hero__lead">
-    <p class="hero__fade" style="--i:0">Barristers and solicitors in Epsom, Auckland, helping clients since October 1993. Property, family, wills and trusts, immigration, employment and business law, with the fee agreed before we start.</p>
+    <p class="hero__fade" style="--i:0">Barristers and solicitors in Epsom, Auckland, helping clients since October 1993.<span class="lead-more"> Property, family, wills and trusts, immigration, employment and business law, with the fee agreed before we start.</span></p>
     <div class="hero__act hero__fade" style="--i:1">
       <a class="btn" data-k-magnetic="0.25" href="tel:+6493799898">Call (09) 379 9898 <span class="arw" aria-hidden="true">→</span></a>
       <p class="hero__fee"><b>$300 incl. GST</b> for a one-hour first consultation</p>
     </div>
   </div>
   <dl class="hero__facts hero__fade" style="--i:2">
-    <dt>Office</dt><dd>Level 1, 1 Kimberley Road<br>Epsom, Auckland 1023</dd>
-    <dt>Hours</dt><dd>Mon–Fri 8:30am–5:30pm<br>Outside hours if needed</dd>
-    <dt>Email</dt><dd><a class="k-link" href="mailto:contact@keil-law.co.nz">contact@keil-law.co.nz</a></dd>
+    <div><dt>Office</dt><dd>Level 1, 1 Kimberley Road<br>Epsom, Auckland 1023</dd></div>
+    <div><dt>Hours</dt><dd>Mon–Fri 8:30am–5:30pm<br>Outside hours if needed</dd></div>
+    <div><dt>Email</dt><dd><a class="k-link" href="mailto:contact@keil-law.co.nz">contact@keil-law.co.nz</a></dd></div>
   </dl>
-  <figure class="hero__photo">
-    <img src="img/sign-tall.webp" width="1100" height="1179" alt="The Keil &amp; Associates sign, Barristers &amp; Solicitors, with the indigo k roundel, set in a glass shopfront" fetchpriority="high">
-  </figure>
 </section>
 
 <!-- WHAT WE DO: a dense practice board in their own nouns -->
 <section class="sec wrap" aria-labelledby="do-h">
-  <div class="sec__top">
+  <div class="sec__stack">
     <h2 class="sec__h" id="do-h" data-reveal="lines">What we help with</h2>
     <p class="sec__intro" data-reveal data-reveal-delay="150">Problems rarely come alone. A separation can turn into a house sale, a new will and a trust. We handle all of it in one office, so you don't have to start over with another firm.</p>
   </div>
@@ -175,16 +175,16 @@
     </div>
     <div class="revs__grid">
       <blockquote class="rev rev--big" data-reveal>
-        <p>Throughout a very stressful and difficult time, Merran was incredibly supportive, knowledgeable, professional and responsive.</p>
-        <footer><b>Dani Dawson</b>, Google review</footer>
-      </blockquote>
-      <blockquote class="rev" data-reveal data-reveal-delay="120">
-        <p>My family has known them for many years and they have all been an absolute pleasure to deal with. They reflect honestly on each case&hellip;</p>
+        <p>My family has known them for many years and they have all been an absolute pleasure to deal with. They reflect honestly on each case and aim for the best possible outcome.</p>
         <footer><b>Sumaiya</b>, Google review</footer>
       </blockquote>
-      <blockquote class="rev" data-reveal data-reveal-delay="200">
+      <blockquote class="rev" data-reveal data-reveal-delay="120">
         <p>&hellip;thanks to Chitra &hellip; who looked after my immigration case and finally I got my positive result.</p>
         <footer><b>Sujanpreet Singh</b>, Google review</footer>
+      </blockquote>
+      <blockquote class="rev" data-reveal data-reveal-delay="200">
+        <p>Throughout a very stressful and difficult time, Merran was incredibly supportive, knowledgeable, professional and responsive.</p>
+        <footer><b>Dani Dawson</b>, Google review</footer>
       </blockquote>
     </div>
   </div>
@@ -216,15 +216,15 @@
 </section>
 
 <!-- WORKING WITH US -->
-<section class="sec wrap" aria-labelledby="ww-h" style="padding-top:0">
-  <div class="sec__top">
+<section class="sec wrap steps-sec" aria-labelledby="ww-h" style="padding-top:0">
+  <div class="steps-sec__side">
     <h2 class="sec__h" id="ww-h" data-reveal="lines">Before your first meeting</h2>
     <p class="sec__intro" data-reveal data-reveal-delay="120">Three short steps. Doing the first one online saves you time at reception.</p>
   </div>
-  <ol class="steps" data-reveal-stagger="120">
-    <li data-reveal><span class="num">1</span><h3>Register your details</h3><p>Fill in our client registration form before you come in, or with reception on the day.</p></li>
-    <li data-reveal><span class="num">2</span><h3>Agree the fee in writing</h3><p>Before any work starts we go through the price and terms with you and sign our Legal Services Agreement.</p><a href="http://www.keil-law.co.nz/webfiles/KeilAndAssociatesNZ/files/LEGAL_SERVICE_AGREEMENT.pdf" rel="noopener">Read the sample agreement (PDF)</a></li>
-    <li data-reveal><span class="num">3</span><h3>Confirm who you are</h3><p>Anti-money-laundering rules mean we check ID and address first. CloudCheck sends you a link by text or email to do it from your phone.</p></li>
+  <ol class="steps steps--rows" data-reveal-stagger="120">
+    <li data-reveal><span class="num">1</span><div><h3>Register your details</h3><p>Fill in our client registration form before you come in, or with reception on the day.</p></div></li>
+    <li data-reveal><span class="num">2</span><div><h3>Agree the fee in writing</h3><p>Before any work starts we go through the price and terms with you and sign our Legal Services Agreement.</p><a href="http://www.keil-law.co.nz/webfiles/KeilAndAssociatesNZ/files/LEGAL_SERVICE_AGREEMENT.pdf" rel="noopener">Read the sample agreement (PDF)</a></div></li>
+    <li data-reveal><span class="num">3</span><div><h3>Confirm who you are</h3><p>Anti-money-laundering rules mean we check ID and address first. CloudCheck sends you a link by text or email to do it from your phone.</p></div></li>
   </ol>
 </section>
 
@@ -250,10 +250,15 @@
     </div>
     <p class="k-visit__more">Email <a class="k-link" href="mailto:contact@keil-law.co.nz">contact@keil-law.co.nz</a> · Fax (09) 379 9897<br>Post: PO Box 8124, Newmarket, Auckland 1149</p>
   </div>
-  <div class="k-visit__map" data-k-map data-k-map-tap data-src="https://www.google.com/maps?q=-36.8874231,174.7748925&amp;z=16&amp;output=embed">
-    <img src="img/epsom-street.webp" width="2400" height="1350" loading="lazy" alt="Aerial photo of Epsom with an arrow pointing to the Keil &amp; Associates building behind the old villa on the corner">
-    <p class="k-visit__cap">Photo from our Google listing. The arrow points to our building.</p>
-    <button type="button">Show the map</button>
+  <div class="k-visit__side">
+    <figure class="k-visit__photo" data-reveal="fade">
+      <img src="img/epsom-street-pin.webp" width="1400" height="784" loading="lazy" alt="Kimberley Road, Epsom: the grey and white three-storey building with our office, behind the old villa with the terracotta roof">
+      <span class="pin" style="left:24%;top:24%" aria-hidden="true"><i></i></span>
+      <figcaption>Our building is the grey one behind the old villa. Photo from our Google listing.</figcaption>
+    </figure>
+    <div class="k-visit__map" data-k-map data-k-map-tap data-src="https://www.google.com/maps?q=-36.8874231,174.7748925&amp;z=16&amp;output=embed">
+      <button type="button">Show the map</button>
+    </div>
   </div>
 </section>
 </main>
