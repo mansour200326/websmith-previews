@@ -277,3 +277,6 @@ bdi,.num{font-variant-numeric:tabular-nums}
 [dir="rtl"] .depts .k-acc__t small,[dir="rtl"] .k-acc__body li{line-height:1.7}
 [dir="rtl"] .hero__card blockquote{text-align:left}
 [dir="rtl"] .reviews blockquote{text-align:left;margin-inline-start:auto}
+.hdr__logo{min-height:44px;display:flex;align-items:center}
+.ftr li a,.ftr p a{padding-block:10px;min-height:44px}
+.hero__card a{padding-block:10px}

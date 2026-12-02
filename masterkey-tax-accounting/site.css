@@ -287,3 +287,4 @@ a{color:inherit}
 .foot a{min-height:44px;display:inline-flex;align-items:center;padding-block:0}
 .hero__or a,.hero__rate a,.offices a,.group__txt a{display:inline-flex;align-items:center;min-height:44px}
 :lang(ar) .hero__chip .mono{font-family:var(--k-body)}
+@media (max-width:560px){.top__lang{display:none}}

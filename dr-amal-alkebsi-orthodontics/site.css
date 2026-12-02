@@ -613,8 +613,8 @@ img{max-width:100%;display:block}
 h1,h2,h3,h4,p,figure,dl,dd,ul,ol,blockquote{margin:0}
 a{color:inherit}
 :focus-visible{outline:2px solid var(--ink);outline-offset:3px}
-.skip{position:absolute;left:-999px;top:8px;background:var(--ink);color:#fff;padding:10px 14px;z-index:100}
-.skip:focus{left:8px}
+.skip{position:absolute;inset-inline-start:8px;top:8px;background:var(--ink);color:#fff;padding:10px 14px;z-index:100;transform:translateY(-300%)}
+.skip:focus{transform:none}
 .vh{position:absolute!important;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
 .wrap{max-width:var(--max);margin-inline:auto;padding-inline:var(--pad)}
 .serif{font-family:var(--k-display)}
@@ -850,7 +850,7 @@ a:hover .arr{transform:translateX(5px)}
 
 /* ---------- Arabic ---------- */
 [lang=ar] body{font-family:"IBM Plex Sans Arabic",system-ui,sans-serif;font-size:18px;line-height:1.75}
-[lang=ar]{--k-display:"Noto Naskh Arabic","IBM Plex Sans Arabic",serif;--k-body:"IBM Plex Sans Arabic",system-ui,sans-serif}
+:root[lang=ar],html[lang=ar] body{--k-display:"Noto Naskh Arabic","IBM Plex Sans Arabic",serif;--k-body:"IBM Plex Sans Arabic",system-ui,sans-serif}
 [lang=ar] .hero h1,[lang=ar] .pintro h1{letter-spacing:0;line-height:1.15;font-weight:600;font-size:clamp(3rem,9.5vw,8.4rem)}
 [lang=ar] .hero h1 em{font-style:normal;font-weight:500}
 [lang=ar] .head h2,[lang=ar] .doc h2,[lang=ar] .visit h2,[lang=ar] .k-quotes__head h2,[lang=ar] .cta h2,[lang=ar] .svc h2,[lang=ar] .k-acc__t,[lang=ar] .k-faq__head h2,[lang=ar] .res__big{letter-spacing:0;line-height:1.2;font-weight:600}
@@ -858,13 +858,12 @@ a:hover .arr{transform:translateX(5px)}
 [lang=ar] .creds b{letter-spacing:0}
 [lang=ar] .brand__txt b{font-family:"Noto Naskh Arabic",serif;font-weight:700}
 [lang=ar] .hdr__lang{font-family:var(--k-body);font-size:.9rem}
-[dir=rtl] .hero__sig,[dir=rtl] .ftr__sig{-webkit-mask-position:100% 0;mask-position:100% 0}
 [dir=rtl] .nav a[aria-current=page]::after{left:10px;right:10px}
 .ltr{direction:ltr;unicode-bidi:isolate;display:inline-block}
 .hero h1 .k-mask,.pintro h1 .k-mask{height:auto;background:none;position:static;--p:0}
 .hero__sig{width:100px}
 
-.k-quotes__slide blockquote::before{content:"\201C";font:400 1.6em/0.6 var(--k-display);color:var(--ink);display:block;margin-bottom:.15em}
+.k-quotes__slide blockquote::before{content:"\201C";font:400 2.6em/1 var(--k-display);color:var(--gold-deep);display:block;height:.5em;margin-bottom:.12em}
 .visit .k-visit__map{min-height:280px}
 
 /* inner-page intro: no full-screen height from kit 02 */
@@ -874,3 +873,4 @@ a:hover .arr{transform:translateX(5px)}
   [dir=rtl] .hero{grid-template-columns:minmax(0,1.18fr) minmax(0,.82fr)}
   [dir=rtl] .hero__photo{order:2}
 }
+.k-quotes__dots button[aria-current=true]{background-clip:content-box}
