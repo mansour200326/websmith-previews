@@ -354,3 +354,10 @@ a:hover .k-roll>span{transform:translateY(-50%)}
 .k-js .hero h1[data-reveal=lines]{opacity:0!important}
 .k-js .hero h1[data-reveal=lines].k-rv-ready{opacity:1!important}
 @media (prefers-reduced-motion:reduce){.k-js .hero h1[data-reveal=lines]{opacity:1!important}}
+.certs .h3sp{font:500 .8rem var(--mono);margin-bottom:12px}
+@media (max-width:999px){.certs .h3sp{display:none}}
+.hdr__logo{min-height:44px;display:flex;align-items:center}
+@media (max-width:999px){.hdr nav a{min-height:44px;display:flex;align-items:center}}
+.ct{grid-template-columns:minmax(0,1fr)}.ct>*{min-width:0}
+.ct__list li{grid-template-columns:6.5em minmax(0,1fr)}.ct__list a{overflow-wrap:anywhere}
+@media (min-width:1000px){.ct{grid-template-columns:minmax(0,6fr) minmax(0,5fr)}}
