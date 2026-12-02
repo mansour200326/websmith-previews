@@ -654,7 +654,7 @@ a{color:inherit}
 @keyframes hero-zoom{from{transform:scale(1.14)}to{transform:scale(1)}}
 .hero__cap{font-size:.8rem;color:var(--mute);margin-top:10px;max-width:34em}
 .hero__type{display:flex;flex-direction:column;justify-content:space-between;gap:28px}
-.hero__sig{width:92px;height:118px;background:var(--ink);-webkit-mask:url(img/logo-calligraphy.png) 0 0/auto 118px no-repeat;mask:url(img/logo-calligraphy.png) 0 0/auto 118px no-repeat}
+.hero__sig{display:block;width:92px;height:118px;background:var(--ink);-webkit-mask:url(img/logo-calligraphy.png) 0 0/auto 118px no-repeat;mask:url(img/logo-calligraphy.png) 0 0/auto 118px no-repeat}
 .hero h1{font:400 clamp(3.6rem,12.4vw,11.4rem)/.86 var(--k-display);letter-spacing:-.045em;margin-top:6px}
 .hero h1 .k-mask{display:block;overflow:hidden;padding-bottom:.08em}
 .hero h1 em{font-style:italic;font-weight:300;font-size:.42em;letter-spacing:-.02em;display:block;margin-bottom:.12em}
@@ -672,7 +672,7 @@ a{color:inherit}
   .hero__photo .k-split__photo{flex:1}
   .hero .k-split__meta{grid-template-columns:repeat(4,minmax(0,1fr))}
 }
-@media (max-width:899px){.hero__type{order:-1}.hero__sig{width:60px;height:78px;-webkit-mask-size:auto 78px;mask-size:auto 78px}}
+@media (max-width:899px){.hero{padding-top:6px;gap:18px}.hero .k-split__photo{aspect-ratio:1/1.02}.hero .k-split__photo img{object-position:50% 12%}.hero__cap{display:none}.hero__sig{display:none!important}.hero h1{margin-top:0}}
 
 /* ---------- buttons & micro ---------- */
 .btn{display:inline-flex;align-items:center;gap:10px;min-height:52px;padding:0 24px;background:var(--ink);color:#fff;text-decoration:none;font-weight:600;border-radius:2px;position:relative;overflow:hidden;isolation:isolate}
@@ -710,7 +710,7 @@ a:hover .arr{transform:translateX(5px)}
 .res__note{font-size:.86rem;color:var(--mute);margin-top:12px}
 .res__side{display:flex;flex-direction:column;gap:20px}
 .res__big{font:300 clamp(5rem,11vw,9.5rem)/.8 var(--k-display);letter-spacing:-.05em}
-.res__big small{font-size:.3em;letter-spacing:-.01em;font-weight:400;margin-inline-start:.2em}
+.res__big small{display:block;font:500 .95rem/1.4 var(--k-body);letter-spacing:0;color:var(--mute);margin-top:14px}
 .res__side p{color:var(--mute);max-width:24em}
 .res__side .ul{align-self:flex-start}
 @media (min-width:1000px){.res{grid-template-columns:minmax(0,1.6fr) minmax(0,.6fr);align-items:start}.res__side{position:sticky;top:110px;padding-top:6px}}
@@ -742,7 +742,7 @@ a:hover .arr{transform:translateX(5px)}
 .doc__intro{font-size:clamp(1.1rem,1.6vw,1.35rem);line-height:1.5;max-width:28em;margin-top:22px}
 .doc__photo{margin:0;max-width:440px}
 .doc__photo .ph{overflow:hidden;aspect-ratio:3/4;background:#e9b100}
-.doc__photo img{width:100%;height:100%;object-fit:cover;object-position:40% 30%}
+.doc__photo img{width:100%;height:100%;object-fit:cover;object-position:0 30%}
 .doc__photo figcaption{font-size:.82rem;margin-top:10px;color:#3a2f00}
 .creds{list-style:none;padding:0;border-top:1.5px solid var(--ink)}
 .creds li{display:grid;grid-template-columns:6.5em 1fr;gap:16px;padding:18px 0;border-bottom:1px solid rgba(18,18,18,.28);align-items:baseline}
@@ -861,3 +861,16 @@ a:hover .arr{transform:translateX(5px)}
 [dir=rtl] .hero__sig,[dir=rtl] .ftr__sig{-webkit-mask-position:100% 0;mask-position:100% 0}
 [dir=rtl] .nav a[aria-current=page]::after{left:10px;right:10px}
 .ltr{direction:ltr;unicode-bidi:isolate;display:inline-block}
+.hero h1 .k-mask,.pintro h1 .k-mask{height:auto;background:none;position:static;--p:0}
+.hero__sig{width:100px}
+
+.k-quotes__slide blockquote::before{content:"\201C";font:400 1.6em/0.6 var(--k-display);color:var(--ink);display:block;margin-bottom:.15em}
+.visit .k-visit__map{min-height:280px}
+
+/* inner-page intro: no full-screen height from kit 02 */
+.pintro.k-split{min-height:0}
+/* RTL hero: keep the photo on the left so Dr Amal points into the Arabic text */
+@media (min-width:900px){
+  [dir=rtl] .hero{grid-template-columns:minmax(0,1.18fr) minmax(0,.82fr)}
+  [dir=rtl] .hero__photo{order:2}
+}

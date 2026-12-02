@@ -259,3 +259,21 @@ bdi,.num{font-variant-numeric:tabular-nums}
 [dir="rtl"] .reviews blockquote{font-family:"Outfit",sans-serif;line-height:1.2}
 [dir="rtl"] .hdr__lang{font-family:"Outfit",sans-serif!important}
 [dir="rtl"] .k-arrow{display:inline-block;transform:scaleX(-1)}
+
+/* ---------- round 0 fixes ---------- */
+.hero .k-kb__media::after{background:linear-gradient(180deg,rgba(43,11,28,.15) 0,rgba(43,11,28,.35) 30%,rgba(36,9,24,.78) 58%,rgba(30,7,19,.95) 100%)}
+.hero h1{font-size:clamp(2.6rem,6.3vw,6.6rem)}
+.hero .k-kb__img{object-position:50% 50%}
+.dental{padding-bottom:clamp(40px,7vw,110px)}
+.dental > .wrap{padding-bottom:clamp(40px,4vw,60px)!important}
+.dental + .kids{margin-top:calc(-1 * clamp(40px,7vw,110px));z-index:1}
+.dental__rooms{align-items:center}
+.dental__rooms h3{font:500 1.6rem/1.15 var(--k-display);color:#fff;margin-bottom:14px;letter-spacing:-.02em}
+.reviews.sec{padding-bottom:clamp(40px,6vw,80px)}
+.reviews .k-quotes{padding-bottom:0}
+.visit .k-visit__map{background-position:center 85%}
+@media (max-width:900px){.hero .k-kb__media::after{background:linear-gradient(180deg,rgba(0,0,0,0) 55%,rgba(43,11,28,.5) 100%)}}
+[dir="rtl"] .k-visit tr.is-today td:first-child::after{content:" · اليوم"}
+[dir="rtl"] .depts .k-acc__t small,[dir="rtl"] .k-acc__body li{line-height:1.7}
+[dir="rtl"] .hero__card blockquote{text-align:left}
+[dir="rtl"] .reviews blockquote{text-align:left;margin-inline-start:auto}

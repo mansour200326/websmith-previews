@@ -11,7 +11,7 @@
   --pad:clamp(20px,4.2vw,64px);
   --max:1360px;
 }
-html:lang(ar){
+:root:lang(ar){
   --k-display:"Noto Naskh Arabic","Newsreader",serif; --k-body:"Tajawal",system-ui,sans-serif;
 }
 *,*::before,*::after{box-sizing:border-box}
@@ -273,3 +273,5 @@ html:lang(ar) .svc__body > p.big{line-height:1.8}
 .ph-head h1 .hm{display:block;overflow:hidden;padding-bottom:.1em;margin-bottom:-.06em}
 .k-js .ph-head .k-split__word{transform:translateY(108%);animation:k-sw 1.2s var(--k-ease) forwards;animation-delay:calc(.12s + var(--i,0)*.12s)}
 @media (prefers-reduced-motion:reduce){.k-js .ph-head .k-split__word{animation:none;transform:none}}
+.hd__wa,.hd__lang{flex:none}
+.ft li a{min-height:44px;min-width:44px;display:inline-flex;align-items:center;padding-block:0}

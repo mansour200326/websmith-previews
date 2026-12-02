@@ -163,7 +163,9 @@ a{color:inherit}
 .story .k-story__step h3{font:700 clamp(1.7rem,3vw,2.6rem)/1.02 var(--k-display);font-variation-settings:"wdth" 112;letter-spacing:-.025em;color:#fff}
 :lang(ar) .story .k-story__step h3{letter-spacing:0;line-height:1.3}
 .story .k-story__step p{color:var(--on-dark)}
-.story .k-story__step:not(.is-on) :is(h3,.k-story__n){color:var(--dark-mute)}
+@media (min-width:900px){.story .k-story__step:not(.is-on) :is(h3,.k-story__n){color:var(--dark-mute)}}
+.story .k-story__head h2{font-variation-settings:"wdth" 116;letter-spacing:-.03em}
+:lang(ar) .story .k-story__head h2{font-variation-settings:normal;letter-spacing:0}
 .story .k-story__media{background:#1a2f45}
 
 /* ---------- reviews ---------- */
@@ -173,16 +175,17 @@ a{color:inherit}
 .revs .k-quotes__head p{font-size:1rem}
 .revs .k-quotes__head p b{font-family:var(--mono);color:var(--ink)}
 .revs .k-quotes__slide{padding-inline:var(--pad)}
-.revs .k-quotes__slide blockquote{font:500 clamp(1.5rem,3.4vw,2.9rem)/1.18 var(--k-display);font-variation-settings:"wdth" 104;letter-spacing:-.018em;max-width:24em;margin-inline:auto 0}
+.revs .k-quotes__slide blockquote{font:500 clamp(1.5rem,3.4vw,2.9rem)/1.18 var(--k-display);font-variation-settings:"wdth" 104;letter-spacing:-.018em;max-width:24em}
 :lang(ar) .revs .k-quotes__slide blockquote{letter-spacing:0;line-height:1.5}
 .revs .k-quotes__slide blockquote::before{color:var(--lime-dk)}
 .revs .k-quotes__stars{color:var(--lime-dk)}
+.revs .k-quotes__dots button[aria-current=true]{background-clip:content-box}
 .revs .k-quotes__dots{max-width:var(--max);margin-inline:auto;padding-inline:var(--pad)}
 
 /* ---------- group / year ---------- */
 .group{border-top:1px solid var(--line)}
 .group__grid{display:grid;gap:30px;align-items:end}
-.group__year{font:800 clamp(6rem,22vw,19rem)/.8 var(--mono);letter-spacing:-.06em;color:var(--navy)}
+.group__year{font:800 clamp(5.5rem,13vw,13rem)/.8 var(--k-display);font-variation-settings:"wdth" 125;letter-spacing:-.05em;color:var(--navy);font-variant-numeric:tabular-nums}
 .group__txt p{font-size:clamp(1.08rem,1.6vw,1.3rem);max-width:30em}
 .group__txt p+p{margin-top:16px;font-size:1rem;color:var(--mute)}
 .group__txt a{font-weight:600;color:var(--navy);text-underline-offset:4px;display:inline-block;padding-block:10px;margin-top:12px}
@@ -191,7 +194,7 @@ a{color:inherit}
 .offices b{font:700 1.15rem/1.2 var(--k-display);font-variation-settings:"wdth" 112}
 .offices span{color:var(--mute)}
 @media (min-width:800px){.offices li{grid-template-columns:.7fr 1.6fr .8fr;align-items:baseline}}
-@media (min-width:1000px){.group__grid{grid-template-columns:auto 1fr;gap:clamp(40px,6vw,100px)}}
+@media (min-width:1000px){.group__grid{grid-template-columns:auto minmax(0,1fr);gap:clamp(40px,6vw,100px)}}
 
 /* ---------- find us ---------- */
 .find{background:var(--mist)}
@@ -265,7 +268,7 @@ a{color:inherit}
 
 /* ---------- footer ---------- */
 .foot{background:var(--ink);color:var(--on-dark);padding-top:clamp(60px,8vw,110px)}
-.foot__word{font:800 clamp(3.6rem,15vw,15rem)/.8 var(--k-display);font-variation-settings:"wdth" 125;letter-spacing:-.04em;color:#fff;margin-bottom:clamp(40px,6vw,80px);overflow:hidden;white-space:nowrap}
+.foot .foot__word{font:800 clamp(2.6rem,10.6vw,12.5rem)/.8 var(--k-display);font-variation-settings:"wdth" 125;letter-spacing:-.04em;color:#fff;margin-bottom:clamp(40px,6vw,80px);overflow:hidden;white-space:nowrap}
 .foot__word span{color:var(--lime)}
 .foot__grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:34px;padding-bottom:50px;border-bottom:1px solid var(--dark-line)}
 .foot h3{font:600 .88rem/1 var(--k-body);color:var(--lime);margin-bottom:14px}
@@ -278,3 +281,9 @@ a{color:inherit}
 .k-js .rv-line{transform-origin:left}
 [dir=rtl] .hero__type h1 .k-split__word{transform-origin:100% 100%}
 @media (max-width:420px){.btn{padding:0 18px}.hero__chip{font-size:.8rem}}
+
+/* tap targets */
+.top__ico,.top__lang{flex:none}
+.foot a{min-height:44px;display:inline-flex;align-items:center;padding-block:0}
+.hero__or a,.hero__rate a,.offices a,.group__txt a{display:inline-flex;align-items:center;min-height:44px}
+:lang(ar) .hero__chip .mono{font-family:var(--k-body)}
