@@ -82,7 +82,7 @@
   var idx=document.querySelectorAll('.idx a');
   if(idx.length&&'IntersectionObserver' in window){
     var map={};idx.forEach(function(a){map[a.getAttribute('href').slice(1)]=a});
-    var so=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){idx.forEach(function(a){a.classList.remove('is-on')});var a=map[e.target.id];if(a)a.classList.add('is-on')}})},{rootMargin:'-30% 0px -65% 0px'});
+    var so=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){idx.forEach(function(a){a.classList.remove('is-on')});var a=map[e.target.id];if(a){a.classList.add('is-on');var bar=a.parentElement;if(bar.scrollWidth>bar.clientWidth+4){var x=a.offsetLeft-(bar.clientWidth-a.offsetWidth)/2;bar.scrollTo({left:document.documentElement.dir==='rtl'?x-(bar.scrollWidth-bar.clientWidth):x,behavior:RM?'auto':'smooth'})}}}})},{rootMargin:'-30% 0px -65% 0px'});
     document.querySelectorAll('.dept[id]').forEach(function(s){so.observe(s)});
   }
 })();
