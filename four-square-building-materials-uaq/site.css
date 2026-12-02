@@ -220,7 +220,7 @@ b,strong{font-weight:600}
 .find__acts{display:flex;flex-wrap:wrap;gap:14px 22px;align-items:center}
 .find__contact{margin-top:30px;display:grid;gap:4px;color:var(--mute)}
 .find__contact a{color:var(--ink);padding-block:6px;display:inline-block}
-.find .k-visit__map{min-height:420px;background:#123 url(img/shopfront-dusk.webp) center/cover}
+.find .k-visit__map{min-height:420px;background:#123 url(img/shopfront-dusk.webp) 62% 70%/cover}
 .find .k-visit__map::before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 55%,rgba(11,26,44,.55))}
 .find .k-visit__map button{border-radius:0;min-height:52px;font:600 1rem var(--k-body);position:absolute;inset-inline-start:20px;bottom:20px}
 .find .k-visit__map .cap{position:absolute;inset-inline-end:20px;bottom:30px;color:#fff;font-size:.86rem;z-index:1;max-width:14em;text-align:end}
@@ -284,5 +284,5 @@ b,strong{font-weight:600}
 /* this concept uses separate EN/AR pages: show inline Arabic/English bits (kit 20's in-page swap hides them) */
 html:lang(en) [lang=ar]:not(html):not(.k-lang *),html:lang(ar) [lang=en]:not(html):not(.k-lang *){display:revert!important}
 @media (min-width:1000px){
-  .q--name .ar-name{position:absolute;top:clamp(28px,3.4vw,56px);inset-inline-end:clamp(28px,3.4vw,56px);font-size:clamp(1.5rem,2.2vw,2.2rem);line-height:1.4;max-width:9em;text-align:right;margin:0}
+  .q--name .ar-name{position:absolute;top:clamp(28px,3.4vw,56px);right:clamp(28px,3.4vw,56px);left:auto;font-size:clamp(1.5rem,2.2vw,2.2rem);line-height:1.4;max-width:9em;text-align:right;margin:0}
 }

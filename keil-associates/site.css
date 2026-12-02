@@ -264,3 +264,8 @@ a:hover .arw{transform:translateX(5px)}
   .k-js .hero__name .ln>span,.k-js .hero__photo,.k-js .hero__photo img,.k-js .hero__fade{animation:none;transform:none;clip-path:none;opacity:1}
   .btn::before,.arw,.places b{transition:none}
 }
+
+/* tap targets on phones */
+.area__act a,.board__more,.steps a,.fees__notes a{display:inline-flex;align-items:center;min-height:44px}
+.board__col h3 a{display:inline-block;padding-block:6px}
+.people__txt a.k-link,.k-visit__more a{display:inline-block;padding-block:8px}
