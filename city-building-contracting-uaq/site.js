@@ -7,6 +7,8 @@
 
   // line drawings draw themselves when they come into view (hero: straight away)
   var draws=[].slice.call(document.querySelectorAll('.draw'));
+  // non-scaling strokes measure dashes in screen space, so drop the dash once the line has drawn
+  draws.forEach(function(d){new MutationObserver(function(m,o){if(d.classList.contains('is-in')){o.disconnect();setTimeout(function(){d.classList.add('done')},2400)}}).observe(d,{attributes:true,attributeFilter:['class']})});
   if(RM||!('IntersectionObserver' in window)){draws.forEach(function(d){d.classList.add('is-in')})}
   else{
     var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('is-in');io.unobserve(e.target)}})},{rootMargin:'0px 0px -8% 0px'});

@@ -335,7 +335,10 @@ html:lang(ar) .ft__name{letter-spacing:-.03em}
 .how li>div{min-width:0}
 @media (min-width:1000px){.hero h1{font-size:min(16.4vw,17rem);white-space:nowrap}.hero__elev svg{height:clamp(200px,19vw,270px)}}
 @media (max-width:999px){.hero h1{font-size:clamp(4rem,25vw,9rem)}}
-.hero,.build,.how,.send,.cta,.pi,.two,.gq,.grp__head,.reg__wrap{grid-template-columns:minmax(0,1fr)}
+@media (max-width:999px){.hero,.build,.how,.send,.cta,.pi,.two,.gq,.grp__head,.reg__wrap{grid-template-columns:minmax(0,1fr)}}
+@media (min-width:1000px) and (max-width:1099px){.build{grid-template-columns:minmax(0,1fr)}}
+.logo svg{direction:ltr}
+.k-js .draw.done .s,.k-js .draw.done .gr{stroke-dasharray:none;transition:none}
 .hero h1[lang],.hero h1 [lang=en]{font-family:"Space Grotesk",system-ui,sans-serif}
 html:lang(ar) .hero h1{letter-spacing:-.05em;line-height:.84}
 html:lang(ar) .ft__name{font-family:"Space Grotesk",system-ui,sans-serif}

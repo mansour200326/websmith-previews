@@ -350,3 +350,7 @@ a:hover .k-roll>span{transform:translateY(-50%)}
 .hdr__logo img,.ftr__logo img{mix-blend-mode:multiply}
 @media (min-width:1000px){.hero__txt{order:-1}}
 @media (max-width:999px){.hero h1 .ln,.hero h1 .ln>span{display:inline}.k-js .hero h1 .ln>span{transform:none}}
+@media (min-width:1000px){.hero{grid-template-columns:minmax(460px,5fr) 7fr}.hero h1{font-size:clamp(2.5rem,3.3vw,3.7rem)}}
+.k-js .hero h1[data-reveal=lines]{opacity:0!important}
+.k-js .hero h1[data-reveal=lines].k-rv-ready{opacity:1!important}
+@media (prefers-reduced-motion:reduce){.k-js .hero h1[data-reveal=lines]{opacity:1!important}}
