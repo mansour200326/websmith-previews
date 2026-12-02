@@ -89,7 +89,7 @@ a{color:inherit}
 .hero__acts{display:flex;flex-direction:column;gap:12px;align-items:flex-start}
 .hero__ph{position:relative;overflow:hidden;aspect-ratio:4/3;background:var(--steel)}
 .hero__ph img{width:100%;height:100%;object-fit:cover;object-position:50% 40%}
-.k-js .hero__ph img{animation:psKb 18s var(--k-ease) both}
+
 @keyframes psKb{from{transform:scale(1.14)}to{transform:scale(1.02)}}
 .k-js .hero__ph{animation:psWipe 1.3s .15s var(--k-ease) both}
 @keyframes psWipe{from{clip-path:inset(0 0 100% 0)}to{clip-path:inset(0 0 0 0)}}
@@ -301,3 +301,16 @@ a{color:inherit}
   .intro--parts .intro__row>p{grid-column:1;grid-row:2}
   .intro--parts .ask-panel{grid-column:2;grid-row:1/3;align-self:end;justify-self:stretch;max-width:none}
 }
+
+/* r2: hero sequence, 4 own photos, crossfade 0.9s, Ken Burns per frame. No JS / reduced motion: fan wall only. */
+.seq{position:absolute;inset:0}
+.seq__f{position:absolute;inset:0;margin:0;opacity:0;transition:opacity .9s var(--k-ease)}
+.seq__f.is-on{opacity:1}
+.seq__f img{width:100%;height:100%;object-fit:cover;object-position:50% 40%}
+.k-js .seq__f.is-kb img{animation:psKb 5.2s cubic-bezier(.33,0,.4,1) both}
+@keyframes psKb{from{transform:scale(1.12)}to{transform:scale(1.02)}}
+.tag__n{color:var(--mute);font-size:.76rem}
+.tag b[data-seq-cap]{min-width:9.5em}
+.k-visit__badge.is-fri{background:#ECEFF1;color:#3E464D}
+.k-visit__badge.is-fri i{background:#8A949C}
+@media (prefers-reduced-motion:reduce){.seq__f{transition:none}.k-js .seq__f.is-kb img{animation:none}}
