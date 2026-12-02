@@ -11,7 +11,7 @@
 <link rel="icon" href="img/logo.png">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Chivo:wght@300..700&family=Chivo+Mono:wght@400;500&family=Rubik:wght@400;500&display=swap" rel="stylesheet">
-<link rel="preload" as="image" href="img/hero.webp" fetchpriority="high">
+<link rel="preload" as="image" href="img/etcc-olive.webp" fetchpriority="high">
 <script>document.documentElement.classList.add('k-js')</script>
 <link rel="stylesheet" href="site.css">
 </head>
@@ -20,7 +20,7 @@
 <header class="hdr">
   <div class="hdr__in">
     <a class="hdr__logo" href="./"><img src="img/logo.png" alt="Blue Triangle Electromechanical, home" width="253" height="120"></a>
-    <nav aria-label="Main">
+    <nav id="nav" aria-label="Main">
       <ul>
         <li><a href="./" aria-current="page">Home</a></li>
         <li><a href="services.html">Services</a></li>
@@ -31,25 +31,26 @@
     </nav>
     <a class="hdr__tel" href="tel:+97125833860"><span class="k-roll"><span data-text="02 583 3860">02 583 3860</span></span></a>
     <a class="hdr__lang" href="ar/" lang="ar" hreflang="ar">عربي</a>
+    <button class="hdr__menu" type="button" aria-expanded="false" aria-controls="nav"><span class="hdr__bars" aria-hidden="true"></span>Menu</button>
   </div>
 </header>
 
 <main>
 <section class="hero" aria-labelledby="h1">
   <div class="hero__ph">
-    <img src="img/hero.webp" alt="Air-handling units and insulated ductwork installed by Blue Triangle on the roof of the Higher Colleges of Technology, Al Ruwais" width="2400" height="1800" fetchpriority="high">
+    <img src="img/etcc-olive.webp" alt="Reception of the Emirati Talent Competitiveness Council offices in Abu Dhabi, an olive tree under a round ceiling light" width="2400" height="1800" fetchpriority="high">
+    <p class="hero__tag">MEP by Blue Triangle: ETCC offices, Abu Dhabi</p>
   </div>
   <div class="hero__txt">
     <div>
-      <h1 id="h1" data-reveal="lines">Air conditioning, power, drainage and fire systems for Abu Dhabi buildings.</h1>
-      <p class="hero__lead">Blue Triangle has done electromechanical work for more than 37 years: villas, schools, malls and government buildings, from the design drawings to the authority handover.</p>
+      <h1 id="h1" data-reveal="lines">MEP contractor for Abu Dhabi buildings.</h1>
+      <p class="hero__lead">Air conditioning, ventilation, electrical, drainage and fire systems for villas, schools, malls and government buildings. More than 37 years, from the design drawings to the authority handover.</p>
       <div class="hero__acts">
         <a class="btn" data-k-magnetic href="tel:+97125833860">Call 02 583 3860 <span class="k-arrow" aria-hidden="true">→</span></a>
         <a class="tlink" href="https://wa.me/97125833860?text=Hello%20Blue%20Triangle%2C%20I%20have%20an%20MEP%20enquiry%3A%20" target="_blank" rel="noopener"><svg class="wa-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.8 11.9 11.9 0 0 0 4.6 4c1.7.7 2.4.8 3.2.7.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3Z"/></svg><span class="u">WhatsApp the office</span></a>
       </div>
     </div>
     <dl class="hero__cap mono">
-      <dt>Photo</dt><dd>Roof plant, Higher Colleges of Technology, Al Ruwais</dd>
       <dt>Office</dt><dd>801, NBK Bank Building, Al Manhal, Abu Dhabi</dd>
     </dl>
   </div>
@@ -96,10 +97,10 @@
 <section class="feat sec" aria-labelledby="h-feat">
   <div class="wrap">
     <div class="sh">
-      <h2 id="h-feat" data-reveal="lines">One project, close up</h2>
-      <p data-reveal>A government office in Abu Dhabi. What you see is the finish; the ducts, cables and pipes sit above those ceilings.</p>
+      <h2 id="h-feat" data-reveal="lines">Two projects, close up</h2>
+      <p data-reveal>A government office in Abu Dhabi and a school in Al Ain. What you see is the finish; the ducts, cables and pipes sit above those ceilings.</p>
     </div>
-    <div class="feat__big" data-reveal="clip"><img src="img/etcc-olive.webp" alt="Reception of the Emirati Talent Competitiveness Council offices, an olive tree under a round ceiling light" width="2400" height="1800"></div>
+    <div class="feat__big" data-reveal="clip"><img src="img/etcc-table.webp" alt="Open-plan workspace around a planted table, ETCC offices, Abu Dhabi" width="2400" height="1800"></div>
     <div class="feat__grid">
       <div class="feat__txt" data-reveal>
         <h3 id="etcc">Emirati Talent Competitiveness Council</h3>
@@ -112,9 +113,27 @@
         </dl>
       </div>
       <div class="feat__row" data-reveal-stagger="120">
-        <figure class="k-zoom" data-reveal="clip"><img src="img/etcc-table.webp" alt="Open-plan workspace around a planted table, ETCC offices" width="1800" height="1350"></figure>
         <figure class="k-zoom" data-reveal="clip"><img src="img/etcc-lights.webp" alt="Linear ceiling lights over a stepped seating area, ETCC offices" width="1800" height="1350"></figure>
         <figure class="k-zoom" data-reveal="clip"><img src="img/etcc-glass.webp" alt="Glass-walled offices along a corridor, ETCC offices" width="1800" height="1350"></figure>
+      </div>
+    </div>
+    <div class="feat2">
+      <div class="feat2__txt" data-reveal>
+        <h3 id="umm">Umm Kalthoom School renovation</h3>
+        <p>Before the ceilings close, every service runs in the open: fire-fighting mains, cable trays, ducts. Then the school gets its rooms back.</p>
+        <dl class="tb">
+          <dt>Client</dt><dd>Provis</dd>
+          <dt>Consultant</dt><dd>Bainoona Consultant</dd>
+          <dt>Contractor</dt><dd>El Race Con. &amp; Gen. Cont.</dd>
+          <dt>Location</dt><dd>Al Ain</dd>
+        </dl>
+      </div>
+      <div class="feat2__ph" data-reveal-stagger="110">
+        <figure data-reveal="clip"><img src="img/fire-pipes.webp" alt="Fire-fighting mains and services above the open ceiling, Umm Kalthoom School" width="720" height="1600"></figure>
+        <figure data-reveal="clip"><img src="img/cable-trays.webp" alt="Cable trays and ducts along a corridor before the ceiling, Umm Kalthoom School" width="720" height="1600"></figure>
+        <figure data-reveal="clip"><img src="img/school-corridor.webp" alt="Finished corridor with linear lights, Umm Kalthoom School" width="1200" height="1600"></figure>
+        <figure data-reveal="clip"><img src="img/school-lab.webp" alt="Finished science room, Umm Kalthoom School" width="1600" height="1200"></figure>
+        <p class="feat2__cap mono"><span>During works</span><span>Handed over</span></p>
       </div>
     </div>
   </div>
@@ -133,35 +152,46 @@
   </div>
   <table class="reg">
     <caption><span data-reg-count data-tpl="Showing {n} projects. Running and completed.">Showing 24 projects. Running and completed.</span></caption>
-    <thead><tr><th scope="col">No.</th><th scope="col">Project</th><th scope="col">Status</th><th scope="col">Client</th><th scope="col">Consultant</th><th scope="col">Main contractor</th><th scope="col">Location</th></tr></thead>
+    <thead><tr><th scope="col">No.</th><td class="t" aria-hidden="true"></td><th scope="col">Project</th><th scope="col">Status</th><th scope="col">Client</th><th scope="col">Consultant</th><th scope="col">Main contractor</th><th scope="col">Location</th></tr></thead>
     <tbody>
-      <tr data-c="home" data-img="img/baniyas-roof.webp"><td class="n">01</td><td class="p">Baniyas North Villas, Phase 2</td><td class="s"><span class="st st--run">Running</span></td><td class="c">Aldar Properties</td><td class="m" data-l="Consultant:"><bdi>Mott MacDonald</bdi></td><td class="m" data-l="Contractor:"><bdi>Trojan General Contracting</bdi></td><td class="l">Baniyas North, Abu Dhabi</td></tr>
-      <tr data-c="home" data-img="img/baniyas-crew.webp"><td class="n">02</td><td class="p">Baniyas North Villas, Phase 1</td><td class="s"><span class="st">Completed</span></td><td class="c">Aldar Properties</td><td class="m" data-l="Consultant:"><bdi>Mott MacDonald</bdi></td><td class="m" data-l="Contractor:"><bdi>Trojan General Contracting</bdi></td><td class="l">Baniyas North, Abu Dhabi</td></tr>
-      <tr data-c="home" data-img="img/reeman.webp"><td class="n">03</td><td class="p">Al Reeman Villas</td><td class="s"><span class="st">Completed</span></td><td class="c">Aldar Properties</td><td class="m" data-l="Consultant:"><bdi>Hill International</bdi></td><td class="m" data-l="Contractor:"><bdi>Verger Delporte</bdi></td><td class="l">Al Shamkha, Abu Dhabi</td></tr>
-      <tr data-c="gov" data-img="img/etcc-glass.webp"><td class="n">04</td><td class="p">Emirati Talent Competitiveness Council</td><td class="s"><span class="st">Completed</span></td><td class="c">Emirati Talent Competitiveness Council</td><td class="m" data-l="Consultant:"><bdi>Al Toufeeq</bdi></td><td class="m" data-l="Contractor:"><bdi>Al Toufeeq Contracting</bdi></td><td class="l">Abu Dhabi</td></tr>
-      <tr data-c="gov" data-img="img/alain-chillers.webp"><td class="n">05</td><td class="p">Al Ain Town Center Municipality building</td><td class="s"><span class="st">Completed</span></td><td class="c">Provis (project management)</td><td class="m" data-l="Consultant:"><bdi>United Engineering &amp; Contracting</bdi></td><td class="m" data-l="Contractor:"><bdi>United Engineering &amp; Contracting</bdi></td><td class="l">Al Ain</td></tr>
-      <tr data-c="gov" data-img="img/school-lab.webp"><td class="n">06</td><td class="p">Umm Kalthoom School renovation</td><td class="s"><span class="st">Completed</span></td><td class="c">Provis</td><td class="m" data-l="Consultant:"><bdi>Bainoona Consultant</bdi></td><td class="m" data-l="Contractor:"><bdi>El Race Con. &amp; Gen. Cont.</bdi></td><td class="l">Al Ain</td></tr>
-      <tr data-c="gov" data-img="img/mreijib-pipes.webp"><td class="n">07</td><td class="p">Al Mreijib School renovation</td><td class="s"><span class="st">Completed</span></td><td class="c">Provis</td><td class="m" data-l="Consultant:"><bdi>Altorath International Engineering</bdi></td><td class="m" data-l="Contractor:"><bdi>United Engineering &amp; Contracting</bdi></td><td class="l">Al Ain</td></tr>
-      <tr data-c="gov" data-img="img/salama-vrf.webp"><td class="n">08</td><td class="p">Salama Bint Butti School</td><td class="s"><span class="st">Completed</span></td><td class="c">Provis</td><td class="m" data-l="Consultant:"><bdi>Bainona Engineering Consultancy</bdi></td><td class="m" data-l="Contractor:"><bdi>Al Nasiya General Contracting</bdi></td><td class="l">Baniyas, Abu Dhabi</td></tr>
-      <tr data-c="home" data-img="img/ranches-duct.webp"><td class="n">09</td><td class="p">Arabian Ranches</td><td class="s"><span class="st">Completed</span></td><td class="c">Emaar Properties</td><td class="m" data-l="Consultant:"><bdi>Mirage Leisure and Development</bdi></td><td class="m" data-l="Contractor:"><bdi>Trojan General Contracting</bdi></td><td class="l">Arabian Ranches, Dubai</td></tr>
-      <tr data-c="com" data-img="img/razi-roof.webp"><td class="n">10</td><td class="p">Al Razi Building</td><td class="s"><span class="st">Completed</span></td><td class="c">SRG Properties</td><td class="m" data-l="Consultant:"><bdi>DC Pro Engineering</bdi></td><td class="m" data-l="Contractor:"><bdi>DC Pro Contracting</bdi></td><td class="l">Dubai Healthcare City</td></tr>
-      <tr data-c="home" data-img="img/alfalah.webp"><td class="n">11</td><td class="p">899 villas, Al Falah</td><td class="s"><span class="st">Completed</span></td><td class="c">ADHA</td><td class="m" data-l="Consultant:"><bdi>M&amp;M Macdonald</bdi></td><td class="m" data-l="Contractor:"><bdi>Trojan</bdi></td><td class="l">Al Falah, Abu Dhabi</td></tr>
-      <tr data-c="gov"><td class="n">12</td><td class="p">Al Bateen Airport, control building</td><td class="s"><span class="st">Completed</span></td><td class="c">ADAC</td><td class="m" data-l="Consultant:"><bdi>ADAC</bdi></td><td class="m" data-l="Contractor:"><bdi>Atlas Communication</bdi></td><td class="l">Al Bateen, Abu Dhabi</td></tr>
-      <tr data-c="home" data-img="img/palace-plant.webp"><td class="n">13</td><td class="p">Private palace</td><td class="s"><span class="st">Completed</span></td><td class="c">Private client</td><td class="m" data-l="Consultant:"><bdi>HK Consultant</bdi></td><td class="m" data-l="Contractor:"><bdi>MT Gen. Cont.</bdi></td><td class="l">MBZ City, Abu Dhabi</td></tr>
-      <tr data-c="com" data-img="img/ghayathi.webp"><td class="n">14</td><td class="p">Ghayathi Shopping Center</td><td class="s"><span class="st">Completed</span></td><td class="c">Private client</td><td class="m" data-l="Consultant:"><bdi>Beirut Consultant</bdi></td><td class="m" data-l="Contractor:"><bdi>Summour General Contracting</bdi></td><td class="l">Ghayathi, Al Dhafra</td></tr>
-      <tr data-c="com" data-img="img/action-zone.webp"><td class="n">15</td><td class="p">Action Zone, Capital Mall</td><td class="s"><span class="st">Completed</span></td><td class="c">Action Zone</td><td class="m" data-l="Consultant:"><bdi>Capital Mall</bdi></td><td class="m" data-l="Contractor:"><bdi>Urban Interiors</bdi></td><td class="l">MBZ City, Abu Dhabi</td></tr>
-      <tr data-c="home" data-img="img/marina-villa.webp"><td class="n">16</td><td class="p">Marina villa</td><td class="s"><span class="st">Completed</span></td><td class="c">Private client</td><td class="m" data-l="Consultant:"><bdi>MZ Architect</bdi></td><td class="m" data-l="Contractor:"><bdi>ICCC</bdi></td><td class="l">Marina Mall villas, Abu Dhabi</td></tr>
-      <tr data-c="com" data-img="img/marina-mall.webp"><td class="n">17</td><td class="p">Marina Mall, new extension passage</td><td class="s"><span class="st">Completed</span></td><td class="c">NIC</td><td class="m" data-l="Consultant:"><bdi>Khatib &amp; Alami</bdi></td><td class="m" data-l="Contractor:"><bdi>First Art Decor</bdi></td><td class="l">Marina Mall, Abu Dhabi</td></tr>
-      <tr data-c="com" data-img="img/sarab.webp"><td class="n">18</td><td class="p">Sarab Community Market</td><td class="s"><span class="st">Completed</span></td><td class="c">Al Resala Development</td><td class="m" data-l="Consultant:"><bdi>EHAF Consultant</bdi></td><td class="m" data-l="Contractor:"><bdi>Tripoli General Contracting</bdi></td><td class="l">Baniyas, Abu Dhabi</td></tr>
-      <tr data-c="home" data-img="img/mirfa.webp"><td class="n">19</td><td class="p">410 villas complex, Al Mirfa</td><td class="s"><span class="st">Completed</span></td><td class="c">Musanada</td><td class="m" data-l="Consultant:"><bdi>Dorsch Group</bdi></td><td class="m" data-l="Contractor:"><bdi>CGC</bdi></td><td class="l">Al Mirfa, Al Dhafra</td></tr>
-      <tr data-c="gov" data-img="img/tawjeeh.webp"><td class="n">20</td><td class="p">Tawjeeh Center M45</td><td class="s"><span class="st">Completed</span></td><td class="c">MOL</td><td class="m" data-l="Consultant:"><bdi>MOL</bdi></td><td class="m" data-l="Contractor:"><bdi>Graff Design</bdi></td><td class="l">Mussafah M45, Abu Dhabi</td></tr>
-      <tr data-c="com" data-img="img/food-court.webp"><td class="n">21</td><td class="p">Food court renovation, Ibn Battuta Mall</td><td class="s"><span class="st">Completed</span></td><td class="c">Nakheel</td><td class="m" data-l="Consultant:"><bdi>Nakheel</bdi></td><td class="m" data-l="Contractor:"><bdi>Graff Design</bdi></td><td class="l">Ibn Battuta Mall, Dubai</td></tr>
-      <tr data-c="gov" data-img="img/hct-building.webp"><td class="n">22</td><td class="p">Higher Colleges of Technology, Al Ruwais</td><td class="s"><span class="st">Completed</span></td><td class="c">HCT Al Ruwais</td><td class="m" data-l="Consultant:"><bdi>ADD Consultant</bdi></td><td class="m" data-l="Contractor:"><bdi>Canadian Arab General Contracting (CANAR)</bdi></td><td class="l">Al Ruwais, Al Dhafra</td></tr>
-      <tr data-c="com" data-img="img/skyline-residence.webp"><td class="n">23</td><td class="p">Skyline Residence</td><td class="s"><span class="st">Completed</span></td><td class="c">Private client</td><td class="m" data-l="Consultant:"><bdi>Skyline Consultant</bdi></td><td class="m" data-l="Contractor:"><bdi>Al Hazami General Contracting</bdi></td><td class="l">International City, Dubai</td></tr>
-      <tr data-c="com" data-img="img/easy18.webp"><td class="n">24</td><td class="p">Easy 18 residential building</td><td class="s"><span class="st">Completed</span></td><td class="c">Townx Real Estate</td><td class="m" data-l="Consultant:"><bdi>Naga Architect Consultancy</bdi></td><td class="m" data-l="Contractor:"><bdi>Trio General Contracting</bdi></td><td class="l">International City, Dubai</td></tr>
+      <tr data-c="home" data-img="img/baniyas-roof.webp"><td class="n">01</td><td class="t" aria-hidden="true"><img src="img/baniyas-roof.webp" alt="" loading="lazy" width="64" height="64"></td><td class="p">Baniyas North Villas, Phase 2</td><td class="s"><span class="st st--run">Running</span></td><td class="c">Aldar Properties</td><td class="m" data-l="Consultant:"><bdi>Mott MacDonald</bdi></td><td class="m" data-l="Contractor:"><bdi>Trojan General Contracting</bdi></td><td class="l">Baniyas North, Abu Dhabi</td></tr>
+      <tr data-c="home" data-img="img/baniyas-crew.webp"><td class="n">02</td><td class="t" aria-hidden="true"><img src="img/baniyas-crew.webp" alt="" loading="lazy" width="64" height="64"></td><td class="p">Baniyas North Villas, Phase 1</td><td class="s"><span class="st">Completed</span></td><td class="c">Aldar Properties</td><td class="m" data-l="Consultant:"><bdi>Mott MacDonald</bdi></td><td class="m" data-l="Contractor:"><bdi>Trojan General Contracting</bdi></td><td class="l">Baniyas North, Abu Dhabi</td></tr>
+      <tr data-c="home" data-img="img/reeman.webp"><td class="n">03</td><td class="t" aria-hidden="true"><img src="img/reeman.webp" alt="" loading="lazy" width="64" height="64"></td><td class="p">Al Reeman Villas</td><td class="s"><span class="st">Completed</span></td><td class="c">Aldar Properties</td><td class="m" data-l="Consultant:"><bdi>Hill International</bdi></td><td class="m" data-l="Contractor:"><bdi>Verger Delporte</bdi></td><td class="l">Al Shamkha, Abu Dhabi</td></tr>
+      <tr data-c="gov" data-img="img/etcc-glass.webp"><td class="n">04</td><td class="t" aria-hidden="true"><img src="img/etcc-glass.webp" alt="" loading="lazy" width="64" height="64"></td><td class="p">Emirati Talent Competitiveness Council</td><td class="s"><span class="st">Completed</span></td><td class="c">Emirati Talent Competitiveness Council</td><td class="m" data-l="Consultant:"><bdi>Al Toufeeq</bdi></td><td class="m" data-l="Contractor:"><bdi>Al Toufeeq Contracting</bdi></td><td class="l">Abu Dhabi</td></tr>
+      <tr data-c="gov" data-img="img/alain-chillers.webp"><td class="n">05</td><td class="t" aria-hidden="true"><img src="img/alain-chillers.webp" alt="" loading="lazy" width="64" height="64"></td><td class="p">Al Ain Town Center Municipality building</td><td class="s"><span class="st">Completed</span></td><td class="c">Provis (project management)</td><td class="m" data-l="Consultant:"><bdi>United Engineering &amp; Contracting</bdi></td><td class="m" data-l="Contractor:"><bdi>United Engineering &amp; Contracting</bdi></td><td class="l">Al Ain</td></tr>
+      <tr data-c="gov" data-img="img/school-lab.webp"><td class="n">06</td><td class="t" aria-hidden="true"><img src="img/school-lab.webp" alt="" loading="lazy" width="64" height="64"></td><td class="p">Umm Kalthoom School renovation</td><td class="s"><span class="st">Completed</span></td><td class="c">Provis</td><td class="m" data-l="Consultant:"><bdi>Bainoona Consultant</bdi></td><td class="m" data-l="Contractor:"><bdi>El Race Con. &amp; Gen. Cont.</bdi></td><td class="l">Al Ain</td></tr>
+      <tr data-c="gov" data-img="img/mreijib-pipes.webp"><td class="n">07</td><td class="t" aria-hidden="true"><img src="img/mreijib-pipes.webp" alt="" loading="lazy" width="64" height="64"></td><td class="p">Al Mreijib School renovation</td><td class="s"><span class="st">Completed</span></td><td class="c">Provis</td><td class="m" data-l="Consultant:"><bdi>Altorath International Engineering</bdi></td><td class="m" data-l="Contractor:"><bdi>United Engineering &amp; Contracting</bdi></td><td class="l">Al Ain</td></tr>
+      <tr data-c="gov" data-img="img/salama-vrf.webp"><td class="n">08</td><td class="t" aria-hidden="true"><img src="img/salama-vrf.webp" alt="" loading="lazy" width="64" height="64"></td><td class="p">Salama Bint Butti School</td><td class="s"><span class="st">Completed</span></td><td class="c">Provis</td><td class="m" data-l="Consultant:"><bdi>Bainona Engineering Consultancy</bdi></td><td class="m" data-l="Contractor:"><bdi>Al Nasiya General Contracting</bdi></td><td class="l">Baniyas, Abu Dhabi</td></tr>
+      <tr data-c="home" data-img="img/ranches-duct.webp"><td class="n">09</td><td class="t" aria-hidden="true"><img src="img/ranches-duct.webp" alt="" loading="lazy" width="64" height="64"></td><td class="p">Arabian Ranches</td><td class="s"><span class="st">Completed</span></td><td class="c">Emaar Properties</td><td class="m" data-l="Consultant:"><bdi>Mirage Leisure and Development</bdi></td><td class="m" data-l="Contractor:"><bdi>Trojan General Contracting</bdi></td><td class="l">Arabian Ranches, Dubai</td></tr>
+      <tr data-c="com" data-img="img/razi-roof.webp"><td class="n">10</td><td class="t" aria-hidden="true"><img src="img/razi-roof.webp" alt="" loading="lazy" width="64" height="64"></td><td class="p">Al Razi Building</td><td class="s"><span class="st">Completed</span></td><td class="c">SRG Properties</td><td class="m" data-l="Consultant:"><bdi>DC Pro Engineering</bdi></td><td class="m" data-l="Contractor:"><bdi>DC Pro Contracting</bdi></td><td class="l">Dubai Healthcare City</td></tr>
+      <tr data-c="home" data-img="img/alfalah.webp"><td class="n">11</td><td class="t" aria-hidden="true"><img src="img/alfalah.webp" alt="" loading="lazy" width="64" height="64"></td><td class="p">899 villas, Al Falah</td><td class="s"><span class="st">Completed</span></td><td class="c">ADHA</td><td class="m" data-l="Consultant:"><bdi>M&amp;M Macdonald</bdi></td><td class="m" data-l="Contractor:"><bdi>Trojan</bdi></td><td class="l">Al Falah, Abu Dhabi</td></tr>
+      <tr data-c="gov"><td class="n">12</td><td class="t" aria-hidden="true"><span class="t0" aria-hidden="true"></span></td><td class="p">Al Bateen Airport, control building</td><td class="s"><span class="st">Completed</span></td><td class="c">ADAC</td><td class="m" data-l="Consultant:"><bdi>ADAC</bdi></td><td class="m" data-l="Contractor:"><bdi>Atlas Communication</bdi></td><td class="l">Al Bateen, Abu Dhabi</td></tr>
+      <tr data-c="home" data-img="img/palace-plant.webp"><td class="n">13</td><td class="t" aria-hidden="true"><img src="img/palace-plant.webp" alt="" loading="lazy" width="64" height="64"></td><td class="p">Private palace</td><td class="s"><span class="st">Completed</span></td><td class="c">Private client</td><td class="m" data-l="Consultant:"><bdi>HK Consultant</bdi></td><td class="m" data-l="Contractor:"><bdi>MT Gen. Cont.</bdi></td><td class="l">MBZ City, Abu Dhabi</td></tr>
+      <tr data-c="com" data-img="img/ghayathi.webp"><td class="n">14</td><td class="t" aria-hidden="true"><img src="img/ghayathi.webp" alt="" loading="lazy" width="64" height="64"></td><td class="p">Ghayathi Shopping Center</td><td class="s"><span class="st">Completed</span></td><td class="c">Private client</td><td class="m" data-l="Consultant:"><bdi>Beirut Consultant</bdi></td><td class="m" data-l="Contractor:"><bdi>Summour General Contracting</bdi></td><td class="l">Ghayathi, Al Dhafra</td></tr>
+      <tr data-c="com" data-img="img/action-zone.webp"><td class="n">15</td><td class="t" aria-hidden="true"><img src="img/action-zone.webp" alt="" loading="lazy" width="64" height="64"></td><td class="p">Action Zone, Capital Mall</td><td class="s"><span class="st">Completed</span></td><td class="c">Action Zone</td><td class="m" data-l="Consultant:"><bdi>Capital Mall</bdi></td><td class="m" data-l="Contractor:"><bdi>Urban Interiors</bdi></td><td class="l">MBZ City, Abu Dhabi</td></tr>
+      <tr data-c="home" data-img="img/marina-villa.webp"><td class="n">16</td><td class="t" aria-hidden="true"><img src="img/marina-villa.webp" alt="" loading="lazy" width="64" height="64"></td><td class="p">Marina villa</td><td class="s"><span class="st">Completed</span></td><td class="c">Private client</td><td class="m" data-l="Consultant:"><bdi>MZ Architect</bdi></td><td class="m" data-l="Contractor:"><bdi>ICCC</bdi></td><td class="l">Marina Mall villas, Abu Dhabi</td></tr>
+      <tr data-c="com" data-img="img/marina-mall.webp"><td class="n">17</td><td class="t" aria-hidden="true"><img src="img/marina-mall.webp" alt="" loading="lazy" width="64" height="64"></td><td class="p">Marina Mall, new extension passage</td><td class="s"><span class="st">Completed</span></td><td class="c">NIC</td><td class="m" data-l="Consultant:"><bdi>Khatib &amp; Alami</bdi></td><td class="m" data-l="Contractor:"><bdi>First Art Decor</bdi></td><td class="l">Marina Mall, Abu Dhabi</td></tr>
+      <tr data-c="com" data-img="img/sarab.webp"><td class="n">18</td><td class="t" aria-hidden="true"><img src="img/sarab.webp" alt="" loading="lazy" width="64" height="64"></td><td class="p">Sarab Community Market</td><td class="s"><span class="st">Completed</span></td><td class="c">Al Resala Development</td><td class="m" data-l="Consultant:"><bdi>EHAF Consultant</bdi></td><td class="m" data-l="Contractor:"><bdi>Tripoli General Contracting</bdi></td><td class="l">Baniyas, Abu Dhabi</td></tr>
+      <tr data-c="home" data-img="img/mirfa.webp"><td class="n">19</td><td class="t" aria-hidden="true"><img src="img/mirfa.webp" alt="" loading="lazy" width="64" height="64"></td><td class="p">410 villas complex, Al Mirfa</td><td class="s"><span class="st">Completed</span></td><td class="c">Musanada</td><td class="m" data-l="Consultant:"><bdi>Dorsch Group</bdi></td><td class="m" data-l="Contractor:"><bdi>CGC</bdi></td><td class="l">Al Mirfa, Al Dhafra</td></tr>
+      <tr data-c="gov" data-img="img/tawjeeh.webp"><td class="n">20</td><td class="t" aria-hidden="true"><img src="img/tawjeeh.webp" alt="" loading="lazy" width="64" height="64"></td><td class="p">Tawjeeh Center M45</td><td class="s"><span class="st">Completed</span></td><td class="c">MOL</td><td class="m" data-l="Consultant:"><bdi>MOL</bdi></td><td class="m" data-l="Contractor:"><bdi>Graff Design</bdi></td><td class="l">Mussafah M45, Abu Dhabi</td></tr>
+      <tr data-c="com" data-img="img/food-court.webp"><td class="n">21</td><td class="t" aria-hidden="true"><img src="img/food-court.webp" alt="" loading="lazy" width="64" height="64"></td><td class="p">Food court renovation, Ibn Battuta Mall</td><td class="s"><span class="st">Completed</span></td><td class="c">Nakheel</td><td class="m" data-l="Consultant:"><bdi>Nakheel</bdi></td><td class="m" data-l="Contractor:"><bdi>Graff Design</bdi></td><td class="l">Ibn Battuta Mall, Dubai</td></tr>
+      <tr data-c="gov" data-img="img/hct-building.webp"><td class="n">22</td><td class="t" aria-hidden="true"><img src="img/hct-building.webp" alt="" loading="lazy" width="64" height="64"></td><td class="p">Higher Colleges of Technology, Al Ruwais</td><td class="s"><span class="st">Completed</span></td><td class="c">HCT Al Ruwais</td><td class="m" data-l="Consultant:"><bdi>ADD Consultant</bdi></td><td class="m" data-l="Contractor:"><bdi>Canadian Arab General Contracting (CANAR)</bdi></td><td class="l">Al Ruwais, Al Dhafra</td></tr>
+      <tr data-c="com" data-img="img/skyline-residence.webp"><td class="n">23</td><td class="t" aria-hidden="true"><img src="img/skyline-residence.webp" alt="" loading="lazy" width="64" height="64"></td><td class="p">Skyline Residence</td><td class="s"><span class="st">Completed</span></td><td class="c">Private client</td><td class="m" data-l="Consultant:"><bdi>Skyline Consultant</bdi></td><td class="m" data-l="Contractor:"><bdi>Al Hazami General Contracting</bdi></td><td class="l">International City, Dubai</td></tr>
+      <tr data-c="com" data-img="img/easy18.webp"><td class="n">24</td><td class="t" aria-hidden="true"><img src="img/easy18.webp" alt="" loading="lazy" width="64" height="64"></td><td class="p">Easy 18 residential building</td><td class="s"><span class="st">Completed</span></td><td class="c">Townx Real Estate</td><td class="m" data-l="Consultant:"><bdi>Naga Architect Consultancy</bdi></td><td class="m" data-l="Contractor:"><bdi>Trio General Contracting</bdi></td><td class="l">International City, Dubai</td></tr>
     </tbody>
   </table>
+  <button type="button" class="reg-more" data-reg-more hidden>Show all 24 projects</button>
   <div class="peek" aria-hidden="true"><img alt=""></div>
+</section>
+<section class="band" aria-labelledby="h-band">
+  <div class="wrap band__in">
+    <h2 id="h-band">Have drawings to price?</h2>
+    <p>WhatsApp them to the office, or call and we'll arrange a site visit.</p>
+    <div class="band__acts">
+      <a class="btn btn--white" data-k-magnetic href="tel:+97125833860">Call 02 583 3860</a>
+      <a class="tlink" href="https://wa.me/97125833860?text=Hello%20Blue%20Triangle%2C%20I%20have%20drawings%20to%20price%3A%20" target="_blank" rel="noopener"><svg class="wa-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.8 11.9 11.9 0 0 0 4.6 4c1.7.7 2.4.8 3.2.7.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3Z"/></svg><span class="u">WhatsApp the drawings</span></a>
+    </div>
+  </div>
 </section>
 
 <div class="mq" aria-labelledby="h-mq">
@@ -216,8 +246,8 @@
         <a class="tlink" href="mailto:info@bluetriangleuae.com?subject=Drawings%20for%20pricing"><span class="u">Email drawings for pricing</span></a>
       </div>
     </div>
-    <div class="ct__map" data-k-map data-src="https://www.google.com/maps?q=NBK+Bank+Building,+Sheikh+Rashid+Bin+Saeed+St,+Al+Manhal,+Abu+Dhabi&z=16&output=embed">
-      <span class="grid" aria-hidden="true"></span><span class="pin" aria-hidden="true"></span>
+    <div class="ct__map" data-k-map data-k-map-auto data-src="https://www.google.com/maps?q=NBK+Bank+Building,+Sheikh+Rashid+Bin+Saeed+St,+Al+Manhal,+Abu+Dhabi&z=16&output=embed">
+      <div class="ct__ph"><span class="pin" aria-hidden="true"></span><p class="mono">NBK Bank Building, 8th floor<br>Airport Road, Al Manhal</p></div>
       <button type="button">Show the map</button>
     </div>
   </div>
@@ -230,7 +260,6 @@
       <div>
         <a class="ftr__logo" href="./"><img src="img/logo.png" alt="Blue Triangle Electromechanical, home" width="253" height="120"></a>
         <p class="ftr__name">Blue Triangle Electromechanical Co LLC</p>
-        <p class="ftr__ar" lang="ar">بلو ترايانجل للأعمال الكهروميكانيكية ذ.م.م</p>
       </div>
       <div><h2>Pages</h2><ul><li><a href="./">Home</a></li><li><a href="services.html">Services</a></li><li><a href="./#projects">Projects</a></li><li><a href="about.html">Company</a></li><li><a href="ar/" lang="ar">العربية</a></li></ul></div>
       <div><h2>Office</h2><address>Office 801, 8th floor<br>NBK Bank Building, Airport Road<br>#724 Sheikh Rashid Bin Saeed St<br>Al Manhal (W15-02), Abu Dhabi, UAE</address></div>

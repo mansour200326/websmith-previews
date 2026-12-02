@@ -85,3 +85,16 @@
     }
   }
 })();
+/* round 1: mobile menu, register collapse, desktop map autoload */
+(function(){
+  var h=document.querySelector('.hdr'),b=h&&h.querySelector('.hdr__menu');
+  if(b){b.addEventListener('click',function(){var o=h.classList.toggle('is-open');b.setAttribute('aria-expanded',o)});
+    h.querySelectorAll('nav a').forEach(function(a){a.addEventListener('click',function(){h.classList.remove('is-open');b.setAttribute('aria-expanded','false')})});
+    document.addEventListener('keydown',function(e){if(e.key==='Escape'&&h.classList.contains('is-open')){h.classList.remove('is-open');b.setAttribute('aria-expanded','false');b.focus()}});}
+  var reg=document.querySelector('.reg'),more=document.querySelector('[data-reg-more]');
+  if(reg&&more){reg.classList.add('is-short');more.hidden=false;
+    more.addEventListener('click',function(){reg.classList.remove('is-short');more.hidden=true});
+    document.querySelectorAll('.flt button').forEach(function(x){x.addEventListener('click',function(){if(x.getAttribute('data-f')!=='all'){reg.classList.remove('is-short');more.hidden=true}})});}
+  if(matchMedia('(min-width:1000px)').matches&&'IntersectionObserver' in window)document.querySelectorAll('[data-k-map-auto]').forEach(function(m){
+    new IntersectionObserver(function(e,o){if(e[0].isIntersecting){o.disconnect();var bt=m.querySelector('button');if(bt)bt.click()}},{rootMargin:'300px'}).observe(m)});
+})();

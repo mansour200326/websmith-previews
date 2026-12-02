@@ -367,3 +367,85 @@ a:hover .k-roll>span{transform:translateY(-50%)}
 .reg caption{caption-side:top}
 @media (max-width:899px){.reg caption{display:block;width:100%}}
 @media (max-width:999px){.ftr li a,.ftr address a{min-height:44px;display:inline-flex;align-items:center;padding-block:0}}
+/* ---------- round 1 (Fannan) ---------- */
+:root:lang(ar){--mono:"Rubik",system-ui,sans-serif}
+/* hero: ETCC photo, short big headline */
+.hero__ph img{object-position:50% 50%}
+.hero__tag{position:absolute;left:0;bottom:0;z-index:2;background:#fff;color:var(--ink);font:400 .78rem/1.4 var(--mono);padding:10px 14px;max-width:88%}
+[dir=rtl] .hero__tag{left:auto;right:0}
+.hero h1{font-size:clamp(2.5rem,10vw,3rem);line-height:1}
+@media (min-width:1000px){
+  .hero{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+  .hero h1{font-size:clamp(3.4rem,5.2vw,5.6rem);line-height:.96;letter-spacing:-.035em}
+  .hero__lead{max-width:30em}
+}
+html:lang(ar) .hero h1{line-height:1.25;letter-spacing:0}
+/* compact sticky header on phones, menu button */
+.hdr__menu{display:none}
+@media (max-width:999px){
+  .hdr{position:sticky;top:0}
+  .hdr__in{flex-wrap:nowrap;min-height:56px;padding-block:6px;gap:8px}
+  .hdr__logo img{height:34px}
+  .hdr__tel{margin-inline-start:auto;font-size:.9rem}
+  .hdr__lang{min-width:44px;padding:0 8px}
+  .k-js .hdr__menu{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 12px;border:0;background:var(--ink);color:#fff;font:500 .9rem var(--body);cursor:pointer}
+  .hdr__bars{width:14px;height:10px;background:linear-gradient(currentColor,currentColor) 0 0/100% 2px no-repeat,linear-gradient(currentColor,currentColor) 0 50%/100% 2px no-repeat,linear-gradient(currentColor,currentColor) 0 100%/100% 2px no-repeat}
+  .hdr nav{order:0;width:auto;margin:0;border:0}
+  .k-js .hdr nav{position:absolute;top:100%;left:0;right:0;background:#fff;border-bottom:1px solid var(--line);box-shadow:0 18px 30px -20px rgba(12,26,34,.4);visibility:hidden;opacity:0;transform:translateY(-6px);transition:opacity .3s,transform .4s var(--ease),visibility 0s .4s}
+  .k-js .hdr.is-open nav{visibility:visible;opacity:1;transform:none;transition:opacity .3s,transform .4s var(--ease)}
+  .k-js .hdr nav ul{flex-direction:column;padding:6px var(--pad) 14px}
+  .k-js .hdr nav a{font-size:1.15rem;padding:10px 0;border-bottom:1px solid var(--line);box-shadow:none}
+  .k-js .hdr nav a[aria-current=page]{color:var(--blue)}
+  html:not(.k-js) .hdr__in{flex-wrap:wrap}
+  html:not(.k-js) .hdr nav{width:100%;order:3}
+}
+@media (max-width:380px){.hdr__tel{display:none}}
+/* featured: two photos in the ETCC row, second project */
+.feat__row{grid-template-columns:1fr 1fr}
+.feat__row figure:first-child{grid-column:auto;aspect-ratio:1}
+@media (min-width:1000px){.feat__row{grid-template-columns:1fr 1fr}.feat__row figure:first-child,.feat__row figure:not(:first-child){height:420px;aspect-ratio:auto}}
+.feat2{display:grid;gap:28px;margin-top:clamp(60px,8vw,110px);padding-top:clamp(40px,5vw,60px);border-top:1px solid var(--line)}
+.feat2 h3{font:700 clamp(1.7rem,3.6vw,3rem)/1.05 var(--display);letter-spacing:-.02em}
+html:lang(ar) .feat2 h3{letter-spacing:0;line-height:1.3}
+.feat2__txt p{margin-top:16px;color:var(--mute);max-width:32em}
+.feat2__ph{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}
+.feat2__ph figure{overflow:hidden;aspect-ratio:9/16;background:#dfe5e8}
+.feat2__ph img{width:100%;height:100%;object-fit:cover}
+.feat2__cap{grid-column:1/-1;display:grid;grid-template-columns:1fr 1fr;color:var(--mute);border-top:1px solid var(--ink);padding-top:8px}
+@media (max-width:999px){.feat2__ph{grid-template-columns:1fr 1fr}.feat2__ph figure{aspect-ratio:3/4}.feat2__cap{grid-row:3}}
+@media (min-width:1000px){.feat2{grid-template-columns:7fr 4fr;gap:clamp(40px,5vw,90px);align-items:start}.feat2__txt{order:2;position:sticky;top:110px}.feat2__ph figure{height:460px;aspect-ratio:auto}}
+/* register: thumbnails + collapse on phones */
+.reg .t{display:none}
+.reg-more{display:none}
+@media (max-width:899px){
+  .reg tr{grid-template-columns:64px 1fr auto;gap:3px 12px}
+  .reg td.t{display:block;grid-column:1;grid-row:1/5;width:64px;height:64px;overflow:hidden;background:var(--paper)}
+  .reg td.t img{width:64px;height:64px;object-fit:cover}
+  .reg td.t .t0{display:block;width:100%;height:100%;background:var(--blue);clip-path:polygon(100% 0,100% 100%,0 100%);transform:scale(.45)}
+  .reg td.n{display:none!important}
+  .reg td.p{grid-column:2;grid-row:1}
+  .reg td.s{grid-column:3;grid-row:1}
+  .reg td.c,.reg td.m,.reg td.l{grid-column:2/4}
+  .reg.is-short tbody tr:nth-child(n+9){display:none}
+  .reg-more{display:flex;align-items:center;justify-content:center;width:100%;min-height:52px;margin-top:18px;border:1px solid var(--ink);background:#fff;font:600 1rem var(--body);color:var(--ink);cursor:pointer}
+  .reg-more[hidden]{display:none}
+}
+/* call band after the register */
+.band{background:var(--ink);color:#fff}
+.band__in{display:grid;gap:14px;padding-block:clamp(44px,6vw,70px)}
+.band h2{font:700 clamp(1.8rem,4vw,3.2rem)/1.05 var(--display);letter-spacing:-.025em}
+html:lang(ar) .band h2{letter-spacing:0;line-height:1.3}
+.band p{color:#c9d3d9;max-width:34em}
+.band__acts{display:flex;flex-wrap:wrap;gap:8px 24px;align-items:center;margin-top:8px}
+.band .tlink{color:#fff}
+@media (min-width:1000px){.band__in{grid-template-columns:1fr auto;align-items:center;column-gap:60px}.band__acts{grid-row:1/3;grid-column:2;margin:0}}
+/* map placeholder */
+.ct__map{background:var(--paper);min-height:320px}
+.ct__ph{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:flex-end;padding:24px}
+.ct__ph .pin{position:static;transform:none;width:64px;height:64px;margin-bottom:auto}
+.ct__ph p{color:var(--ink);font-size:.9rem}
+.ct__map button{position:absolute;right:24px;bottom:24px}
+[dir=rtl] .ct__map button{right:auto;left:24px}
+@media (max-width:520px){.ct__map{min-height:260px}.ct__map button{position:absolute;right:auto;left:24px;bottom:auto;top:24px}[dir=rtl] .ct__map button{left:auto;right:24px}}
+@media (max-width:999px){.hero__ph{aspect-ratio:4/3.4}.hero__ph img{object-position:45% 75%}.hero__tag{font-size:.7rem;padding:7px 10px}}
+@media (max-width:520px){.ct__map button{left:auto;right:24px;top:24px;bottom:auto}[dir=rtl] .ct__map button{right:auto;left:24px}}
