@@ -851,3 +851,62 @@ html:lang(ar) .svcd .noph span{text-transform:none;line-height:1.5}
 [dir=rtl] .hero__acts .k-link,[dir=rtl] .score .k-link{background-position:100% calc(100% - 8px)}
 .ft address a,.ft p a{display:inline-block;padding-block:11px}
 .ft .fh{color:#fff;font-weight:600;margin-bottom:8px;font-size:1rem}
+
+/* ===== Fannan round 1 ===== */
+/* hero: wordmark first, then Arabic name + tags (left) and intro + CTA (right), then the photo */
+.hero{padding-top:clamp(16px,2vw,26px)}
+.hero__grid{gap:16px}
+.hero__word{order:0}
+.hero__intro{order:1;gap:16px}
+.hero__meta{order:2;display:none}
+.hero__meta .hero__ar{order:0}
+.hero__meta .hero__tags{order:0;margin-top:14px}
+@media (min-width:900px){
+  .hero__grid{grid-template-columns:1fr 440px;gap:18px 60px}
+  .hero__word{order:0;grid-column:1/-1}
+  .hero__meta{display:block;order:1;align-self:end}
+  .hero__meta .hero__ar{font-size:1.5rem}
+  .hero__intro{order:2;padding-bottom:0}
+}
+.hero__photo{margin-top:clamp(18px,2vw,26px)}
+@media (min-width:700px){.hero__photo{aspect-ratio:16/6.5}}
+
+/* project wall: big slots to the hall and tower-a, villas as w4, row tops aligned */
+.r-hall{aspect-ratio:2/1}.r-hall-side{aspect-ratio:39/40}.r-tower{aspect-ratio:1/1}.r-tower-side{aspect-ratio:12/17}
+.w5 .ph{height:auto}
+.wall{grid-template-columns:1fr 1fr;gap:30px 14px}
+.wall>.proj{grid-column:span 2}
+.wall>.villa{grid-column:span 1}
+.wall>.villa+.villa+.villa{grid-column:span 2}
+@media (max-width:759px){
+  .villa figcaption{grid-template-columns:1fr}
+  .villa .tag{grid-row:auto;justify-self:start}
+  .villa b{font-size:1.15rem}
+  .wall>.villa+.villa+.villa figcaption{grid-template-columns:auto 1fr}
+  .wall>.villa+.villa+.villa .tag{grid-row:span 2}
+}
+@media (min-width:760px){
+  .wall{grid-template-columns:repeat(12,1fr);gap:34px 22px}
+  .wall>.w8{grid-column:span 8}.wall>.w7{grid-column:span 7}.wall>.w5{grid-column:span 5}.wall>.w4,.wall>.villa,.wall>.villa+.villa+.villa{grid-column:span 4}
+}
+
+/* map panel: a designed block until the map loads */
+.map{background:var(--navy-dk);color:#fff;align-content:end;justify-items:start;padding:24px;gap:12px;min-height:360px}
+.map::before{position:static;max-width:16ch;font:800 clamp(1.8rem,3vw,2.6rem)/1 var(--k-display);text-transform:uppercase;color:#fff}
+html:lang(ar) .map::before{font-size:clamp(1.4rem,2.4vw,2rem);line-height:1.4;text-transform:none;max-width:18ch}
+.map button{border-color:#fff}
+.map__open{color:#fff;font-weight:600;display:inline-block;padding-block:10px;position:relative;z-index:1}
+.map iframe.is-on~*,.map:has(iframe.is-on)::before{visibility:hidden}
+
+/* service tags: a plain line, not grey pills */
+.row ul{gap:4px 10px;margin-top:6px}
+.row li{background:none;padding:0;border-radius:0;font-size:.92rem;font-weight:600;color:var(--navy)}
+.row li:not(:last-child)::after{content:"";display:inline-block;width:5px;height:5px;background:var(--red);transform:rotate(45deg);margin-inline-start:10px;vertical-align:2px}
+
+/* Arabic page: the review stays in English as written */
+html:lang(ar) .rev blockquote.rev-en{font-family:"Barlow",system-ui,sans-serif;font-size:clamp(1.6rem,3.3vw,2.7rem);line-height:1.2;text-align:left}
+html:lang(ar) .rev blockquote.rev-en::before{content:"\201C"}
+
+/* services: carpentry has no photo, text takes the width */
+@media (min-width:900px){.svcd--wide .txt{grid-column:2/-1}.svcd--wide .txt p{max-width:70ch}}
+html:lang(en) .hero__meta .hero__ar{text-align:left}
