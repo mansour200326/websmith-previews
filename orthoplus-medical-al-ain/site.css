@@ -282,3 +282,81 @@ bdi,.num{font-variant-numeric:tabular-nums}
 .hero__card a{padding-block:10px}
 @media (max-width:900px){.hdr__acts .hdr__book{display:none}}
 @media (max-width:900px){.hero .k-kb__media{overflow:hidden}.hero .k-kb__media::after{display:none}.hero .k-kb__img{display:block;height:100%;width:100%}}
+
+/* ---------- round 2 (Fannan R1 fixes) ---------- */
+/* hero: their black-and-gold dental wall, all-white headline */
+.hero h1 .k-line-mask:last-child .k-kb__line{color:inherit}
+.hero .k-kb__img{object-position:30% 50%}
+.hero .k-kb__media::after{background:linear-gradient(180deg,rgba(20,16,17,0) 0,rgba(20,16,17,.1) 30%,rgba(20,16,17,.72) 60%,rgba(20,16,17,.94) 100%)}
+.hero .k-kb__body{text-shadow:0 2px 30px rgba(0,0,0,.35)}
+@media (max-width:900px){
+  .hero{background:var(--night)}
+  .hero .k-kb__media{height:38svh;min-height:260px}
+  .hero .k-kb__img{object-position:18% 50%}
+  .hero h1{font-size:clamp(2.3rem,9.5vw,3.2rem)}
+  .hero .k-kb__body{padding-top:24px;gap:18px}
+  .hero__intro{font-size:1rem;line-height:1.55}
+  .hero__acts{margin-top:18px;gap:6px 20px}
+  .hero__acts .k-btn{padding:15px 20px}
+}
+[dir="rtl"] .hero .k-kb__img{object-position:30% 50%}
+@media (max-width:900px){[dir="rtl"] .hero h1{font-size:clamp(2.1rem,8.6vw,3rem)}}
+/* dental: opens with the two rooms */
+.dental{padding-top:clamp(70px,9vw,130px)}
+.dental__rooms--top{margin-top:0;margin-bottom:clamp(20px,3vw,40px)}
+.dental__rooms--top + .dental__head{margin-top:clamp(50px,7vw,90px)}
+/* reviews: score column + quote, not the kit demo */
+.rv{display:grid;grid-template-columns:minmax(0,.75fr) minmax(0,1.6fr);gap:40px clamp(40px,6vw,110px);align-items:start}
+.rv__side{position:sticky;top:120px}
+.rv__big{font:300 clamp(5rem,11vw,10rem)/.85 var(--k-display);letter-spacing:-.06em;color:var(--plum);margin-top:34px}
+.rv__stars{color:var(--gold-text);letter-spacing:4px;font-size:1.1rem;margin:14px 0 6px}
+.rv__score p:last-child{color:var(--k-mute)}
+.rv__score a{color:var(--plum);font-weight:700}
+.reviews .k-quotes{padding:0;border-top:1px solid var(--plum)}
+.reviews .k-quotes__head{padding:18px 0 0;margin-bottom:30px}
+.reviews .k-quotes__head p{font:600 .85rem var(--k-display);color:var(--gold-text)}
+.reviews .k-quotes__slide{padding:0}
+.reviews .k-quotes__slide blockquote{font:400 clamp(1.5rem,2.8vw,2.6rem)/1.22 var(--k-display);letter-spacing:-.02em;max-width:none}
+.reviews .k-quotes__slide blockquote::before{content:none}
+.reviews .k-quotes__who{border-top:1px solid var(--k-line);padding-top:18px}
+.reviews .k-quotes__dots{padding:28px 0 0}
+.reviews .k-quotes__dots button{background-color:var(--k-line);background-clip:content-box;width:34px}
+.reviews .k-quotes__dots button[aria-current=true]{background-color:var(--plum);background-clip:content-box;width:64px}
+[dir="rtl"] .reviews .k-quotes__slide blockquote{font-family:"Outfit",sans-serif;line-height:1.22}
+@media (max-width:900px){.rv{grid-template-columns:1fr}.rv__side{position:static}.rv__big{margin-top:20px}}
+/* find us: building without the sky */
+.visit .k-visit__map{background-position:center 70%}
+/* footer: logo knocked out in white, no pasted tile */
+.ftr__logo{background:none;padding:0}
+.ftr__logo img{height:60px;filter:brightness(0) invert(1);opacity:.95}
+/* services: no zigzag — wide, split, flood, small, compact */
+.svc:nth-of-type(even) .svc__media{order:0}
+.svc--wide .svc__in{grid-template-columns:1fr 1fr}
+.svc--wide .svc__media{grid-column:1/-1;order:-1;position:static;grid-template-columns:1.7fr 1fr;align-items:end}
+.svc--wide .svc__media > figure img{aspect-ratio:16/9}
+.svc--wide .svc__media .pair img{aspect-ratio:3/4}
+.svc--wide .svc__body{display:contents}
+.svc--wide .svc__lead{align-self:start}
+.svc--flood{background:var(--plum);color:#fff;border-top:0}
+.svc--flood .svc__in{grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr)}
+.svc--flood .svc__media{order:-1}
+.svc--flood .svc__n,.svc--flood .ar{color:#F3D9A0}
+.svc--flood ul{border-color:#fff}
+.svc--flood li{border-color:rgba(255,255,255,.3)}
+.svc--flood figcaption{color:#F1D9E4}
+.svc--flood .k-btn{background:#fff;color:var(--plum-ink)}
+.svc--flood .k-btn::before{background:var(--gold)}
+.svc--flood .svc__acts .k-link{color:#fff}
+.svc--small .svc__in{grid-template-columns:minmax(0,1.5fr) minmax(0,.7fr)}
+.svc--compact .svc__in{grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);align-items:end}
+.svc--compact .svc__media{order:-1;position:static}
+@media (max-width:900px){
+  .svc--wide .svc__in,.svc--flood .svc__in,.svc--small .svc__in,.svc--compact .svc__in{grid-template-columns:1fr}
+  .svc--wide .svc__media{grid-template-columns:1fr}
+}
+@media (max-width:900px){.rv{grid-template-columns:minmax(0,1fr)}}
+.hero .k-kb__img{object-position:0% 45%}
+@media (max-width:900px){.hero .k-kb__img{object-position:12% 50%}}
+[dir="rtl"] .hero .k-kb__img{object-position:0% 45%}
+.svc.svc--wide .svc__media,.svc.svc--flood .svc__media,.svc.svc--compact .svc__media{order:-1}
+@media (max-width:900px){.svc.svc .svc__media{order:-1}}
