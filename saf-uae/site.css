@@ -655,7 +655,7 @@ a{color:inherit}
 .hero.k-mask{--k-bg:var(--ink);background:var(--ink);color:#fff;height:210svh}
 .hero .k-mask__stick{display:grid;grid-template-rows:var(--hd) 1fr auto;place-items:stretch}
 .hero__word{grid-row:2;align-self:center;justify-self:center;font:900 min(34vw,60svh)/.86 var(--k-display);font-stretch:125%;letter-spacing:-.035em;
-  padding:0 .02em;animation:none;background-size:cover;background-position:50% 40%;transform-origin:50% 55%}
+  padding:0 .06em;animation:none;background-size:cover;background-position:50% 40%;transform-origin:50% 55%}
 .k-js .hero__word{animation:saf-in 1.5s var(--ease) .15s backwards}
 @keyframes saf-in{from{clip-path:inset(100% 0 0 0);background-position:50% 0%;letter-spacing:.06em}to{clip-path:inset(0 0 0 0);background-position:50% 40%;letter-spacing:-.035em}}
 .hero .k-mask__full img{filter:saturate(.95) contrast(1.04)}
@@ -680,7 +680,7 @@ a{color:inherit}
 .is-open .dot,.dot.is-open{background:var(--green-l);box-shadow:0 0 0 4px rgba(69,201,119,.2)}
 @media (max-width:900px){
   .hero.k-mask{height:185svh}
-  .hero__word{font-size:min(63vw,50svh);font-stretch:68%;letter-spacing:-.02em;line-height:.84}
+  .hero__word{font-size:min(57vw,48svh);padding:0 .06em;font-stretch:68%;letter-spacing:-.02em;line-height:.84}
   @keyframes saf-in{from{clip-path:inset(100% 0 0 0);background-position:50% 0%}to{clip-path:inset(0);background-position:50% 40%}}
   .hero__meta{grid-template-columns:1fr;gap:16px}
   .hero__meta h1{font-size:clamp(1.9rem,8.6vw,2.6rem);margin-bottom:8px}
@@ -805,9 +805,9 @@ a{color:inherit}
 .phero__img img{width:100%;height:100%;object-fit:cover}
 .k-js .phero__img img{animation:ph-kb 2.4s var(--ease) both}
 @keyframes ph-kb{from{transform:scale(1.12)}to{transform:none}}
-.phero__img::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.45),rgba(0,0,0,.05) 35%,rgba(0,0,0,.7))}
+.phero__img::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.55),rgba(0,0,0,.25) 30%,rgba(0,0,0,.78)),linear-gradient(90deg,rgba(0,0,0,.45),transparent 70%)}
 .phero__tx{padding:calc(var(--hd) + 40px) var(--pad) clamp(30px,6vh,64px);max-width:1400px;width:100%;margin:0 auto}
-.phero h1{font:900 clamp(3rem,10vw,10rem)/.86 var(--k-display);font-stretch:118%;letter-spacing:-.05em}
+.phero h1{font:900 clamp(2.8rem,7.4vw,7.6rem)/.88 var(--k-display);font-stretch:118%;letter-spacing:-.05em}
 .phero p{max-width:38em;margin-top:18px;font-size:1.1rem;color:#e3e5e1}
 .jump{display:flex;flex-wrap:wrap;gap:8px 26px;margin-top:22px}
 .jump a{color:#fff;font:600 .95rem var(--k-display);text-decoration:none;min-height:44px;display:inline-flex;align-items:center;border-bottom:1px solid rgba(255,255,255,.5)}
