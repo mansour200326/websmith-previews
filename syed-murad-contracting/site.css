@@ -193,6 +193,7 @@ a{color:inherit}
   .hd .k-lang{padding:2px;font-size:.76rem}
   .hd .k-lang a{padding:3px 7px;min-height:26px;font-size:.74rem}
   .hd .k-lang [lang=ar]{font-size:.82rem}
+  .hd .k-lang a::after{inset:-10px -1px}
   .nav-m{display:flex;gap:0;padding:0 var(--pad);font-size:.98rem;border-top:1px solid var(--line);overflow:hidden}
   .nav-m a{text-decoration:none;padding:11px 0;min-height:44px;display:inline-flex;align-items:center}
   .nav-m a+a::before{content:",\00a0";color:var(--mute)}
