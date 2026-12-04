@@ -478,7 +478,7 @@ a:hover .k-roll>span,.k-roll:hover>span{transform:translateY(-50%)}
 html:lang(ar) body{font-size:17px;line-height:1.8}
 html:lang(ar) h1,html:lang(ar) h2,html:lang(ar) h3{letter-spacing:0!important;line-height:1.25!important;font-weight:700}
 /* B) in-page swap */
-html:lang(en) [lang=ar]:not(html):not(.k-lang *),html:lang(ar) [lang=en]:not(html):not(.k-lang *){display:none!important}
+html:lang(en) [lang=ar]:not(html):not(.k-lang *):not(.hero__meta h1 > span),html:lang(ar) [lang=en]:not(html):not(.k-lang *):not(.ft__note *):not(.hero__meta h1 > span){display:none!important}
 .k-swap-fade body{animation:k-langfade .45s ease}
 @keyframes k-langfade{from{opacity:.2}}
 /* toggle */
@@ -859,3 +859,54 @@ a{color:inherit}
 .sec--dark .k-gal__item{background:var(--ink2)}
 .k-gal__grid{margin-top:8px}
 @media (max-width:900px){.ft a,.place li a,.jump a{min-height:44px;display:inline-flex;align-items:center}}
+
+/* ---------- round 2 revisions (Fannan R1) ---------- */
+/* 1. mobile hero: big wordmark, h1 tucked right under it, call button above the fold */
+@media (max-width:600px){
+  .hero .k-mask__stick{grid-template-rows:var(--hd) minmax(24px,1.5fr) auto auto auto minmax(16px,1fr);grid-template-columns:minmax(0,1fr)}
+  .hero__open{grid-row:3;position:relative;top:auto;inset-inline:auto;padding:0 var(--pad);margin-bottom:18px}
+  .hero__meta{grid-row:5}
+  .hero__word{grid-row:4;font-size:46vw;font-stretch:100%;letter-spacing:-.05em;line-height:.8;align-self:end;justify-self:center;padding:0 .06em .02em;margin-bottom:22px;white-space:nowrap}
+  .hero__meta{gap:14px;padding-bottom:clamp(18px,3svh,28px)}
+  .hero__meta h1{margin-bottom:6px}
+  .hero__meta h1 span{font-size:1rem;margin-top:4px}
+}
+/* 2. Arabic: no mono/tracking on Arabic text (keeps letters joined) */
+html:lang(ar) :is(.hero__open,.badge,.k-story__n,.ft__h,.k-acc__n){font-family:var(--k-body);letter-spacing:0}
+/* 3. about hero: lit glass, lighter overlay */
+.phero--about .phero__img img{object-position:50% 45%}
+.phero--about .phero__img::after{background:linear-gradient(180deg,rgba(0,0,0,.35),rgba(0,0,0,.1) 35%,rgba(0,0,0,.35)),linear-gradient(90deg,rgba(0,0,0,.3),transparent 70%)}
+.phero--about h1,.phero--about p{text-shadow:0 2px 24px rgba(0,0,0,.55),0 1px 3px rgba(0,0,0,.45)}
+/* 4. Work in glass: one portrait shape */
+.glass .k-drag__fig,.glass .k-drag__card:nth-child(3n+1) .k-drag__fig{aspect-ratio:4/5}
+/* 5. no orphan tiles */
+.models{grid-template-columns:1fr}
+@media (min-width:700px){.models{grid-template-columns:repeat(2,1fr)}
+  .model:last-child:nth-child(odd){grid-column:1/-1;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:0 clamp(18px,2.4vw,34px);align-items:start}
+  .model:last-child:nth-child(odd) figure{grid-row:1/3;margin:0}
+  .model:last-child:nth-child(odd) h3{align-self:end}}
+@media (min-width:1100px){.models{grid-template-columns:repeat(3,1fr)}
+  .model:last-child:nth-child(odd){grid-column:auto;display:block}
+  .model:last-child:nth-child(odd) figure{margin:0 0 14px}
+  .model:last-child:nth-child(3n+1){grid-column:1/-1;display:grid;grid-template-columns:minmax(0,2fr) minmax(0,1fr)}
+  .model:last-child:nth-child(3n+1) figure{grid-row:1/3;margin:0;aspect-ratio:21/9}
+  .model:last-child:nth-child(3n+1) h3{align-self:end}
+  .model:last-child:nth-child(3n+2){grid-column:span 2}
+  .model:last-child:nth-child(3n+2) figure{aspect-ratio:21/9}}
+.wk figure:last-child:nth-child(3n+1){grid-column:1/-1}
+.wk figure:last-child:nth-child(3n+1) img{aspect-ratio:3/1}
+@media (max-width:700px){
+  .wk figure:last-child:nth-child(3n+1){grid-column:auto}
+  .wk figure:last-child:nth-child(3n+1) img{aspect-ratio:3/2}
+  .wk figure:last-child:nth-child(odd){grid-column:1/-1}
+  .wk figure:last-child:nth-child(odd) img{aspect-ratio:2/1}}
+/* 6. services glass mosaic: square-ended grid */
+.k-gal__grid--mosaic{display:grid;columns:auto;grid-template-columns:repeat(2,1fr);grid-auto-rows:42vw;grid-auto-flow:dense;gap:8px}
+.k-gal__grid--mosaic .k-gal__item{margin:0;height:100%}
+.k-gal__grid--mosaic .k-gal__item img{width:100%;height:100%;object-fit:cover}
+.k-gal__grid--mosaic .k-gal__item--big{grid-column:span 2;grid-row:span 2}
+@media (min-width:700px){.k-gal__grid--mosaic{grid-template-columns:repeat(4,1fr);grid-auto-rows:clamp(150px,19vw,300px);gap:12px}}
+/* 7. mobile inner-page h1 */
+@media (max-width:600px){.phero h1{line-height:.95}}
+@media (max-width:900px){.ft a,.jump a{min-width:44px}}
+@media (max-width:699px){.k-gal__grid--mosaic .k-gal__item:not(.k-gal__item--big) span{display:none}}
