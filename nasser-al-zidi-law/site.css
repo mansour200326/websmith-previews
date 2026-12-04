@@ -293,3 +293,9 @@ html[dir=ltr] .hero__ar,html[dir=ltr] .ft__ar{text-align:left}
 @media (prefers-reduced-motion:reduce){.k-js .pintro .k-split__word{animation:none;transform:none}}
 [dir=rtl] .hero__en{text-align:right;font-family:"Libre Franklin",system-ui,sans-serif;font-weight:600}
 [dir=rtl] .hero h1 .hm,[dir=rtl] .pintro h1 .hm{padding-bottom:.2em;margin-bottom:-.12em}
+[dir=rtl] [dir=ltr].bio h3,[dir=rtl] .bio h3[dir=ltr]{text-align:right}
+.brand{min-height:44px}
+.lines a,.hero__meta a{min-height:44px;display:inline-flex;align-items:center}
+.ft ul a{padding-block:10px}
+.ft p a{display:inline-block;padding-block:10px}
+.ft ul a{min-width:44px}
