@@ -213,7 +213,8 @@ a{color:inherit}
 .hero__say{font-size:clamp(1.15rem,1.6vw,1.45rem);line-height:1.4;max-width:30em}
 .hero__acts{display:flex;flex-wrap:wrap;align-items:center;gap:22px;margin-top:20px}
 .hero__photo{position:relative;overflow:hidden;aspect-ratio:4/3;background:#cfd8e2}
-.hero__photo img{width:100%;height:100%;object-fit:cover;object-position:50% 62%}
+.hero__photo img{width:100%;height:100%;object-fit:cover;object-position:50% 40%}
+.hero__photo picture{display:contents}
 .hero__cap{display:flex;justify-content:space-between;gap:12px;font-size:.9rem;color:var(--mute);padding:10px 0 0}
 @media (min-width:900px){
   /* desktop: name across the top, then the text column beside the photo so Call/WhatsApp sit in the first screen */
@@ -227,7 +228,12 @@ a{color:inherit}
 }
 @media (max-width:899px){
   .hero{display:flex;flex-direction:column}
-  .hero__name{order:1}.hero__fig{order:2;margin:14px calc(-1*var(--pad)) 0}.hero__fig .hero__cap{padding-inline:var(--pad)}.hero__row{order:3}
+  .hero__name{order:1}.hero__fig{order:4;margin:14px calc(-1*var(--pad)) 0}.hero__photo{aspect-ratio:4/5}.hero__photo img{object-position:50% 50%}
+  .hero__row,.hero__row>div{display:contents}
+  .hero__sub{order:2;margin-top:14px}
+  .hero__acts{order:3;flex-direction:row;flex-wrap:wrap;align-items:center;gap:10px 18px;margin-top:14px}
+  .hero__say{order:5;margin:18px 0 6px}
+  .hero__num{display:none}.hero__fig .hero__cap{padding-inline:var(--pad)}.hero__row{order:3}
 }
 .k-js .hero__photo img{animation:kb 16s var(--k-ease) both}
 @keyframes kb{from{transform:scale(1.14)}to{transform:scale(1.02)}}

@@ -466,3 +466,14 @@ html[lang=ar] .pg-hd__ppl figcaption b{font:700 1.1rem/1.4 "Tajawal",sans-serif}
 .pg-hd__ppl figcaption b{font-size:clamp(1rem,1.35vw,1.2rem);white-space:nowrap}
 .k-visit__map .pin{text-shadow:0 2px 18px rgba(0,0,0,.45)}
 @media (max-width:979px){.hd__logo{display:flex;align-items:center;min-height:44px}}
+
+/* ---------- final revision ---------- */
+.k-visit__map .pin{place-content:center start;justify-items:start;text-align:start;gap:0;padding:clamp(30px,5vw,70px);color:#fff;text-shadow:none}
+.k-visit__map .pin b{display:block;font:400 clamp(2.4rem,4vw,4rem)/1.08 "Bodoni Moda",Didot,serif;font-style:normal;color:#fff;letter-spacing:-.01em}
+.k-visit__map .pin .pin__rule{display:block;width:72px;height:1px;background:var(--or-hi);margin-top:clamp(20px,2.4vw,30px)}
+.k-story__step:last-child{padding-bottom:0}
+@media (min-width:900px){
+  .k-story__steps{padding-bottom:0}
+  .k-story__step{min-height:38vh}
+}
+@media (min-width:900px){.k-story__step:last-child{min-height:0;justify-content:flex-start;padding-top:12vh}}
