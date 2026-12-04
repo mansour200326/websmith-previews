@@ -465,3 +465,4 @@ html[lang=ar] .pg-hd__ppl figcaption b{font:700 1.1rem/1.4 "Tajawal",sans-serif}
 @media (prefers-reduced-motion:reduce){.k-js .pg-hd__ph,.k-js .pg-hd__ph img{animation:none;clip-path:none;transform:none}}
 .pg-hd__ppl figcaption b{font-size:clamp(1rem,1.35vw,1.2rem);white-space:nowrap}
 .k-visit__map .pin{text-shadow:0 2px 18px rgba(0,0,0,.45)}
+@media (max-width:979px){.hd__logo{display:flex;align-items:center;min-height:44px}}

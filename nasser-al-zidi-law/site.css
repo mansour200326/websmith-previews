@@ -317,8 +317,8 @@ html[dir=ltr] .hero__ar,html[dir=ltr] .ft__ar{text-align:left}
 }
 /* Arabic hero: room for the descenders of "الزيدي" */
 [dir=rtl] .hero h1{line-height:1.28}
-[dir=rtl] .hero h1 .hm{padding-bottom:.34em;margin-bottom:-.22em}
-[dir=rtl] .hero__type .hero__ar{margin-top:.5em}
+[dir=rtl] .hero h1 .hm{padding-bottom:.34em;margin-bottom:-.08em}
+[dir=rtl] .hero__type .hero__ar{margin-top:.7em}
 @media (min-width:1000px){[dir=rtl] .hero h1{font-size:clamp(5rem,10vw,11rem)}}
 
 /* services page: alternate the photo side, one full-width band */
@@ -338,7 +338,7 @@ html[dir=ltr] .hero__ar,html[dir=ltr] .ft__ar{text-align:left}
 @media (min-width:1000px){
   .band__head{grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);align-items:end;column-gap:clamp(36px,5vw,90px)}
   .band__list{grid-template-columns:repeat(3,minmax(0,1fr));column-gap:clamp(28px,3vw,48px)}
-  .band .svcitem{grid-template-columns:1fr;border-bottom:0;border-top:1px solid var(--ink);padding-top:20px}
+  .band .svcitem,.band .svcitem:first-child{grid-template-columns:1fr;align-content:start;border-bottom:0;border-top:1px solid var(--ink);padding-top:20px}
   .band .svcitem .num{margin-bottom:6px}
 }
 [dir=rtl] .band__head h2{font-family:"Readex Pro",system-ui,sans-serif;letter-spacing:0;line-height:1.15}
