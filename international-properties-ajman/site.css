@@ -134,7 +134,7 @@ html[lang=ar] .h2{font-weight:800;letter-spacing:0;line-height:1.15;font-size:cl
 .intro{display:grid;gap:40px}
 .intro__big{font:400 clamp(1.7rem,3.4vw,3rem)/1.18 var(--display);letter-spacing:-.01em;max-width:24em}
 html[lang=ar] .intro__big{font-weight:500;line-height:1.6;letter-spacing:0;font-size:clamp(1.45rem,2.6vw,2.2rem)}
-.intro__big em{font-style:italic;color:var(--or)}
+.intro__big em{font-style:italic}
 html[lang=ar] .intro__big em{font-style:normal}
 .intro__side{display:grid;gap:22px;align-content:start;border-top:1px solid var(--ink);padding-top:18px}
 .intro__side dl{display:grid;grid-template-columns:auto 1fr;gap:10px 20px;font-size:.98rem}
@@ -384,3 +384,84 @@ html[lang=ar] .quote{font:600 clamp(1.5rem,3vw,2.3rem)/1.6 "Tajawal",sans-serif}
 @media (max-width:899px){.ft a{padding-block:11px}.hd__strip a{min-height:44px;display:inline-flex;align-items:center}}
 @media (max-width:899px){.hd__strip a,.ft a{min-width:44px;justify-content:center}}
 .hero__acts .txt,.cta__acts .txt,.svc__ask a.t,.intro__side .k-link,.prj .k-link,.cols .k-link{gap:.3em}
+
+/* ---------- Fannan round 1 ---------- */
+/* 1. one-row mobile header, nav behind a menu */
+.hd__call,.hd__menu{display:none}
+.hd__lang .lg-s{display:none}
+@media (max-width:979px){
+  .hd__row{gap:4px;padding-block:10px;min-height:64px;padding-inline:max(14px,min(var(--pad),20px))}
+  .hd__logo{min-width:0;flex:0 1 auto;margin-inline-end:auto;padding-block:0}
+  .hd__logo img{height:auto;width:min(178px,calc(100vw - 2*max(14px,min(var(--pad),20px)) - 4*44px - 4*4px - 8px));max-height:34px}
+  .hd__lang{padding:0 4px;min-width:44px;font-size:.92rem}
+  .hd__lang .lg-l{display:none}.hd__lang .lg-s{display:inline}
+  .hd__call{display:inline-flex;align-items:center;justify-content:center;width:44px;height:44px;flex:none;color:var(--ink);border:1px solid var(--line);border-radius:2px}
+  .hd__call svg{width:19px;height:19px;fill:currentColor}
+  .hd__wa{width:44px;padding:0;flex:none}
+  .hd__menu{display:block;flex:none}
+  .hd__menu summary{list-style:none;display:grid;place-items:center;width:44px;height:44px;cursor:pointer;background:var(--ink);border-radius:2px}
+  .hd__menu summary::-webkit-details-marker{display:none}
+  .hd__menu summary span,.hd__menu summary span::before,.hd__menu summary span::after{display:block;width:18px;height:2px;background:#fff;transition:transform .4s var(--ease),opacity .2s}
+  .hd__menu summary span{position:relative}
+  .hd__menu summary span::before,.hd__menu summary span::after{content:"";position:absolute;inset-inline-start:0}
+  .hd__menu summary span::before{top:-6px}.hd__menu summary span::after{top:6px}
+  .hd__menu[open] summary span{background:transparent}
+  .hd__menu[open] summary span::before{transform:translateY(6px) rotate(45deg)}
+  .hd__menu[open] summary span::after{transform:translateY(-6px) rotate(-45deg)}
+  .hd__panel{position:absolute;inset-inline:0;top:100%;background:#fff;border-bottom:1px solid var(--line);box-shadow:0 18px 30px -18px rgba(0,0,0,.25);padding:6px var(--pad) 18px;display:grid}
+  .hd__panel a{display:flex;align-items:center;min-height:54px;border-bottom:1px solid var(--line);text-decoration:none;color:var(--ink);font:500 1.6rem/1 var(--display)}
+  html[lang=ar] .hd__panel a{font:700 1.3rem/1.2 "Tajawal",sans-serif}
+  .hd__panel a[aria-current]{color:var(--or)}
+  .hd__panel a.hd__panel-tel{border-bottom:0;font:600 1rem var(--body);color:var(--or);margin-top:6px}
+  .k-js .hd__menu[open] .hd__panel{animation:panelin .5s var(--ease)}
+  html[lang=en] .hero h1{font-size:clamp(3.6rem,15vw,5rem)}
+  .hero__body>*{min-width:0}
+}
+@keyframes panelin{from{opacity:0;transform:translateY(-8px)}}
+@media (prefers-reduced-motion:reduce){.k-js .hd__menu[open] .hd__panel{animation:none}}
+/* 4. land story: tighter steps, 4:5 photo column */
+@media (min-width:900px){
+  .k-story__grid{grid-template-columns:minmax(0,460px) minmax(0,1fr);gap:clamp(48px,7vw,120px);align-items:start}
+  .k-story__media{height:auto;aspect-ratio:4/5;top:max(96px,calc(50vh - 260px))}
+  .k-story__steps{padding:6vh 0 14vh}
+  .k-story__step{min-height:55vh}
+  .k-story__step p{font-size:1.06rem}
+}
+/* 5. map placeholder: their Horizon Tower listing photo, darkened 40% */
+.k-visit__map{background:#1c1c1c}
+.k-visit__ph{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 60%;filter:brightness(.6)}
+.k-visit__map .pin{color:rgba(255,255,255,.9);z-index:1}
+.k-visit__map .pin b{color:#fff}
+.k-visit__map button{background:#fff;color:var(--ink)}
+.k-visit__map button:hover{background:var(--or);color:#fff}
+.k-visit__map button:focus-visible{outline:2px solid #fff;outline-offset:3px}
+/* 3. services/about heroes: one-line h1, lede under it, photo column */
+.pg-hd--split{gap:clamp(30px,5vw,80px)}
+.pg-hd__tx{display:grid;gap:22px;align-content:end}
+.pg-hd--split h1{white-space:nowrap;font-size:clamp(2.9rem,7.2vw,7.4rem)}
+html[lang=ar] .pg-hd--split h1{font-size:clamp(2.8rem,7vw,6rem)}
+.pg-hd--split .lede{max-width:30em}
+.pg-hd__ph{overflow:hidden;aspect-ratio:4/3;background:var(--stone)}
+.pg-hd__ph img{width:100%;height:100%;object-fit:cover}
+.k-js .pg-hd__ph{clip-path:inset(100% 0 0 0);animation:wipe 1.3s var(--ease) .35s forwards}
+.k-js .pg-hd__ph img{transform:scale(1.15);animation:unzoom 1.8s var(--ease) .35s forwards}
+@keyframes wipe{to{clip-path:inset(0 0 0 0)}}
+@keyframes unzoom{to{transform:none}}
+.pg-hd__ppl{display:grid;grid-template-columns:1fr 1fr;gap:14px;align-items:start}
+.pg-hd__ppl figure{margin:0}
+.pg-hd__ppl figure:nth-child(2){margin-top:44px}
+.pg-hd__ppl .ph{aspect-ratio:4/5;overflow:hidden;background:var(--stone)}
+.pg-hd__ppl .ph img{width:100%;height:100%;object-fit:cover;object-position:50% 18%}
+.pg-hd__ppl figcaption{padding-top:10px;font-size:.92rem;line-height:1.35}
+.pg-hd__ppl figcaption b{display:block;font:500 clamp(1.1rem,1.6vw,1.4rem)/1.15 var(--display)}
+html[lang=ar] .pg-hd__ppl figcaption b{font:700 1.1rem/1.4 "Tajawal",sans-serif}
+.pg-hd__ppl figcaption span{color:var(--mute)}
+@media (min-width:900px){
+  .pg-hd--split{grid-template-columns:minmax(0,1.3fr) minmax(0,.7fr);align-items:end}
+  .pg-hd__ph{aspect-ratio:4/5;max-width:460px;width:100%;justify-self:end}
+  .pg-hd__ppl{max-width:500px;width:100%;justify-self:end;gap:20px}
+  .pg-hd__ppl figure:nth-child(2){margin-top:70px}
+}
+@media (prefers-reduced-motion:reduce){.k-js .pg-hd__ph,.k-js .pg-hd__ph img{animation:none;clip-path:none;transform:none}}
+.pg-hd__ppl figcaption b{font-size:clamp(1rem,1.35vw,1.2rem);white-space:nowrap}
+.k-visit__map .pin{text-shadow:0 2px 18px rgba(0,0,0,.45)}

@@ -142,7 +142,7 @@ a:hover .k-roll>span,.k-roll:hover>span{transform:translateY(-50%)}
 html:lang(ar) body{font-size:17px;line-height:1.8}
 html:lang(ar) h1,html:lang(ar) h2,html:lang(ar) h3{letter-spacing:0!important;line-height:1.25!important;font-weight:700}
 /* B) in-page swap */
-html:lang(en) [lang=ar]:not(html):not(.k-lang *),html:lang(ar) [lang=en]:not(html):not(.k-lang *){display:none!important}
+/* in-page swap rule removed: this site links separate EN/AR pages, and the rule hid the concept note on /ar/ and .hero__ar on EN */
 .k-swap-fade body{animation:k-langfade .45s ease}
 @keyframes k-langfade{from{opacity:.2}}
 /* toggle */
@@ -186,16 +186,19 @@ a{color:inherit}
 .nav-m{display:none}
 @media (max-width:860px){
   .hd__in{gap:10px}
-  .hd__logo img{height:44px}
+  .hd__logo img{width:150px;height:auto}
   .nav{display:none}
-  .hd__tel{margin-inline-start:auto;font-size:.95rem}
+  .hd__tel{margin-inline-start:auto;font-size:.9rem;min-height:44px;display:inline-flex;align-items:center}
+  .hd__tel .k-roll,.hd__word{display:none}
+  .hd .k-lang{padding:2px;font-size:.76rem}
+  .hd .k-lang a{padding:5px 8px;min-height:30px}
   .nav-m{display:flex;gap:0;padding:0 var(--pad);font-size:.98rem;border-top:1px solid var(--line);overflow:hidden}
   .nav-m a{text-decoration:none;padding:11px 0;min-height:44px;display:inline-flex;align-items:center}
   .nav-m a+a::before{content:",\00a0";color:var(--mute)}
   [dir=rtl] .nav-m a+a::before{content:"،\00a0"}
   .nav-m a[aria-current=page]{color:var(--brand);font-weight:700}
 }
-@media (max-width:380px){.hd__tel .num{display:none}}
+@media (max-width:370px){.hd__logo img{width:128px}.hd__tel{font-size:.84rem}}
 
 /* hero: the name across the page, then the villa */
 .hero{padding:clamp(14px,2.4vw,34px) var(--pad) 0;max-width:1600px;margin:0 auto}
@@ -212,7 +215,7 @@ a{color:inherit}
 .hero__cap{display:flex;justify-content:space-between;gap:12px;font-size:.9rem;color:var(--mute);padding:10px 0 0}
 @media (min-width:900px){
   .hero__row{grid-template-columns:minmax(220px,1fr) 2fr;align-items:end}
-  .hero__photo{aspect-ratio:21/9}
+  .hero__photo{aspect-ratio:auto;height:min(52vh,560px)}
 }
 @media (max-width:899px){
   .hero{display:flex;flex-direction:column}
@@ -316,9 +319,12 @@ a{color:inherit}
 .k-visit__acts a{border-radius:2px;min-height:52px}
 .k-visit__go{background:var(--brand)!important;color:#fff!important}
 .k-visit__go:hover{background:var(--ink)!important}
-.k-visit__map{min-height:420px;background:#e6e1dc url(img/hero-villa.webp) center/cover}
-.k-visit__map::before{content:"";position:absolute;inset:0;background:rgba(29,21,18,.35)}
-@media (max-width:899px){.k-visit__map{min-height:240px}}
+.k-visit__map{min-height:420px;background:#ebe7df;background-image:linear-gradient(#e2ddd3 2px,transparent 2px),linear-gradient(90deg,#e2ddd3 2px,transparent 2px);background-size:96px 96px;align-content:center;gap:16px;overflow:hidden}
+.map-pin{display:grid;justify-items:center;gap:8px;color:var(--brand);text-align:center}
+.map-pin b{font:600 .98rem/1.3 var(--k-body);color:var(--ink)}
+.k-visit__map button{border:1px solid var(--ink);box-shadow:none}
+.k-visit__map iframe{z-index:2}
+@media (max-width:899px){.k-visit__map{min-height:300px}}
 .k-visit__map button{border-radius:2px}
 .contact-list{list-style:none;padding:0;margin:0 0 26px;display:grid;gap:4px}
 .contact-list a{display:inline-flex;min-height:44px;align-items:center;text-decoration:none;font-weight:600}
@@ -340,6 +346,16 @@ a{color:inherit}
 .pintro{padding:clamp(40px,7vw,110px) var(--pad) clamp(30px,4vw,60px);max-width:1600px;margin:0 auto}
 .pintro h1{font:800 clamp(3.6rem,13vw,13rem)/.8 var(--k-display);text-transform:uppercase;color:var(--brand)}
 .pintro p{margin-top:24px}
+.pintro__ph{margin:clamp(24px,4vw,40px) calc(-1*var(--pad)) 0;overflow:hidden}
+.pintro__ph>div{overflow:hidden;aspect-ratio:4/3;height:100%}
+.pintro__ph img{width:100%;height:100%;object-fit:cover}
+@media (min-width:900px){
+  .pintro--ph{display:grid;grid-template-columns:1fr 1fr;gap:clamp(30px,4vw,70px);align-items:end}
+  .pintro--ph h1{font-size:clamp(3.6rem,8.4vw,10rem)}
+  .pintro__ph{margin:0}
+  .pintro__ph>div{aspect-ratio:auto;height:min(60vh,560px)}
+}
+html:lang(ar) .pintro--ph h1{font-size:clamp(3rem,8vw,8rem)}
 .sv{display:grid;gap:22px;padding:clamp(40px,6vw,80px) 0;border-top:1px solid var(--line)}
 .sv:first-of-type{border-top:2px solid var(--ink)}
 .sv__n{font:700 1.05rem var(--k-display);color:var(--gold-ink)}
@@ -366,7 +382,7 @@ a{color:inherit}
 /* Arabic */
 :root:lang(ar){--k-display:"Tajawal",sans-serif;--k-body:"Tajawal",sans-serif}
 html:lang(ar) body{font-size:18px;line-height:1.8}
-html:lang(ar) .hero__name{font:800 clamp(3.6rem,15vw,15rem)/1.05 "Tajawal",sans-serif;letter-spacing:0;white-space:normal}
+html:lang(ar) .hero__name{font:800 clamp(4.5rem,22vw,20rem)/1.05 "Tajawal",sans-serif;letter-spacing:0;white-space:nowrap}
 html:lang(ar) :is(.h2,.k-story__head h2,.k-drag__head h2,.k-visit h2,.pintro h1){font-weight:800;line-height:1.1;letter-spacing:0}
 html:lang(ar) .pintro h1{font-size:clamp(3rem,10vw,9rem)}
 html:lang(ar) :is(.prow h3,.k-story__step h3,.svc__list b,.sv h2,.k-drag__meta h3,.people b){line-height:1.25;font-weight:700}

@@ -299,3 +299,56 @@ html[dir=ltr] .hero__ar,html[dir=ltr] .ft__ar{text-align:left}
 .ft ul a{padding-block:10px}
 .ft p a{display:inline-block;padding-block:10px}
 .ft ul a{min-width:44px}
+
+/* ---------- round 1 (Fannan) ---------- */
+/* hero caption: short on phones */
+.hero__photo .cap-more{display:none}
+@media (min-width:1000px){
+  .hero__photo .cap-more{display:inline}
+  /* hero: photo bleeds to the edge and fills the screen under the header */
+  .hero{max-width:none;margin:0;min-height:calc(100svh - 72px);padding:0;padding-inline-start:max(var(--pad),calc((100vw - var(--max))/2 + var(--pad)));column-gap:clamp(40px,4.5vw,80px);grid-template-columns:minmax(0,1fr) minmax(0,1.04fr);grid-template-rows:1fr auto;align-content:stretch}
+  .hero__type{padding-top:clamp(28px,4vh,56px);align-self:start}
+  .hero__body{padding-bottom:clamp(28px,4vh,56px)}
+  .hero h1{font-size:clamp(5rem,10vw,11rem)}
+  .hero__photo{grid-column:2;grid-row:1 / span 2;height:auto;min-height:calc(100svh - 72px);align-self:stretch}
+  .hero__photo img{position:absolute;inset:0}
+  .hero__photo figcaption{padding:12px 18px 0 0}
+  [dir=rtl] .hero__photo figcaption{padding:12px 0 0 18px}
+}
+/* Arabic hero: room for the descenders of "الزيدي" */
+[dir=rtl] .hero h1{line-height:1.28}
+[dir=rtl] .hero h1 .hm{padding-bottom:.34em;margin-bottom:-.22em}
+[dir=rtl] .hero__type .hero__ar{margin-top:.5em}
+@media (min-width:1000px){[dir=rtl] .hero h1{font-size:clamp(5rem,10vw,11rem)}}
+
+/* services page: alternate the photo side, one full-width band */
+@media (min-width:1000px){
+  .group--flip .group__grid{grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr)}
+  .group--flip .group__side{order:2}
+}
+.group__side h2{margin-top:0}
+.band__head{display:grid;gap:14px}
+.band__head h2{font:800 clamp(2.2rem,5.6vw,4.8rem)/.95 var(--k-display);letter-spacing:-.04em}
+.band__head p{max-width:32em;color:var(--mute)}
+.band__fig{margin:clamp(26px,3.4vw,48px) calc(50% - 50vw) 0;overflow:hidden;background:var(--sand)}
+.band__fig img{width:100%;aspect-ratio:4/3;object-fit:cover;object-position:52% 30%}
+.band__list{display:grid;margin-top:clamp(26px,3.4vw,48px)}
+.band .svcitem:first-child{padding-top:24px}
+@media (min-width:800px){.band__fig img{aspect-ratio:21/9;object-position:50% 26%}}
+@media (min-width:1000px){
+  .band__head{grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);align-items:end;column-gap:clamp(36px,5vw,90px)}
+  .band__list{grid-template-columns:repeat(3,minmax(0,1fr));column-gap:clamp(28px,3vw,48px)}
+  .band .svcitem{grid-template-columns:1fr;border-bottom:0;border-top:1px solid var(--ink);padding-top:20px}
+  .band .svcitem .num{margin-bottom:6px}
+}
+[dir=rtl] .band__head h2{font-family:"Readex Pro",system-ui,sans-serif;letter-spacing:0;line-height:1.15}
+
+/* home: office strip on phones, equal 4:5 tiles */
+@media (max-width:999px){
+  .office .k-drag{padding-bottom:48px}
+  .office .k-drag__track{height:auto;align-items:flex-start}
+  .office .k-drag__card,.office .k-drag__card:nth-child(3n+2){flex-basis:min(74vw,420px)}
+  .office .k-drag__fig,.office .k-drag__card:nth-child(3n+1) .k-drag__fig{aspect-ratio:4/5}
+  .office .k-drag__fig img{height:100%;object-fit:cover}
+  .office .k-drag__bar{margin-top:22px}
+}

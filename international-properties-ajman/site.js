@@ -80,4 +80,10 @@
     function load(){if(m.querySelector('iframe'))return;var f=document.createElement('iframe');f.src=m.getAttribute('data-src');f.title=AR?'الخريطة':'Map';f.loading='lazy';f.referrerPolicy='no-referrer-when-downgrade';f.onload=function(){f.classList.add('is-on');if(btn)btn.remove()};m.appendChild(f)}
     if(btn)btn.addEventListener('click',load);
   });
+  /* ---- mobile menu: close on link, Escape, outside tap ---- */
+  document.querySelectorAll('.hd__menu').forEach(function(d){
+    d.querySelectorAll('.hd__panel a').forEach(function(a){a.addEventListener('click',function(){d.open=false})});
+    document.addEventListener('keydown',function(e){if(e.key==='Escape'&&d.open){d.open=false;d.querySelector('summary').focus()}});
+    document.addEventListener('click',function(e){if(d.open&&!d.contains(e.target))d.open=false});
+  });
 })();
