@@ -906,3 +906,10 @@ a{color:inherit}
 .svc .k-acc__n{font-size:clamp(1.4rem,2.4vw,2rem)}
 .svc .k-acc__t small{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 @media (max-width:759px){.svc .k-acc__t small{display:none}}
+
+/* ===== r3 (Fannan round 3) ===== */
+@media (max-width:600px){
+  .k-drag__card,.k-drag__card:nth-child(3n+2){flex-basis:78vw}
+  .k-drag__fig,.k-drag__card:nth-child(3n+1) .k-drag__fig{aspect-ratio:4/5}
+  .ft .ft__name{line-height:.94}
+}
