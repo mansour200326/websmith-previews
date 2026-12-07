@@ -12,9 +12,35 @@
     btns.forEach(function(b){b.addEventListener('click',function(){
       var f=b.getAttribute('data-f'),n=0;
       btns.forEach(function(x){x.setAttribute('aria-pressed',x===b)});
+      box.setAttribute('data-f',f);
       rows.forEach(function(r){var show=f==='all'||r.getAttribute('data-d')===f;r.hidden=!show;if(show)n++;});
       if(out)out.textContent=n;
     })});
+  });
+
+  /* ledger: phones see 8 rows first */
+  document.querySelectorAll('[data-ledger][data-more-label]').forEach(function(box){
+    var rows=box.querySelectorAll('tbody tr');if(rows.length<=8)return;
+    rows.forEach(function(r,i){if(i>=8)r.classList.add('x')});
+    box.setAttribute('data-f','all');box.classList.add('is-collapsed');
+    var btn=document.createElement('button');btn.type='button';btn.className='ledger__more';btn.textContent=box.getAttribute('data-more-label');
+    btn.addEventListener('click',function(){box.classList.remove('is-collapsed');rows[8].querySelector('td.p')&&rows[8].scrollIntoView({block:'nearest'})});
+    box.querySelector('table').after(btn);
+  });
+
+  /* divisions: real photo in the empty right half on hover */
+  document.querySelectorAll('.k-acc__list').forEach(function(list){
+    var fig=list.querySelector('.acc-prev');if(!fig)return;var img=fig.querySelector('img');
+    list.querySelectorAll('[data-prev]').forEach(function(row){
+      var pre=new Image();pre.src=row.getAttribute('data-prev');
+      row.addEventListener('mouseenter',function(){
+        if(getComputedStyle(fig).display==='none')return;
+        img.src=row.getAttribute('data-prev');
+        var t=row.offsetTop+Math.min(row.querySelector('summary').offsetHeight,140)/2-fig.offsetHeight/2;
+        fig.style.top=Math.max(-40,Math.min(t,list.offsetHeight-fig.offsetHeight))+'px';fig.classList.add('is-on');
+      });
+    });
+    list.addEventListener('mouseleave',function(){fig.classList.remove('is-on')});
   });
 
   /* services side index */
