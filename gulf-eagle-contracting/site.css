@@ -391,3 +391,50 @@ html:lang(ar) .ftr__word{font-family:"Barlow Condensed",sans-serif}
   .facts div+div dd::before{content:none}
   .facts div:not(:last-child) dd::after{content:"·";margin-inline:.55em;color:var(--red-d)}
 }
+
+/* ===== Fannan round 2 fixes ===== */
+/* 1 gallery: the caption span rule must not pad the photo wrapper */
+.k-gal__item .ph{padding:0;display:block;overflow:hidden;line-height:0}
+/* 2 recropped tower */
+.hero__photo .k-split__photo img{object-position:45% 50%}
+/* 5 hero columns + dock hover */
+@media (min-width:980px){.hero__grid{grid-template-columns:minmax(0,1.15fr) minmax(0,1fr)}}
+.dock .k-zoom img{transition:transform 1s var(--k-ease)}
+.dock a:hover .k-zoom img{transform:scale(1.04)}
+@media (prefers-reduced-motion:reduce){.dock a:hover .k-zoom img{transform:none}}
+/* 3 about: MD pull quote */
+.chair__pull{margin:0}
+.chair__pull p{font:500 clamp(1.8rem,3.4vw,3rem)/1.08 var(--k-display);margin:0;max-width:none}
+.chair__pull p::before{content:"“";color:var(--red)}
+.chair__pull p::after{content:"”";color:var(--red)}
+.chair>div p:first-child{margin-top:0}
+/* 4 services: navy flood (04) and photo band (08), bleeding to the right edge */
+.svc--navy,.svc--band{position:relative;isolation:isolate;border-bottom:0}
+.svc--navy::before,.svc--band .svc__bgimg{content:"";position:absolute;top:0;bottom:0;inset-inline-start:calc(-1 * var(--pad));width:100vw;z-index:-1}
+.svc--navy::before{background:var(--ink)}
+.svc--navy{color:var(--on-navy)}
+.svc--navy .svc__n{color:#ff8a70}
+.svc--navy .svc__txt li{border-color:var(--navy-3)}
+.svc--navy .svc__txt ul{border-color:var(--navy-3)}
+.svc--navy .k-link{color:var(--on-navy)}
+.svc--navy .svc__pics .cap{color:var(--on-navy-mute)}
+.svc--navy .k-btn::before{background:#fff}
+.svc--navy .k-btn:hover{color:var(--ink)}
+.svc--navy .svc__pics figure{background:var(--navy-2)}
+.svc--band{grid-template-columns:minmax(0,1fr)!important;min-height:600px;align-content:center;padding-block:clamp(40px,6vw,80px)}
+.svc--band .svc__bgimg{height:100%;object-fit:cover}
+.svc--band .svc__txt{background:rgba(23,35,58,.93);color:var(--on-navy);padding:clamp(24px,3vw,40px);max-width:520px}
+.svc--band .svc__n{color:#ff8a70}
+.svc--band .svc__txt li,.svc--band .svc__txt ul{border-color:var(--navy-3)}
+.svc--band .k-link{color:var(--on-navy)}
+.svc--band .k-btn::before{background:#fff}
+.svc--band .k-btn:hover{color:var(--ink)}
+@media (min-width:1080px){
+  .svc--navy::before,.svc--band .svc__bgimg{inset-inline-start:calc(-1 * clamp(32px,4vw,64px) / 2)}
+  .svc--navy{padding-inline-start:clamp(20px,2.4vw,40px)}
+  .svc--band{padding-inline-start:clamp(20px,2.4vw,40px)}
+}
+main{overflow-x:clip}
+.svc--band .svc__bgimg{max-width:none}
+.hero__photo .k-split__photo img{object-position:45% 28%}
+@media (max-width:979px){.hero__photo .k-split__photo img{object-position:50% 18%}}
