@@ -2,7 +2,7 @@
 (function(){
   var reg=document.querySelector('[data-reg]');if(!reg)return;
   var rows=[].slice.call(reg.querySelectorAll('.reg__row')),btns=[].slice.call(document.querySelectorAll('[data-reg-f]'));
-  var more=document.querySelector('[data-reg-more]'),SHOW=10,group='all';
+  var more=document.querySelector('[data-reg-more]'),SHOW=matchMedia('(max-width:700px)').matches?6:10,group='all';
   function apply(){
     var n=0;
     rows.forEach(function(r){

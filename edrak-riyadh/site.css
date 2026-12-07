@@ -325,3 +325,24 @@ html:lang(ar) .about-txt .prose p:first-child{line-height:1.7}
 .pg-idx a .mono{color:#7FDCE2}
 @media (max-width:900px){.foot li a,.foot li span{min-height:44px}}
 .foot li a{min-width:44px}
+/* ---- Fannan round 1 ---- */
+.hero__grid{padding-top:clamp(16px,2.5vw,40px)}
+.hero__lead{margin-bottom:28px;align-self:start}
+.hero__acts{align-self:start}
+.hero__frame{margin-top:clamp(8px,1.5vw,20px)}
+@media (max-width:900px){.hero__lead{margin-bottom:0}.hero__acts{margin-top:20px}.hero__frame{margin-top:28px}}
+.gm__fig{aspect-ratio:4/5;max-width:360px}
+.k-visit__map{background:#1B2B43 linear-gradient(rgba(20,32,47,.55),rgba(20,32,47,.55)),url(img/route.webp) center 60%/cover;background-blend-mode:normal}
+.k-visit__map{background-image:linear-gradient(rgba(20,32,47,.55),rgba(20,32,47,.55)),url(img/route.webp)}
+@media (min-width:900px){.k-visit{align-items:stretch}.k-visit__map{min-height:0;height:100%}}
+.yrs{display:none}
+@media (max-width:700px){
+  .reg__row .t{background:var(--line);height:4px;grid-column:2;margin-top:4px}
+  [dir=rtl] .reg__row .t{background:var(--line)}
+  .reg__row .bar{top:0;height:4px}
+  .yrs{display:flex;justify-content:space-between;grid-column:2;font-family:var(--mono);font-size:11px;color:var(--mute);margin-top:-4px}
+}
+.prose--how .how-lead{font:400 clamp(1.4rem,2.2vw,1.9rem)/1.3 var(--k-display);letter-spacing:-.015em;margin-bottom:28px}
+.how-lbl{display:block;color:var(--teal-d);margin-bottom:14px}
+html:lang(ar) .prose--how .how-lead{line-height:1.7}
+.k-visit__map{background-image:linear-gradient(rgba(20,32,47,.45),rgba(20,32,47,.45)),url(img/route.webp);background-position:center 85%;background-size:cover}
