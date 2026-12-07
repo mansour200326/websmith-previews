@@ -38,7 +38,7 @@
       <span class="m" aria-hidden="true"><span style="--i:2"><span class="r">R</span>epairs</span></span>
     </h1>
     <div class="hero__rule" aria-hidden="true"></div>
-    <p class="hero__lead hero__fade" style="--i:0"><strong>Minor scratch, chip and dent repairs.</strong> A family workshop at 12 Bagshaw Street, Port Elizabeth, since May 2013. Phone for an appointment; quotations are free.</p>
+    <p class="hero__lead hero__fade" style="--i:0"><strong>Minor scratch, chip and dent repairs.</strong><span class="ld-long"> A family workshop at 12 Bagshaw Street, Port Elizabeth, since May 2013. Phone for an appointment; quotations are free.</span><span class="ld-short"> Free quotations.</span></p>
     <div class="hero__acts hero__fade" style="--i:1">
       <a class="k-btn" data-k-magnetic href="tel:+27826355609">Phone 082 635 5609 <span class="k-arrow">→</span></a>
       <a class="hero__mail k-link k-link--under" href="mailto:admin@automicrorepairs.co.za?subject=Repair%20quotation">Or email a photo of the damage</a>
@@ -58,18 +58,18 @@
 <section class="sec" aria-labelledby="ba-h">
   <div class="sec__top">
     <h2 id="ba-h" class="h2" data-reveal="lines">Before and after</h2>
-    <p data-reveal>Two jobs from our gallery. A scraped sill and door on a white car, and a Toyota bakkie that came in with the front end stripped and went home finished.</p>
+    <p data-reveal>Two jobs from our gallery. A Toyota bakkie that came in with the front end stripped and went home finished, and a scraped sill and door on a white car.</p>
   </div>
   <div class="ba">
-    <div class="ba__pair">
-      <figure data-reveal="clip"><img src="img/door-before.webp" alt="Before: white car with the sill and lower door scraped and dented next to the rear wheel" loading="lazy" width="1800" height="1012"><span class="ba__tag">Before</span></figure>
-      <figure data-reveal="clip" data-reveal-delay="250"><img src="img/door-after.webp" alt="After: the same sill and door smooth and painted white again" loading="lazy" width="1800" height="1012"><span class="ba__tag">After</span></figure>
-      <p class="ba__cap"><span><b>Sill and rear door</b>, scraped and dented</span><span>From our gallery</span></p>
-    </div>
-    <div class="ba__pair">
+    <div class="ba__pair ba__pair--main">
       <figure data-reveal="clip"><img src="img/bakkie-before.webp" alt="Before: white Toyota bakkie in the workshop with the bumper, grille and lights removed" loading="lazy" width="1800" height="1141"><span class="ba__tag">Before</span></figure>
       <figure data-reveal="clip" data-reveal-delay="250"><img src="img/bakkie-after.webp" alt="After: the same Toyota bakkie with a new front end, painted white" loading="lazy" width="1800" height="1141"><span class="ba__tag">After</span></figure>
       <p class="ba__cap"><span><b>Toyota bakkie</b>, front end stripped</span><span>From our gallery</span></p>
+    </div>
+    <div class="ba__pair ba__pair--small">
+      <figure data-reveal="clip"><img src="img/door-before.webp" alt="Before: white car with the sill and lower door scraped and dented next to the rear wheel" loading="lazy" width="1800" height="1012"><span class="ba__tag">Before</span></figure>
+      <figure data-reveal="clip" data-reveal-delay="250"><img src="img/door-after.webp" alt="After: the same sill and door smooth and painted white again" loading="lazy" width="1800" height="1012"><span class="ba__tag">After</span></figure>
+      <p class="ba__cap"><span><b>Sill and rear door</b>, scraped and dented</span><span>From our gallery</span></p>
     </div>
   </div>
 </section>
@@ -178,15 +178,16 @@
 
 <!-- FAMILY -->
 <section class="sec fam" aria-labelledby="fam-h">
-  <figure class="fam__ph" data-reveal="clip"><img src="img/family.webp" alt="Angelia, Samantha and Anton in Auto Micro Repairs shirts in front of the company sign" loading="lazy" width="1800" height="1771"></figure>
   <div class="fam__txt">
     <h2 id="fam-h" class="h2" data-reveal="lines">A family business</h2>
-    <p data-reveal>Auto Micro Repairs opened in May 2013. We're known for attention to detail and fast, efficient service, with old-fashioned quality to go with it. We care about the people we work with, and we care about the cars.</p>
-    <p class="fam__names" data-reveal>Angelia, Samantha and Anton</p>
-    <div class="fam__team" data-reveal>
-      <img src="img/team.webp" alt="The Auto Micro Repairs work team in red shirts" loading="lazy" width="150" height="150">
-      <p>And a small, dedicated team who work under the owner's supervision. <a class="k-link k-link--under" href="about.html">About us <span class="k-arrow">→</span></a></p>
+    <div>
+      <p data-reveal>Auto Micro Repairs opened in May 2013. We're known for attention to detail and fast, efficient service, with old-fashioned quality to go with it. We care about the people we work with, and we care about the cars.</p>
+      <p data-reveal>Behind the family is a small, dedicated team who work under the owner's supervision. <a class="k-link k-link--under" href="about.html">About us <span class="k-arrow">→</span></a></p>
     </div>
+  </div>
+  <div class="fam__photos">
+    <figure class="fam__ph" data-reveal="clip"><img src="img/family.webp" alt="Angelia, Samantha and Anton in Auto Micro Repairs shirts in front of the company sign" loading="lazy" width="1000" height="984"><figcaption>Angelia, Samantha and Anton</figcaption></figure>
+    <figure class="fam__ph fam__ph--team" data-reveal="clip" data-reveal-delay="200"><img src="img/team.webp" alt="The Auto Micro Repairs work team in red shirts" loading="lazy" width="1714" height="1800"><figcaption>The work team</figcaption></figure>
   </div>
 </section>
 
@@ -249,7 +250,10 @@
       </div>
     </div>
     <div class="k-visit__map" data-k-map data-k-map-tap data-src="https://www.google.com/maps?q=-33.9403109,25.603837&amp;z=16&amp;output=embed">
-      <button type="button">Show the map</button>
+      <img class="map-poster" src="img/map-bagshaw.webp" alt="Street map of central Port Elizabeth with a pin on Bagshaw Street" loading="lazy" width="1792" height="1024">
+      <span class="map-pin" aria-hidden="true"></span>
+      <button type="button">Show the live map</button>
+      <small class="map-credit">© <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a> contributors</small>
     </div>
   </section>
 </div>
