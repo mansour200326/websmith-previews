@@ -813,7 +813,7 @@ a{color:inherit}
 /* about page */
 .ab{display:grid;gap:clamp(30px,5vw,80px)}
 .ab p{font-size:1.1rem;max-width:32em;margin-bottom:16px}
-.ab__q{font:600 clamp(1.8rem,3.4vw,3rem)/1.05 var(--k-display);text-transform:uppercase;max-width:20ch}
+.ab .ab__q{font:600 clamp(1.8rem,3.4vw,3rem)/1.05 var(--k-display);text-transform:uppercase;max-width:20ch}
 .ab__ph{overflow:hidden;background:#ddd}
 .ab__ph img{width:100%;height:auto}
 @media (min-width:900px){.ab{grid-template-columns:1fr 1fr;align-items:start}}
@@ -826,3 +826,7 @@ a{color:inherit}
 @media (min-width:700px){.ab-two{grid-template-columns:1fr 1fr}}
 
 @media (max-width:820px){.visit .k-visit__map{min-height:280px}}
+.logo{min-height:44px;justify-content:center}
+.ft li a,.ft p a{padding-block:10px;min-height:44px}
+.visit dd a{padding:6px 0;min-height:44px;display:inline-flex;align-items:center}
+.visit dl{align-items:center}

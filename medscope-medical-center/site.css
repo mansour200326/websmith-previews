@@ -825,3 +825,17 @@ a{color:inherit}
 @media (min-width:900px){.ft__grid{grid-template-columns:1.4fr 1fr 1fr 1fr}}
 .ft__base{margin-top:50px;padding-top:20px;border-top:1px solid rgba(255,255,255,.18);font-size:.86rem;color:#b5c5da;display:flex;flex-wrap:wrap;gap:8px 30px;justify-content:space-between}
 .ft__base p{max-width:none}
+.ms-mask{display:block;overflow:hidden;padding-bottom:.06em}
+/* Arabic tuning */
+:lang(ar) .hero__name{font-weight:700;font-stretch:100%;line-height:1.05;letter-spacing:0;font-size:clamp(4rem,19vw,12.5rem)}
+:lang(ar) .hero__name .ms-mask{padding-bottom:.12em}
+:lang(ar) .hero__tag{font-weight:700;line-height:1.6}
+:lang(ar) .hero__tag span{font-family:"Nunito Sans",system-ui,sans-serif;font-size:.95em}
+:lang(ar) .ft__big{font-weight:700;font-stretch:100%;line-height:1.1;letter-spacing:0}
+:lang(ar) .ft__big span{font-family:"Nunito Sans",system-ui,sans-serif;font-weight:900;font-stretch:78%}
+:lang(ar) .k-visit tr.is-today td:first-child::after{content:" · اليوم"}
+:lang(ar) .k-stats__num{font-family:"Nunito Sans",system-ui,sans-serif}
+:lang(ar) .k-acc__n,:lang(ar) .k-story__n,:lang(ar) .dept__n{font-family:"Nunito Sans",system-ui,sans-serif}
+:lang(ar) .k-story__step h3{font-size:clamp(1.6rem,3vw,2.4rem)}
+:lang(ar) .k-split__word{transform-origin:100% 100%}
+:lang(ar) .ltr{direction:ltr;unicode-bidi:isolate}

@@ -124,7 +124,7 @@ a{color:inherit}
 .ledger .t small{display:block;font:400 .9rem/1.4 var(--k-body);text-transform:none;color:var(--mute);margin-top:4px;letter-spacing:0}
 .ledger tbody tr{transition:background .3s}
 .ledger tbody tr:hover{background:var(--white)}
-.ledger tr[data-img] .t::after{content:" ●";color:var(--red);font-size:.5em;vertical-align:middle}
+.ledger tr[data-img] .n::after{content:"";display:inline-block;width:6px;height:6px;background:var(--red);margin-inline-start:7px;vertical-align:middle;transform:rotate(45deg)}
 .ledger__note{font-size:.86rem;color:var(--mute);margin-top:16px}
 @media (max-width:759px){
   .ledger thead{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
