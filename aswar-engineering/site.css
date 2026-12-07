@@ -75,8 +75,8 @@ html:lang(ar) .k-mask__after p{letter-spacing:0;line-height:1.45}
   .k-mask__word{font-size:27.5vw;letter-spacing:-.07em;margin-top:6svh;--bx:30%;--by:40%}
   .k-mask__corner--tl{display:none}
   .k-mask__lead{top:calc(6svh + 29vw);flex-direction:column;text-align:center;gap:18px;font-size:1.2rem}
-  .k-mask__peek{display:block;position:absolute;left:0;right:0;bottom:0;height:48svh;background:var(--k-mask-img) 50% 40%/cover;opacity:calc(1 - var(--p) * 3)}
-  .k-mask__corner--bl,.k-mask__corner--br{bottom:calc(48svh + 12px)}}
+  .k-mask__peek{display:block;position:absolute;left:0;right:0;bottom:0;height:54svh;background:var(--k-mask-img) 50% 40%/cover;opacity:calc(1 - var(--p) * 3)}
+  .k-mask__corner--bl,.k-mask__corner--br{bottom:calc(54svh + 12px)}}
 @media (max-width:700px) and (prefers-reduced-motion:reduce){.k-mask__peek{display:none}.k-mask__word{margin-top:0}}
 @media (prefers-reduced-motion:reduce){
   .k-mask{height:auto}.k-mask__stick{position:relative;height:auto;padding:22vh 0 0;display:block;text-align:center}
@@ -306,8 +306,8 @@ html:lang(ar) .sx h2{letter-spacing:0;line-height:1.3}
 
 /* r2: desktop photo strip under the hero word, corners above it */
 @media (min-width:900px){
-  .k-mask__word{--bx:100%;--by:44%;margin-top:-16vh}
-  .k-mask__lead{top:calc(50% + clamp(2rem,9vw,9rem))}
+  .k-mask__word{--bx:20%;--by:38%;margin-top:-16vh}
+  .k-mask__lead{top:calc(50% + clamp(2rem,8vw,8rem))}
   .k-mask__peek{display:block;position:absolute;left:0;right:0;bottom:0;height:22svh;background:var(--k-mask-img) 50% 45%/cover;opacity:calc(1 - var(--p) * 3)}
   .k-mask__corner--bl,.k-mask__corner--br{bottom:calc(22svh + 14px)}
 }
@@ -322,3 +322,7 @@ html:lang(ar) .k-visit__cap{font:500 .95rem var(--k-body);letter-spacing:0;text-
 
 /* r2: about image */
 .about-ph{max-width:600px;aspect-ratio:1800/664}
+
+/* r3: about quality policy: sticky image column, no dead space */
+@media (min-width:960px){.about-sticky{position:sticky;top:110px;align-self:start}}
+.about-ph{max-width:560px}
