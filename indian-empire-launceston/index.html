@@ -26,9 +26,15 @@
       <a href="index.html#takeaway">Take away and catering</a>
       <a href="index.html#visit">Find us</a>
     </nav>
-    <a class="hd__menu" href="services.html">Menu</a>
+    <button class="hd__menu" type="button" aria-expanded="false" aria-controls="hd-drop"><i aria-hidden="true"></i>Menu</button>
     <a class="hd__call" href="tel:+61363312500"><span class="short">Call</span><span class="long"><span class="k-roll"><span data-text="(03) 6331 2500">(03) 6331 2500</span></span></span></a>
   </div>
+  <nav class="hd__drop" id="hd-drop" aria-label="Main, mobile" hidden>
+    <a href="index.html" aria-current="page">Home</a>
+    <a href="services.html">Menu and prices</a>
+    <a href="index.html#takeaway">Take away and catering</a>
+    <a href="index.html#visit">Find us</a>
+  </nav>
 </header>
 
 <main id="main">
@@ -41,18 +47,13 @@
         <a class="k-btn" data-k-magnetic href="tel:+61363312500">Call to book a table <span class="k-arrow">→</span></a>
         <a class="hero__menu k-link" href="services.html">Menu and prices <span class="k-arrow">→</span></a>
       </div>
+      <p class="hero__line k-split__fade" style="--i:3">64 George Street · 7 nights from 5pm · Fully licensed</p>
     </div>
     <div class="hero__stage">
       <div class="hero__block" aria-hidden="true"></div>
       <figure class="k-split__photo"><img src="img/sizzler.webp" alt="Tandoori chicken tikka, malai tikka and seekh kebab on a sizzler plate with carved lemon" width="1677" height="2400" fetchpriority="high"></figure>
       <p class="hero__tag k-split__fade" style="--i:4"><b>Tandoori on the sizzler</b>Entrées from $14.90</p>
     </div>
-    <dl class="k-split__meta">
-      <div class="k-split__fade" style="--i:3"><dt>Where</dt><dd>64 George Street, Launceston</dd></div>
-      <div class="k-split__fade" style="--i:4"><dt>Tonight</dt><dd class="tonight" data-tonight><i></i><span>Open 7 nights from 5pm</span></dd></div>
-      <div class="k-split__fade" style="--i:5"><dt>Bookings and orders</dt><dd><a href="tel:+61363312500">(03) 6331 2500</a></dd></div>
-      <div class="k-split__fade" style="--i:6"><dt>Drinks</dt><dd>Fully licensed</dd></div>
-    </dl>
   </div>
 </section>
 
@@ -81,15 +82,15 @@
     
     <div class="k-menu__panel" role="tabpanel" data-panel="tandoori" aria-label="Tandoori">
       <ul class="k-menu__items"><li class="k-menu__item" style="--i:0"><div class="k-menu__line"><span class="k-menu__name">Chicken Tikka<span class="heat" role="img" aria-label="Mild"><i></i></span></span><span class="k-menu__dots"></span><span class="k-menu__price">$14.90</span></div><p class="k-menu__desc">Boneless cubes of chicken marinated overnight and roasted to perfection.</p></li><li class="k-menu__item" style="--i:1"><div class="k-menu__line"><span class="k-menu__name">Murg Malai Tikka<span class="heat" role="img" aria-label="Medium"><i></i><i></i></span></span><span class="k-menu__dots"></span><span class="k-menu__price">$14.90</span></div><p class="k-menu__desc">Tender boneless cubes of chicken marinated in spices and aromatic herbs, skewered and broiled in the tandoor.</p></li><li class="k-menu__item" style="--i:2"><div class="k-menu__line"><span class="k-menu__name">Ram Puri Seekh Kebab<span class="heat" role="img" aria-label="Medium"><i></i><i></i></span></span><span class="k-menu__dots"></span><span class="k-menu__price">$14.90</span></div><p class="k-menu__desc">Finely minced lamb blended with the chef&#x27;s own combination of herbs and spices, skewered and roasted over glowing charcoal.</p></li><li class="k-menu__item" style="--i:3"><div class="k-menu__line"><span class="k-menu__name">Pork Adrake<span class="heat" role="img" aria-label="Medium"><i></i><i></i></span></span><span class="k-menu__dots"></span><span class="k-menu__price">$14.90</span></div><p class="k-menu__desc">A delicacy exclusive to Indian Empire: barbecue pork with a special ginger flavour.</p></li><li class="k-menu__item" style="--i:4"><div class="k-menu__line"><span class="k-menu__name">Indian Empire Special Platter (for 2)<span class="heat" role="img" aria-label="Mild or medium"><i></i><i class="o"></i></span></span><span class="k-menu__dots"></span><span class="k-menu__price">$24.90</span></div><p class="k-menu__desc">A combination of a few of the dishes above.</p></li></ul>
-      <figure class="k-menu__feat"><img src="img/sizzler.webp" alt="Tandoori meats on a sizzler plate with lemon and coriander" loading="lazy"><figcaption>A mixed sizzler from the tandoor</figcaption></figure>
+      <figure class="k-menu__feat"><img src="img/spread.webp" alt="Pakoras, four curries in copper bowls and saffron rice" loading="lazy"><figcaption>Pakoras, curries and saffron rice</figcaption></figure>
     </div>
     <div class="k-menu__panel" role="tabpanel" data-panel="chicken" hidden aria-label="Chicken">
       <ul class="k-menu__items"><li class="k-menu__item" style="--i:0"><div class="k-menu__line"><span class="k-menu__name">Tandoori Chicken, half (2 pcs)<span class="heat" role="img" aria-label="Mild or medium"><i></i><i class="o"></i></span></span><span class="k-menu__dots"></span><span class="k-menu__price">$14.90</span></div><p class="k-menu__desc">On the bone. Skewered chicken marinated in traditional yoghurt and spices.</p></li><li class="k-menu__item" style="--i:1"><div class="k-menu__line"><span class="k-menu__name">Tandoori Chicken, full (4 pcs)<span class="heat" role="img" aria-label="Mild or medium"><i></i><i class="o"></i></span></span><span class="k-menu__dots"></span><span class="k-menu__price">$25.90</span></div></li><li class="k-menu__item" style="--i:2"><div class="k-menu__line"><span class="k-menu__name">Butter Chicken<span class="heat" role="img" aria-label="Mild"><i></i></span></span><span class="k-menu__dots"></span><span class="k-menu__price">$20.90</span></div><p class="k-menu__desc">Boneless chicken morsels cooked in a rich creamy sauce.</p></li><li class="k-menu__item" style="--i:3"><div class="k-menu__line"><span class="k-menu__name">Chicken Tikka Masala<span class="heat" role="img" aria-label="Medium"><i></i><i></i></span></span><span class="k-menu__dots"></span><span class="k-menu__price">$20.90</span></div><p class="k-menu__desc">Chef&#x27;s special preparation.</p></li><li class="k-menu__item" style="--i:4"><div class="k-menu__line"><span class="k-menu__name">Mango Chicken<span class="heat" role="img" aria-label="Mild"><i></i></span></span><span class="k-menu__dots"></span><span class="k-menu__price">$20.90</span></div><p class="k-menu__desc">Boneless chicken in a rich mango sauce.</p></li><li class="k-menu__item" style="--i:5"><div class="k-menu__line"><span class="k-menu__name">Chilli Chicken<span class="heat" role="img" aria-label="Medium hot"><i></i><i></i><i></i></span></span><span class="k-menu__dots"></span><span class="k-menu__price">$20.90</span></div><p class="k-menu__desc">Boneless chicken pieces prepared in a red chilli with assorted spices.</p></li></ul>
-      <figure class="k-menu__feat"><img src="img/korma.webp" alt="Two curries in copper serving bowls, topped with cream and coriander" loading="lazy"><figcaption>Curries go out in the copper kadai</figcaption></figure>
+      <figure class="k-menu__feat"><img src="img/korma.webp" alt="Two curries in copper serving bowls, topped with cream and coriander" loading="lazy"><figcaption>Curries come in copper bowls</figcaption></figure>
     </div>
     <div class="k-menu__panel" role="tabpanel" data-panel="lamb" hidden aria-label="Goat and lamb">
       <ul class="k-menu__items"><li class="k-menu__item" style="--i:0"><div class="k-menu__line"><span class="k-menu__name">Goat Curry<span class="heat" role="img" aria-label="Medium"><i></i><i></i></span></span><span class="k-menu__dots"></span><span class="k-menu__price">$23.90</span></div><p class="k-menu__desc">A rich onion gravy spiced with house spices, garlic and ginger. The goat is boneless.</p></li><li class="k-menu__item" style="--i:1"><div class="k-menu__line"><span class="k-menu__name">Lamb Korma<span class="heat" role="img" aria-label="Mild"><i></i></span></span><span class="k-menu__dots"></span><span class="k-menu__price">$21.90</span></div><p class="k-menu__desc">An aromatic blend of lamb with yoghurt and cashew nuts.</p></li><li class="k-menu__item" style="--i:2"><div class="k-menu__line"><span class="k-menu__name">Ghosht Palak<span class="heat" role="img" aria-label="Medium"><i></i><i></i></span></span><span class="k-menu__dots"></span><span class="k-menu__price">$21.90</span></div><p class="k-menu__desc">Mildly spiced lamb cooked with pureed spinach.</p></li><li class="k-menu__item" style="--i:3"><div class="k-menu__line"><span class="k-menu__name">Kadai Ghosht<span class="heat" role="img" aria-label="Medium"><i></i><i></i></span></span><span class="k-menu__dots"></span><span class="k-menu__price">$21.90</span></div><p class="k-menu__desc">Chef&#x27;s special.</p></li><li class="k-menu__item" style="--i:4"><div class="k-menu__line"><span class="k-menu__name">Rogan Josh<span class="heat" role="img" aria-label="Medium"><i></i><i></i></span></span><span class="k-menu__dots"></span><span class="k-menu__price">$21.90</span></div><p class="k-menu__desc">Exotic lamb curry in an onion and tomato gravy.</p></li><li class="k-menu__item" style="--i:5"><div class="k-menu__line"><span class="k-menu__name">Lamb Chilli Fry<span class="heat" role="img" aria-label="Medium"><i></i><i></i></span></span><span class="k-menu__dots"></span><span class="k-menu__price">$21.90</span></div><p class="k-menu__desc">Chunky pieces of baby lamb prepared with dry red chillies.</p></li></ul>
-      <figure class="k-menu__feat"><img src="img/spread.webp" alt="Four curries in copper bowls with pakoras and saffron rice" loading="lazy"><figcaption>Curries, pakoras and rice, from the kitchen</figcaption></figure>
+      <figure class="k-menu__feat"><img src="img/sizzler.webp" alt="Tandoori meats on a sizzler plate with lemon and coriander" loading="lazy"><figcaption>Off the tandoor, onto the sizzler</figcaption></figure>
     </div>
     <div class="k-menu__panel" role="tabpanel" data-panel="veg" hidden aria-label="Vegetarian">
       <ul class="k-menu__items"><li class="k-menu__item" style="--i:0"><div class="k-menu__line"><span class="k-menu__name">Vegetable Korma<span class="heat" role="img" aria-label="Mild"><i></i></span></span><span class="k-menu__dots"></span><span class="k-menu__price">$19.90</span></div><p class="k-menu__desc">Mild mixed vegetable curry prepared in cashew nut gravy.</p></li><li class="k-menu__item" style="--i:1"><div class="k-menu__line"><span class="k-menu__name">Sagh Panir<span class="heat" role="img" aria-label="Medium"><i></i><i></i></span></span><span class="k-menu__dots"></span><span class="k-menu__price">$19.90</span></div><p class="k-menu__desc">A puree of spinach cooked with cottage cheese and flavoured with spices and fresh cream.</p></li><li class="k-menu__item" style="--i:2"><div class="k-menu__line"><span class="k-menu__name">Dal Makhni<span class="heat" role="img" aria-label="Medium"><i></i><i></i></span></span><span class="k-menu__dots"></span><span class="k-menu__price">$19.90</span></div><p class="k-menu__desc">Lentils simmered overnight on a slow fire and tempered with onions, ginger, garlic and tomatoes.</p></li><li class="k-menu__item" style="--i:3"><div class="k-menu__line"><span class="k-menu__name">Shahi Panir<span class="heat" role="img" aria-label="Medium"><i></i><i></i></span></span><span class="k-menu__dots"></span><span class="k-menu__price">$19.90</span></div><p class="k-menu__desc">Cottage cheese cooked in a smooth cream and tomato sauce.</p></li><li class="k-menu__item" style="--i:4"><div class="k-menu__line"><span class="k-menu__name">Malai Kofta<span class="heat" role="img" aria-label="Mild"><i></i></span></span><span class="k-menu__dots"></span><span class="k-menu__price">$19.90</span></div><p class="k-menu__desc">Mashed potato and cheese balls, deep fried and cooked in a smooth creamy tomato sauce.</p></li><li class="k-menu__item" style="--i:5"><div class="k-menu__line"><span class="k-menu__name">Aloo Palak<span class="heat" role="img" aria-label="Mild"><i></i></span></span><span class="k-menu__dots"></span><span class="k-menu__price">$19.90</span></div><p class="k-menu__desc">Mildly spiced potatoes cooked with pureed spinach.</p></li></ul>
@@ -106,17 +107,11 @@
 <section class="sec house" aria-labelledby="h-h">
   <div class="wrap">
     <div>
-      <p class="house__k" data-reveal>Only at Indian Empire</p>
       <h2 id="h-h" data-reveal="lines">Pork Adrake</h2>
-      <p class="house__desc" data-reveal data-reveal-delay="150">Barbecue pork with our special ginger flavour, off the sizzler. A delicacy exclusive to Indian Empire.</p>
+      <p class="house__desc" data-reveal data-reveal-delay="150">Only at Indian Empire: barbecue pork with our special ginger flavour, off the sizzler.</p>
       <p class="house__price" data-reveal data-reveal-delay="220">$14.90</p>
+      <p data-reveal data-reveal-delay="260"><a class="k-btn" data-k-magnetic href="tel:+61363312500">Order on (03) 6331 2500 <span class="k-arrow">→</span></a></p>
     </div>
-    <ul class="house__list" data-reveal data-reveal-stagger>
-      <li><div><b>Indian Empire Special Platter</b><small>For two. A few of our tandoori entrées together.</small></div><span>$24.90</span></li>
-      <li><div><b>Ram Puri Seekh Kebab</b><small>Minced lamb with the chef's own herbs and spices, roasted over glowing charcoal.</small></div><span>$14.90</span></li>
-      <li><div><b>Murg Malai Tikka</b><small>Boneless chicken in spices and aromatic herbs, broiled in the tandoor.</small></div><span>$14.90</span></li>
-      <li><div><b>Chicken Tikka</b><small>Marinated overnight and roasted.</small></div><span>$14.90</span></li>
-    </ul>
   </div>
 </section>
 
@@ -129,7 +124,7 @@
       <p data-reveal data-reveal-delay="120">Hanging lanterns, framed Indian paintings and the tiled pillar in the middle of the floor. Come in for dinner any night of the week.</p>
     </div>
     <div class="room__grid">
-      <figure class="r-shop"><div class="ph k-zoom" data-reveal="clip"><img src="img/shopfront.webp" alt="The Indian Empire shopfront on George Street at night, with a sign reading Open 7 nights, fully licensed" loading="lazy"></div><figcaption>Our old George Street shopfront: dine in and take away, open seven nights.</figcaption></figure>
+      <figure class="r-shop"><div class="ph k-zoom" data-reveal="clip"><img src="img/shopfront.webp" alt="The Indian Empire shopfront on George Street at night, with a sign reading Open 7 nights, fully licensed" loading="lazy"></div><figcaption>Our George Street shopfront: dine in and take away, open seven nights.</figcaption></figure>
       <figure class="r-dal"><div class="ph k-zoom" data-reveal="clip" data-reveal-delay="120"><img src="img/dal.webp" alt="A creamy curry in a copper bowl, topped with tomato and chopped coriander" loading="lazy"></div><figcaption>Curries come to the table in copper bowls.</figcaption></figure>
       <figure class="r-room"><div class="ph k-zoom" data-reveal="clip"><img src="img/room.webp" alt="The dining room with a hanging lantern, a red sari drape and framed Indian paintings" loading="lazy" style="object-position:40% 30%"></div><figcaption>The dining room.</figcaption></figure>
       <figure class="r-naan"><div class="ph k-zoom" data-reveal="clip" data-reveal-delay="120"><img src="img/naan.webp" alt="Blistered naan in a basket with two curries" loading="lazy"></div><figcaption>Naan from the tandoor.</figcaption></figure>

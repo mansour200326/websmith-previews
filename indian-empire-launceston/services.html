@@ -10,7 +10,7 @@
 <script>document.documentElement.classList.add('k-js')</script>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Schibsted+Grotesk:wght@400;500;600&display=swap" rel="stylesheet">
-<link rel="preload" as="image" href="img/naan.webp" fetchpriority="high">
+<link rel="preload" as="image" href="img/spread.webp" fetchpriority="high">
 <link rel="stylesheet" href="kit.css">
 <link rel="stylesheet" href="site.css">
 <link rel="icon" href="img/logo.webp">
@@ -26,9 +26,15 @@
       <a href="index.html#takeaway">Take away and catering</a>
       <a href="index.html#visit">Find us</a>
     </nav>
-    <a class="hd__menu" href="services.html" aria-current="page">Menu</a>
+    <button class="hd__menu" type="button" aria-expanded="false" aria-controls="hd-drop"><i aria-hidden="true"></i>Menu</button>
     <a class="hd__call" href="tel:+61363312500"><span class="short">Call</span><span class="long"><span class="k-roll"><span data-text="(03) 6331 2500">(03) 6331 2500</span></span></span></a>
   </div>
+  <nav class="hd__drop" id="hd-drop" aria-label="Main, mobile" hidden>
+    <a href="index.html">Home</a>
+    <a href="services.html" aria-current="page">Menu and prices</a>
+    <a href="index.html#takeaway">Take away and catering</a>
+    <a href="index.html#visit">Find us</a>
+  </nav>
 </header>
 
 <main id="main">
@@ -39,7 +45,7 @@
       <p class="k-split__fade" style="--i:2">Our take away menu, the same food we serve at the table. All prices include GST and may change without notice. Ring <a href="tel:+61363312500" style="color:inherit;font-weight:600;text-decoration:underline">(03) 6331 2500</a> to order or book.</p>
       <div class="key k-split__fade" style="--i:3" aria-label="Heat key"><span><span class="heat" role="img" aria-label="Mild"><i></i></span>Mild</span><span><span class="heat" role="img" aria-label="Medium"><i></i><i></i></span>Medium</span><span><span class="heat" role="img" aria-label="Medium hot"><i></i><i></i><i></i></span>Medium hot</span><span><span class="heat" role="img" aria-label="Hot"><i></i><i></i><i></i><i></i></span>Hot</span></div>
     </div>
-    <div class="mhero__img k-split__fade" style="--i:2"><div class="ph"><img src="img/korma.webp" alt="Two curries in copper bowls, topped with cream, tomato and coriander" fetchpriority="high"></div></div>
+    <div class="mhero__img k-split__fade" style="--i:2"><div class="ph"><img src="img/spread.webp" alt="Pakoras, four curries in copper bowls and saffron rice" fetchpriority="high"></div></div>
   </div>
 </section>
 
@@ -48,7 +54,7 @@
   <div class="cats">
     <section class="cat" id="entrees" aria-labelledby="entrees-h">
       <div class="cat__h"><h2 id="entrees-h" data-reveal="lines">Entrées</h2><span>8 dishes</span></div>
-      <figure class="cat__fig"><div class="ph k-zoom" data-reveal="clip"><img src="img/spread.webp" alt="Four curries in copper bowls with pakoras, samosas and rice" loading="lazy" style="object-position:50% 20%"></div><figcaption>Curries, pakoras and samosa with saffron rice, from our kitchen.</figcaption></figure>
+      <figure class="cat__fig"><div class="ph k-zoom" data-reveal="clip"><img src="img/dal.webp" alt="A creamy curry in a copper bowl, topped with tomato and coriander" loading="lazy" style="object-position:50% 50%"></div><figcaption>Curries come in copper bowls.</figcaption></figure>
       <ul class="cols2"><li class="k-menu__item" style="--i:0"><div class="k-menu__line"><span class="k-menu__name">Vegetable Samosa (2 pcs)<span class="heat" role="img" aria-label="Mild"><i></i></span></span><span class="k-menu__dots"></span><span class="k-menu__price">$7.90</span></div><p class="k-menu__desc">Mashed potatoes, green peas and spices filled into a pyramid shaped dough, crisp fried. Served with home made fresh mint chutney.</p></li><li class="k-menu__item" style="--i:0"><div class="k-menu__line"><span class="k-menu__name">Vegetable Pakora<span class="heat" role="img" aria-label="Mild"><i></i></span></span><span class="k-menu__dots"></span><span class="k-menu__price">$8.90</span></div><p class="k-menu__desc">Assorted vegetables dipped in a special batter and crisp fried.</p></li><li class="k-menu__item" style="--i:0"><div class="k-menu__line"><span class="k-menu__name">Keema Samosa (2 pcs)<span class="heat" role="img" aria-label="Mild"><i></i></span></span><span class="k-menu__dots"></span><span class="k-menu__price">$8.90</span></div><p class="k-menu__desc">Mince meat, spices and herbs shaped in a triangle.</p></li><li class="k-menu__item" style="--i:0"><div class="k-menu__line"><span class="k-menu__name">Paneer Pakora<span class="heat" role="img" aria-label="Mild"><i></i></span></span><span class="k-menu__dots"></span><span class="k-menu__price">$12.90</span></div><p class="k-menu__desc">Cottage cheese dipped in a special batter, crisp fried and served with mint sauce.</p></li><li class="k-menu__item" style="--i:0"><div class="k-menu__line"><span class="k-menu__name">Prawn Pakora<span class="heat" role="img" aria-label="Mild"><i></i></span></span><span class="k-menu__dots"></span><span class="k-menu__price">$12.90</span></div><p class="k-menu__desc">Prawns dipped in special batter, crisp fried and served with mint sauce.</p></li><li class="k-menu__item" style="--i:0"><div class="k-menu__line"><span class="k-menu__name">Onion Bhaji<span class="heat" role="img" aria-label="Mild"><i></i></span></span><span class="k-menu__dots"></span><span class="k-menu__price">$9.90</span></div><p class="k-menu__desc">Onion rings dipped in special batter and spices, crisp fried.</p></li><li class="k-menu__item" style="--i:0"><div class="k-menu__line"><span class="k-menu__name">Aloo Tikki<span class="heat" role="img" aria-label="Mild"><i></i></span></span><span class="k-menu__dots"></span><span class="k-menu__price">$9.90</span></div><p class="k-menu__desc">Potato patties with mild spices, crisp fried and served with mint sauce.</p></li><li class="k-menu__item" style="--i:0"><div class="k-menu__line"><span class="k-menu__name">Indian Empire Vegetable Platter (for 2)<span class="heat" role="img" aria-label="Mild or medium"><i></i><i class="o"></i></span></span><span class="k-menu__dots"></span><span class="k-menu__price">$17.90</span></div><p class="k-menu__desc">A combination of a few of the dishes above.</p></li></ul>
     </section>
     <section class="cat" id="tandoori" aria-labelledby="tandoori-h">

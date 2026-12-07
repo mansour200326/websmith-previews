@@ -12,9 +12,15 @@
   document.querySelectorAll('[data-tonight]').forEach(function(el){
     if(h===null)return;
     var t=el.querySelector('span');
-    if(h>=17){el.classList.add('is-open');t.textContent='Kitchen open tonight from 5pm';}
-    else if(h>=5){t.textContent='Opens tonight at 5pm';}
+    if(h>=17&&h<=21){el.classList.add('is-open');t.textContent='Kitchen open tonight';}
+    else if(h>=5&&h<17){t.textContent='Opens tonight at 5pm';}
   });
+
+  // Mobile nav toggle
+  var tg=document.querySelector('.hd__menu'),dr=document.getElementById('hd-drop');
+  if(tg&&dr){tg.addEventListener('click',function(){var o=tg.getAttribute('aria-expanded')==='true';tg.setAttribute('aria-expanded',String(!o));dr.hidden=o;});
+    dr.addEventListener('click',function(e){if(e.target.closest('a')){tg.setAttribute('aria-expanded','false');dr.hidden=true}});
+    document.addEventListener('keydown',function(e){if(e.key==='Escape'&&!dr.hidden){dr.hidden=true;tg.setAttribute('aria-expanded','false');tg.focus()}});}
 
   // Menu page: highlight the category in view
   var links=[].slice.call(document.querySelectorAll('.idx a'));
@@ -25,7 +31,7 @@
         if(e.isIntersecting){
           links.forEach(function(a){a.classList.remove('is-on')});
           var a=map[e.target.id];if(a){a.classList.add('is-on');
-            var bar=a.parentNode;if(bar.scrollWidth>bar.clientWidth){bar.scrollTo({left:a.offsetLeft-20,behavior:'smooth'})}}
+            var bar=a.parentNode;if(bar.scrollWidth>bar.clientWidth){bar.scrollTo({left:a.offsetLeft-20,behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'})}}
         }
       });
     },{rootMargin:'-30% 0px -60% 0px'});
