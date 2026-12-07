@@ -694,7 +694,7 @@ a{color:inherit}
 
 /* services accordion restyle */
 .svc{background:var(--paper)}
-.svc .k-acc{padding-block:0}
+.svc .k-acc{padding-block:clamp(64px,9vw,128px)}
 .svc .k-acc__t{font-family:var(--k-display);text-transform:uppercase;font-weight:600;letter-spacing:0;font-size:clamp(1.9rem,4.6vw,3.8rem)}
 .svc .k-acc__t small{text-transform:none}
 .svc .k-acc__n{color:var(--red);font-weight:700}
@@ -888,3 +888,21 @@ a{color:inherit}
 .map-credit a{color:#222}
 .visit .k-visit__map iframe{z-index:2}
 .ab__ph{max-width:560px}
+
+/* ===== r2 (Fannan round 2) ===== */
+@media (min-width:980px){
+  .hero{column-gap:clamp(32px,3vw,56px)}
+  .hero__name{font-size:clamp(7rem,min(20vh,15.2vw),15rem)}
+  .hero__photo{width:min(620px,calc(100% + var(--pad)))}
+  .ld-long{display:none}.ld-short{display:inline}
+  .hero{padding-top:24px}
+  .hero__photo{height:calc(100svh - 168px)}
+}
+.ft .ft__name{line-height:.88}
+@media (min-width:900px){
+  .story .k-story__step h3{font-size:clamp(2.2rem,3.6vw,3.4rem)}
+  .story .k-story__step{min-height:48vh}
+}
+.svc .k-acc__n{font-size:clamp(1.4rem,2.4vw,2rem)}
+.svc .k-acc__t small{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+@media (max-width:759px){.svc .k-acc__t small{display:none}}
