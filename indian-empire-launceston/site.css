@@ -285,3 +285,46 @@ h1 .k-mask{height:auto!important;background:none!important;position:static}
 .hero .k-split__type h1 em{color:var(--cream)}
 .hd__brand{white-space:nowrap}
 @media (max-width:420px){.hd__brand{font-size:1.2rem;gap:8px}.hd__in{gap:10px}.hd__menu{padding:0 4px}}
+
+/* Fannan r2 */
+.house.sec{padding-block:clamp(56px,6vw,76px)}
+.house .wrap{gap:20px 40px}
+.house h2{margin-top:0}
+.house__desc{margin-top:0}
+.house .k-btn{margin-top:0}
+@media (min-width:900px){
+  .house .wrap{grid-template-columns:1fr minmax(280px,26rem)}
+  .house h2{grid-column:1/-1}
+  .house__body{grid-column:1}
+  .house__cta{grid-column:2;align-self:end;justify-self:end}
+}
+@media (min-width:800px){
+  .room__grid{grid-template-columns:repeat(12,1fr);gap:18px}
+  .room__grid figure{margin:0!important;display:flex;flex-direction:column}
+  .r-shop{grid-column:1/8;align-self:stretch}.r-dal{grid-column:8/13;align-self:stretch}
+  .r-shop .ph,.r-dal .ph{aspect-ratio:auto;flex:1;min-height:0}
+  .r-shop .ph{aspect-ratio:4/3}
+  .r-dal .ph{height:100%}
+  .r-shop img,.r-dal img{height:100%}
+  .r-room{grid-column:1/6;align-self:start}.r-naan{grid-column:6/13;align-self:start}
+  .r-room .ph,.r-naan .ph{aspect-ratio:4/3}
+  .r-naan img{object-position:50% 60%}
+}
+.room__quote{max-width:920px;max-height:440px;aspect-ratio:auto;height:440px}
+.room__quote::after{background:rgba(18,10,9,.52)}
+@media (max-width:799px){.room__quote{height:auto;aspect-ratio:4/5;max-height:none}}
+@media (min-width:900px){.hero .k-split__photo{height:min(calc(100svh - 190px),820px)}}
+.hero__tag{bottom:28px}
+@media (max-width:899px){.hero .k-split__photo{height:50svh}.hero .k-split__lead{font-size:1.05rem;margin-top:18px}.hero__acts{margin-top:20px}}
+.mhero h1+p{margin-top:clamp(20px,3vw,36px)}
+@media (min-width:900px){
+  .mhero{padding-right:0}
+  .mhero .wrap{max-width:none;grid-template-columns:1fr 44vw;align-items:center}
+  .mhero .wrap>div:first-child{max-width:calc(1340px - 44vw)}
+  .mhero__img::before{inset:-14% 0 -20% 30%}
+  .mhero__img .ph{max-width:none;width:calc(100% - 48px);aspect-ratio:auto;height:min(62vh,600px)}
+}
+.visit .k-visit{border-top:0}
+.visit .k-visit__info{padding:0 0 clamp(30px,4vw,50px)}
+@media (min-width:900px){.visit .k-visit__info{padding:0 clamp(30px,5vw,70px) 0 0}}
+@media (min-width:900px){.mhero__img .ph{width:100%}.mhero__img::before{inset:-14% 0 -20% 40%}}
