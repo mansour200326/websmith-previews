@@ -34,8 +34,11 @@ a{color:inherit}
 .hd__in{display:flex;align-items:center;gap:20px;padding:10px var(--pad);max-width:1600px;margin:0 auto;min-height:68px}
 .brand{display:flex;align-items:center;gap:12px;text-decoration:none;color:var(--ink);min-height:44px}
 .brand img{width:58px;height:auto}
-.brand b{font:800 1.02rem/1.05 var(--k-display);letter-spacing:-.01em;display:block}
-.brand span{font:500 .86rem/1.2 "Readex Pro",sans-serif;color:var(--mute);display:block}
+.brand__t{display:block}
+.brand b{font:800 1.02rem/1.05 var(--k-display);letter-spacing:-.01em;display:block;color:var(--ink)}
+.brand i{font:500 .86rem/1.3 "Readex Pro",sans-serif;font-style:normal;color:var(--mute);display:block}
+.brand img{width:50px}
+@media (max-width:600px){.brand i{display:none}.brand b{white-space:nowrap;font-size:.98rem}.brand img{width:42px}.hd__in{gap:10px}}
 .nav{display:none;gap:4px;margin-inline-start:auto}
 .nav a{text-decoration:none;font-weight:500;padding:10px 12px;border-radius:2px;min-height:44px;display:inline-flex;align-items:center}
 .nav a[aria-current=page]{box-shadow:inset 0 -2px 0 var(--orange)}
@@ -51,12 +54,14 @@ a{color:inherit}
 
 /* ---------- hero: the name, edge to edge, then the work ---------- */
 .hero{padding:clamp(18px,3vw,40px) var(--pad) 0;max-width:1600px;margin:0 auto}
-.hero__top{display:grid;gap:18px;grid-template-columns:1fr;align-items:end;margin-bottom:clamp(8px,2vw,24px)}
-.hero__lead{font-size:clamp(1.05rem,1.4vw,1.25rem);line-height:1.5;max-width:31em}
+.hero__top{display:grid;gap:12px;grid-template-columns:1fr;align-items:end;margin-bottom:clamp(8px,1.4vw,18px)}
+.hero__grid{display:flex;flex-direction:column}
+.hero__grid h1{order:1}.hero__grid .hero__top{order:2;margin:14px 0 0}.hero__grid .hero__facts{order:3}
+.hero__lead{font-size:clamp(1rem,1.25vw,1.15rem);line-height:1.5;max-width:34em}
 .hero__ar{font:600 clamp(1.6rem,3.2vw,2.8rem)/1.2 "Readex Pro",sans-serif;color:var(--ink)}
-.hero h1{font:800 clamp(4.2rem,15.2vw,15.5rem)/.84 var(--k-display);letter-spacing:-.055em;margin:0 0 0 -.04em}
+.hero h1{font:800 clamp(4.2rem,12.6vw,13.5rem)/.84 var(--k-display);letter-spacing:-.055em;margin:0 0 0 -.04em}
 .hero h1 .k-line-mask{padding-bottom:.05em}
-.hero h1 .l2{text-align:end}
+.hero h1 .l2{text-align:end;margin-top:-.07em}
 .hero__facts{display:flex;justify-content:space-between;flex-wrap:wrap;gap:6px 24px;padding:14px 0;font:500 .9rem var(--mono);color:var(--mute)}
 .hero__facts b{color:var(--ink);font-weight:500}
 .hero__media{position:relative;margin-inline:calc(var(--pad) * -1);height:clamp(360px,62vh,720px);overflow:hidden;background:#1c2633}
@@ -68,7 +73,9 @@ a{color:inherit}
 .hero__cap{font:400 .86rem/1.4 var(--mono);max-width:32em;text-shadow:0 1px 10px rgba(0,0,0,.4)}
 .hero__acts{display:flex;flex-wrap:wrap;gap:12px 22px;align-items:center}
 .hero__acts .k-link{color:#fff;font-weight:500;min-height:44px;display:inline-flex;align-items:center}
-@media (min-width:860px){.hero__top{grid-template-columns:1.3fr 1fr}.hero__ar{text-align:end}}
+@media (min-width:860px){.hero__top{grid-template-columns:1.3fr 1fr}.hero__ar{text-align:end}
+  .hero__grid h1{order:2}.hero__grid .hero__top{order:1;margin:0 0 10px}}
+@media (max-width:859px){.hero__bar{position:static;background:var(--ink);padding:16px var(--pad) 20px}.hero__media{height:auto}.hero__media img{transform-origin:50% 50%}.hero__media img{height:48vh;min-height:300px}.hero__facts{font-size:.8rem}}
 @media (prefers-reduced-motion:reduce){.k-js .hero__media{clip-path:none;animation:none}.k-js .hero__media img{animation:none}}
 
 /* buttons */
@@ -210,7 +217,7 @@ a{color:inherit}
 /* ---------- footer (reveals from under the page on desktop) ---------- */
 main{position:relative;z-index:1;background:var(--paper)}
 .ft{background:var(--ink);color:#d6dbe2;padding:clamp(60px,8vw,110px) var(--pad) 28px}
-@media (min-width:1000px) and (min-height:760px){.ft{position:sticky;bottom:0;z-index:0}}
+
 .ft__in{max-width:1600px;margin:0 auto}
 .ft__name{font:800 clamp(3rem,10vw,9rem)/.86 var(--k-display);letter-spacing:-.055em;color:#fff;margin-bottom:10px}
 .ft__ar{font:600 clamp(1.4rem,3vw,2.2rem)/1.3 "Readex Pro",sans-serif;color:var(--orange);margin-bottom:clamp(36px,5vw,60px)}
