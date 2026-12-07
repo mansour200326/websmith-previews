@@ -322,3 +322,5 @@ html:lang(ar) .about-txt .prose p:first-child{line-height:1.7}
 @media (max-width:1100px) and (min-width:901px){.hero__lead{grid-column:1/9}.hero__acts{grid-column:9/13}}
 @media (max-width:900px){.hero__lead,.hero__acts{grid-column:1/-1}.hero__acts{flex-direction:row;flex-wrap:wrap;align-items:center;gap:12px 24px;margin-top:24px}.hd__logo img{height:40px}}
 @media (max-width:899px){.k-visit__map{min-height:240px}}
+.pg-idx a .mono{color:#7FDCE2}
+@media (max-width:900px){.foot li a,.foot li span{min-height:44px}}
