@@ -400,3 +400,9 @@ main{position:relative;z-index:1;background:var(--paper)}
 /* about: names, not monograms */
 .person h3{font:700 1.6rem/1.1 var(--k-display);letter-spacing:-.015em}
 .person .role{font:500 .85rem var(--mono);color:var(--mute);margin:6px 0 14px}
+
+/* ---------- round 3 (Fannan) ---------- */
+@media (max-width:859px){.hero h1{line-height:.9}.hero h1 .l2{margin-top:0}}
+@media (min-width:1000px){.k-stats{display:grid;grid-template-columns:max-content minmax(15rem,1fr);column-gap:40px}.k-stats__row,.k-stats__row:nth-child(2){grid-column:1 / -1;display:grid;grid-template-columns:subgrid;column-gap:40px}}
+.msg__side .k-arrow{margin-inline-start:6px}
+@media (min-width:900px){.pi__img--side{max-width:760px;margin-inline-start:auto;margin-inline-end:var(--pad);height:auto;aspect-ratio:2.4/1}}
