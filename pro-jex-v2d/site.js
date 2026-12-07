@@ -105,3 +105,16 @@
   var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting)on(steps.indexOf(e.target))})},{rootMargin:'-45% 0px -45% 0px'});
   steps.forEach(function(s){io.observe(s)});
 })();
+/* PRO-JEX V2D r1: run-log rows show their video still beside the cursor (desktop) */
+(function(){
+  if(!matchMedia('(hover:hover) and (pointer:fine)').matches||matchMedia('(prefers-reduced-motion: reduce)').matches)return;
+  var rows=[].slice.call(document.querySelectorAll('.log tr[data-img]'));if(!rows.length)return;
+  var fl=document.createElement('div');fl.className='log__float';fl.setAttribute('aria-hidden','true');document.body.appendChild(fl);
+  var imgs={};rows.forEach(function(r){var u=r.getAttribute('data-img');var i=new Image();i.src=u;i.alt='';i.decoding='async';fl.appendChild(i);imgs[u]=i});
+  var tx=0,ty=0,x=0,y=0,run=false;
+  function loop(){x+=(tx-x)*.16;y+=(ty-y)*.16;fl.style.setProperty('--fx',x+'px');fl.style.setProperty('--fy',y+'px');if(run)requestAnimationFrame(loop)}
+  document.querySelector('.log').addEventListener('pointermove',function(e){var w=fl.offsetWidth,h=fl.offsetHeight;tx=e.clientX+36;ty=e.clientY-h/2;if(tx+w>innerWidth)tx=e.clientX-w-36});
+  rows.forEach(function(r){var u=r.getAttribute('data-img');
+    r.addEventListener('pointerenter',function(){for(var k in imgs)imgs[k].classList.toggle('is-on',k===u);fl.classList.add('is-on');if(!run){run=true;x=tx;y=ty;loop()}});
+    r.addEventListener('pointerleave',function(){fl.classList.remove('is-on');run=false})});
+})();
