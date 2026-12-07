@@ -295,3 +295,9 @@ html:lang(ar) .ftr__word{font-family:"Barlow Condensed",sans-serif}
 .ltr{direction:ltr;unicode-bidi:isolate;display:inline-block}
 
 @media (prefers-reduced-motion:reduce){*{scroll-behavior:auto!important}}
+.svc__pics--two{grid-template-columns:1fr 1fr}
+.svc__pics--two figure:first-child{grid-row:auto}
+.svc__pics--two figure{aspect-ratio:4/3}
+.ftr__word::before{content:attr(data-word)}
+.offices dd a,.ftr li a,.ph-head .k-link,.facts a{display:inline-flex;align-items:center;min-height:44px}
+.offices dd{line-height:1.3}

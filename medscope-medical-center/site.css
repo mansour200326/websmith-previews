@@ -611,7 +611,7 @@ html:lang(ar) .k-consent{font-size:1rem;line-height:1.75}
 html{-webkit-text-size-adjust:100%}
 body{margin:0;font:400 17px/1.62 var(--k-body);color:var(--navy);background:#fff;font-optical-sizing:auto}
 :lang(ar) body{font-size:18px;line-height:1.8}
-img{display:block;max-width:100%}
+img{display:block;max-width:100%;height:auto}
 h1,h2,h3,p,ul,ol,dl,figure{margin:0}
 a{color:inherit}
 :focus-visible{outline:3px solid var(--blue-2);outline-offset:3px;border-radius:2px}
@@ -844,3 +844,5 @@ a{color:inherit}
 .ft a{min-height:44px;display:inline-flex;align-items:center;padding-block:0}
 .hero__meta a{display:inline-flex;align-items:center;min-height:44px}
 .k-acc__body .more a,.k-visit__email a{min-height:44px;align-items:center}
+[dir=rtl] .skip{left:auto;right:-999px}
+[dir=rtl] .skip:focus{right:8px}
