@@ -141,10 +141,13 @@ a{color:inherit}
 .ledger .dv{font:500 .82rem var(--mono);color:var(--mute);white-space:nowrap}
 @media (max-width:760px){
   .ledger thead{display:none}
-  .ledger tr{display:grid;grid-template-columns:3em 1fr;padding:14px 0;border-bottom:1px solid var(--line)}
-  .ledger td{border:0;padding:2px 0}
-  .ledger td:first-child{grid-row:span 4;padding-top:4px}
-  .ledger td.c,.ledger td.dv,.ledger td.s{grid-column:2}
+  .ledger tr{display:grid;grid-template-columns:2.6em 1fr auto;column-gap:10px;padding:12px 0;border-bottom:1px solid var(--line)}
+  .ledger td{border:0;padding:1px 0}
+  .ledger td:first-child{grid-row:span 3;padding-top:3px}
+  .ledger td.p,.ledger td.c{grid-column:2 / 4;font-size:1rem}
+  .ledger td.c{font-size:.92rem}
+  .ledger td.dv{grid-column:2;align-self:center}
+  .ledger td.s{grid-column:3}
 }
 .ledger__note{font-size:.9rem;color:var(--mute);margin-top:18px}
 
@@ -225,7 +228,7 @@ main{position:relative;z-index:1;background:var(--paper)}
 .ft h3{font:500 .8rem var(--mono);color:#aeb7c3;margin-bottom:10px;font-weight:500}
 .ft p,.ft li{font-size:.98rem;line-height:1.55}
 .ft ul{list-style:none;padding:0}
-.ft a{color:#fff;text-decoration:none;display:inline-block;padding-block:6px}
+.ft a{color:#fff;text-decoration:none;display:inline-flex;align-items:center;min-height:44px;min-width:44px}
 .ft a:hover{color:var(--orange)}
 .ft__note{margin-top:40px;padding-top:18px;border-top:1px solid rgba(255,255,255,.2);font-size:.84rem;color:#aeb7c3;display:flex;flex-wrap:wrap;gap:8px 30px;justify-content:space-between}
 @media (min-width:760px){.ft__cols{grid-template-columns:repeat(2,1fr)}}
@@ -290,10 +293,16 @@ main{position:relative;z-index:1;background:var(--paper)}
 [dir=rtl] body{font-family:"Readex Pro",sans-serif;line-height:1.85}
 [dir=rtl]{--k-display:"Readex Pro",sans-serif;--k-body:"Readex Pro",sans-serif}
 [dir=rtl] .hero h1,[dir=rtl] .sec__h,[dir=rtl] .pi h1,[dir=rtl] .ft__name,[dir=rtl] .dv-block h2,[dir=rtl] .divs .k-acc h2,[dir=rtl] .site .k-drag__head h2,[dir=rtl] .k-visit h2{letter-spacing:0;line-height:1.15}
-[dir=rtl] .hero h1{font-size:clamp(3.6rem,13vw,12.5rem);line-height:1.08;font-weight:700}
+[dir=rtl]{--mono:"Readex Pro",sans-serif}
+[dir=rtl] .hero h1{font-size:clamp(3.6rem,10.5vw,10.5rem);line-height:1.12;font-weight:700}
+[dir=rtl] .hero h1 .k-line-mask{display:inline-block;margin:0}
+[dir=rtl] .hero h1 .l2{margin-top:0}
 [dir=rtl] .hero h1 .l2{text-align:start}
 [dir=rtl] .hero__en{font:800 clamp(1.4rem,2.6vw,2.4rem)/1.1 "Schibsted Grotesk",sans-serif;letter-spacing:-.02em}
 [dir=rtl] .intro__txt,[dir=rtl] .msg blockquote p{letter-spacing:0;line-height:1.5}
 [dir=rtl] .k-acc__t,[dir=rtl] .k-mq-name{letter-spacing:0}
 [dir=rtl] .ledger th,[dir=rtl] .ledger td{padding-inline:0 12px}
 .ltr{direction:ltr;unicode-bidi:isolate;display:inline-block}
+.divs .values li::before{color:var(--ink)}
+.divs .values li{border-bottom-color:rgba(14,26,43,.35)}
+@media (max-width:600px){.site .k-drag__meta{flex-direction:column;gap:4px}}

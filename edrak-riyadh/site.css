@@ -310,3 +310,15 @@ html:lang(ar) .about-txt .prose p:first-child{line-height:1.7}
 .k-js .bus.is-in .bus__line,.k-js .bus.is-in .bus__col::before{transform:none}
 @media (max-width:900px){.bus__line,.bus__col::before,.bus__col::after{display:none}}
 @media (prefers-reduced-motion:reduce){.k-js .bus__line,.k-js .bus__col::before{transform:none;transition:none}}
+.reg__row .t .dt{inset-inline-start:min(calc((var(--s) - var(--y0)) / var(--yn) * 100%),calc(100% - 13.5em))}
+.reg__row .t{overflow:visible}
+/* hero: tighter first screen so the photo frame shows */
+.hd__logo img{height:52px}
+.hero__grid{padding-top:clamp(28px,4vw,60px);align-items:end}
+.hero h1{margin-bottom:clamp(22px,2.6vw,40px)}
+.hero__lead{grid-column:5/10;font-size:clamp(1.02rem,1.3vw,1.14rem)}
+.hero__acts{grid-column:10/13;flex-direction:column;align-items:flex-start;gap:10px;margin:0}
+.hero__frame{margin-top:clamp(32px,4vw,56px)}
+@media (max-width:1100px) and (min-width:901px){.hero__lead{grid-column:1/9}.hero__acts{grid-column:9/13}}
+@media (max-width:900px){.hero__lead,.hero__acts{grid-column:1/-1}.hero__acts{flex-direction:row;flex-wrap:wrap;align-items:center;gap:12px 24px;margin-top:24px}.hd__logo img{height:40px}}
+@media (max-width:899px){.k-visit__map{min-height:240px}}
