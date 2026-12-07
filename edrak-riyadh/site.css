@@ -360,3 +360,8 @@ html:lang(ar) .prose--how .how-lead{line-height:1.7}
   .pg-idx a{flex:none;border:1px solid rgba(255,255,255,.35);border-radius:2px;padding:0 14px;white-space:nowrap}
   .gm__fig{max-width:260px}
 }
+/* ---- Fannan pass polish ---- */
+.k-seq__count{direction:ltr;unicode-bidi:isolate}
+.pg-hero h1,.h2,.hero h1{text-wrap:balance}
+.band--about{max-width:1100px;margin-inline:auto;height:auto;aspect-ratio:16/9;width:calc(100% - 2*var(--pad))}
+.band--about img{object-position:50% 50%}
