@@ -914,3 +914,49 @@ a{color:inherit}
 :lang(ar) .hero--band .hero__name{line-height:1}
 @media (min-width:900px){:lang(ar) .hero--band .hero__photo{max-height:max(440px,calc(100vh - 430px))}}
 :lang(ar) .k-visit td:last-child{white-space:nowrap}
+
+/* ===== Hero v3 (Fannan r2): grid, photo overlaps the name on every size ===== */
+.hero--band{display:grid;grid-template-columns:minmax(0,1fr);grid-template-areas:"name" "photo" "tag" "cta" "intro" "bar"}
+.hero--band .hero__name{grid-area:name;position:relative;z-index:2;display:block}
+.hero--band .hero__photo{grid-area:photo;position:relative;z-index:1;margin-top:calc(var(--nm) * -.22);aspect-ratio:4/3}
+.hero--band .hero__photo img{object-position:50% 92%}
+.hero--band .hero__tag{grid-area:tag;margin:20px 0 0;max-width:26em}
+.hero--band .hero__cta--m{grid-area:cta;justify-self:start}
+.hero--band .hero__intro{grid-area:intro}
+.hero--band .hero__bar{grid-area:bar}
+@media (min-width:900px){
+  .hero--band{grid-template-columns:minmax(0,1fr) auto;grid-template-areas:"name tag" "photo photo" "bar bar" "intro intro";column-gap:32px}
+  .hero--band .hero__tag{align-self:end;margin:0 0 calc(var(--nm) * .25 + 14px);max-width:20em}
+  .hero--band .hero__photo{aspect-ratio:2000/900;margin-top:calc(var(--nm) * -.25)}
+  .hero--band .hero__photo img{object-position:50% 60%}
+  :lang(ar) .hero--band .hero__photo{margin-top:calc(var(--nm) * -.32)}
+}
+
+/* services intro: numbered index (Fannan r2) */
+.intro--svc{grid-template-columns:minmax(0,1fr)}
+.svc-index{border-top:2px solid var(--navy)}
+.svc-index ol{list-style:none;padding:0;margin:0}
+.svc-index a{display:grid;grid-template-columns:2.6em 1fr;gap:4px 10px;padding:14px 0;border-bottom:1px solid var(--line);text-decoration:none;min-height:44px}
+.svc-index .n{font:800 .85rem/1.6 "Nunito Sans",system-ui,sans-serif;color:var(--blue)}
+.svc-index b{font-weight:800;font-size:1.12rem;justify-self:start;background:linear-gradient(currentColor,currentColor) no-repeat 0 100%/0 2px;transition:background-size .5s var(--k-ease);padding-bottom:2px}
+[dir=rtl] .svc-index b{background-position:100% 100%}
+.svc-index a:hover b,.svc-index a:focus-visible b{background-size:100% 2px}
+.svc-index small{grid-column:2;color:var(--mute);font-size:.95rem}
+@media (min-width:900px){.intro--svc{grid-template-columns:1fr 1fr;gap:clamp(40px,6vw,100px);align-items:start}.intro--svc .svc-index{margin-top:14px}}
+
+/* type-only CTA band (Fannan r2) */
+.band--type .band__in{grid-template-columns:1fr}
+.band__phone{display:inline-block;font:900 clamp(2.8rem,7vw,6rem)/1 "Nunito Sans",system-ui,sans-serif;font-stretch:85%;letter-spacing:-.02em;color:#fff;text-decoration:none;margin:18px 0 22px;padding-bottom:6px;background:linear-gradient(var(--green),var(--green)) no-repeat 0 100%/0 5px;transition:background-size .6s var(--k-ease)}
+[dir=rtl] .band__phone{background-position:100% 100%}
+.band__phone:hover,.band__phone:focus-visible{background-size:100% 5px}
+.band__hours{font-size:clamp(1.05rem,1.4vw,1.25rem);color:#e8f0fb}
+
+/* footer name smaller (Fannan r2) */
+.ft__big{font-size:clamp(3rem,8vw,6rem)}
+@media (min-width:900px){
+  .hero--band{padding-top:22px}
+  .hero--band .hero__photo{max-height:max(520px,calc(100vh - 320px))}
+  :lang(ar) .hero--band .hero__photo{max-height:max(520px,calc(100vh - 330px))}
+  .hero--band .hero__bar{margin-top:16px;padding-top:14px}
+}
+:lang(ar) .hero--band{--nm:clamp(4rem,19vw,9rem)}

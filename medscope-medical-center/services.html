@@ -44,12 +44,12 @@
 </header>
 
 <main id="main">
-<section class="intro" aria-labelledby="intro-h">
+<section class="intro intro--svc" aria-labelledby="intro-h">
+  <div>
   <h1 id="intro-h"><span class="ms-mask"><span class="k-split__word" style="--i:0">Treatments</span></span></h1>
   <p class="k-split__fade" style="--i:1">Every department at Medscope, what it treats and how it works. Not sure which one you need? Call 03 780 3844 and tell us what's wrong; we'll point you to the right therapist.</p>
-  <nav class="toc k-split__fade" style="--i:2" aria-label="Departments on this page">
-    <a href="#physio">Physiotherapy</a><a href="#spine">Back and spine</a><a href="#ot">Occupational therapy</a><a href="#speech">Speech therapy</a><a href="#orthotics">Orthotics and prosthetics</a><a href="#gp">General medicine</a>
-  </nav>
+  </div>
+  <nav class="svc-index k-split__fade" style="--i:2" aria-label="Departments on this page"><ol><li><a href="#physio"><span class="n">01</span><b>Physiotherapy</b><small>17 rooms, men's and women's sections</small></a></li><li><a href="#spine"><span class="n">02</span><b>Back and spine</b><small>Spine mobilization and decompression unit</small></a></li><li><a href="#ot"><span class="n">03</span><b>Occupational therapy</b><small>3 rooms, plus hand rehabilitation</small></a></li><li><a href="#speech"><span class="n">04</span><b>Speech therapy</b><small>3 rooms, Arabic-speaking therapists</small></a></li><li><a href="#orthotics"><span class="n">05</span><b>Orthotics and prosthetics</b><small>Made in our own workshop</small></a></li><li><a href="#gp"><span class="n">06</span><b>General medicine</b><small>A female GP who sees men and women</small></a></li></ol></nav>
 </section>
 
 <section class="dept" id="physio" aria-labelledby="physio-h">
@@ -141,14 +141,13 @@
   <figure class="dept__ph"><div data-reveal="clip" style="overflow:hidden;border-radius:12px"><img src="img/reception.webp" alt="The reception at Medscope with its front desk and waiting chairs" loading="lazy" width="2400" height="1800"></div><figcaption>Reception, where every visit starts</figcaption></figure>
 </section>
 
-<section class="band" aria-labelledby="cta-h">
+<section class="band band--type" aria-labelledby="cta-h">
   <div class="band__in">
     <div class="band__copy">
       <h2 class="h2" id="cta-h" data-reveal="lines">Not sure where to start?</h2>
-      <p data-reveal>Call reception and tell us what's wrong. We're open Saturday to Thursday, 9am to 9pm.</p>
-      <a class="k-btn" data-k-magnetic="0.25" href="tel:+97137803844">Call 03 780 3844 <span class="k-arrow" aria-hidden="true">→</span></a>
+      <a class="band__phone" href="tel:+97137803844" data-reveal>03 780 3844</a>
+      <p class="band__hours" data-reveal data-reveal-delay="100">Call reception and tell us what's wrong. Saturday to Thursday, 9am to 9pm.</p>
     </div>
-    <figure class="band__ph" data-reveal="clip"><img src="img/reception-wide.webp" alt="The Medscope reception and the corridor to the treatment rooms" loading="lazy"></figure>
   </div>
 </section>
 </main>
