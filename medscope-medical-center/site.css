@@ -839,3 +839,8 @@ a{color:inherit}
 :lang(ar) .k-story__step h3{font-size:clamp(1.6rem,3vw,2.4rem)}
 :lang(ar) .k-split__word{transform-origin:100% 100%}
 :lang(ar) .ltr{direction:ltr;unicode-bidi:isolate}
+/* tap targets */
+.hd__logo{min-height:44px;display:flex;align-items:center}
+.ft a{min-height:44px;display:inline-flex;align-items:center;padding-block:0}
+.hero__meta a{display:inline-flex;align-items:center;min-height:44px}
+.k-acc__body .more a,.k-visit__email a{min-height:44px;align-items:center}
