@@ -346,3 +346,17 @@ html:lang(ar) .about-txt .prose p:first-child{line-height:1.7}
 .how-lbl{display:block;color:var(--teal-d);margin-bottom:14px}
 html:lang(ar) .prose--how .how-lead{line-height:1.7}
 .k-visit__map{background-image:linear-gradient(rgba(20,32,47,.45),rgba(20,32,47,.45)),url(img/route.webp);background-position:center 85%;background-size:cover}
+/* ---- Fannan round 2 ---- */
+.hero .k-seq__frame img{transform:scale(1);transition:transform 0s 1.3s}
+.hero .k-seq__frame.is-on img{transform:scale(1.06);transition:transform 4.6s linear}
+@media (prefers-reduced-motion:reduce){.hero .k-seq__frame img,.hero .k-seq__frame.is-on img{transform:none;transition:none}}
+.band--pg{height:46vh;min-height:320px}
+.band--pg img{object-position:50% 50%}
+@media (max-width:900px){
+  .band--pg{height:auto;min-height:0;aspect-ratio:4/3}
+  .pg-hero{padding-top:36px;padding-bottom:28px}
+  .pg-idx{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;gap:8px;margin-inline:calc(-1*var(--pad));padding-inline:var(--pad);margin-top:24px}
+  .pg-idx::-webkit-scrollbar{display:none}
+  .pg-idx a{flex:none;border:1px solid rgba(255,255,255,.35);border-radius:2px;padding:0 14px;white-space:nowrap}
+  .gm__fig{max-width:260px}
+}

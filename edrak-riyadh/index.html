@@ -40,12 +40,14 @@
   </div>
   <div class="hero__frame" data-reveal="clip">
     <section class="k-seq" data-k-seq data-k-seq-ms="4600" aria-label="Our work">
-      <figure class="k-seq__frame is-on" data-k-seq-frame data-cap="Laying underground power cables"><img src="img/trench.webp" alt="Crew laying four underground power cables in a sand trench" fetchpriority=high width="1800" height="2400" style="object-position:50% 65%"></figure><figure class="k-seq__frame" data-k-seq-frame data-cap="Cable route beside the road"><img src="img/route.webp" alt="Long cable trench beside a road, lined with barriers" loading=lazy width="1800" height="2400" style="object-position:50% 60%"></figure><figure class="k-seq__frame" data-k-seq-frame data-cap="Finished MV hall"><img src="img/mv-hall.webp" alt="Finished MV hall with epoxy floor and cable trays" loading=lazy width="2280" height="1276" style="object-position:50% 50%"></figure><figure class="k-seq__frame" data-k-seq-frame data-cap="Standby generator room"><img src="img/gen-room.webp" alt="Standby diesel generator in a plant room" loading=lazy width="2400" height="1351" style="object-position:50% 50%"></figure><figure class="k-seq__frame" data-k-seq-frame data-cap="Switchgear room"><img src="img/swgr-room.webp" alt="Switchgear room with grated cable floor" loading=lazy width="2400" height="1350" style="object-position:70% 50%"></figure>
+      <figure class="k-seq__frame is-on" data-k-seq-frame data-cap="Finished MV hall"><img src="img/mv-hall.webp" alt="Finished MV hall with epoxy floor and cable trays" fetchpriority=high width="2280" height="1276" style="object-position:50% 50%"></figure><figure class="k-seq__frame" data-k-seq-frame data-cap="Switchgear room"><img src="img/swgr-crop.webp" alt="Switchgear room with grated cable floor" loading=lazy width="1560" height="1350" style="object-position:50% 55%"></figure><figure class="k-seq__frame" data-k-seq-frame data-cap="Standby generator room"><img src="img/gen-room.webp" alt="Standby diesel generator in a plant room" loading=lazy width="2400" height="1351" style="object-position:50% 50%"></figure><figure class="k-seq__frame" data-k-seq-frame data-cap="Cable route beside the road"><img src="img/route.webp" alt="Long cable trench beside a road, lined with barriers" loading=lazy width="1800" height="2400" style="object-position:50% 40%"></figure><figure class="k-seq__frame" data-k-seq-frame data-cap="Laying underground power cables"><img src="img/trench.webp" alt="Crew laying four underground power cables in a sand trench" loading=lazy width="1800" height="2400" style="object-position:50% 65%"></figure>
       <div class="k-seq__ui">
-        <div class="k-seq__cap" aria-live="polite"><span data-k-seq-cap>Laying underground power cables</span><span class="k-seq__count" data-k-seq-count>01 / 05</span></div>
+        <div class="k-seq__cap" aria-live="polite"><span data-k-seq-cap>Finished MV hall</span><span class="k-seq__count" data-k-seq-count>01 / 05</span></div>
         <div class="k-seq__bars" data-k-seq-bars></div>
       </div>
     </section>
+    <script>/* phones: open on the trench photo (portrait) instead of the landscape MV hall */
+(function(){if(!matchMedia('(max-width:900px)').matches)return;var s=document.querySelector('.hero [data-k-seq]'),f=s.querySelectorAll('[data-k-seq-frame]'),t=f[f.length-1],c=s.querySelector('[data-k-seq-cap]');f[0].classList.remove('is-on');t.classList.add('is-on');var i=t.querySelector('img');i.removeAttribute('loading');i.setAttribute('fetchpriority','high');f[0].querySelector('img').setAttribute('loading','lazy');s.insertBefore(t,f[0]);if(c)c.textContent=t.getAttribute('data-cap')})();</script>
     <a class="dock" href="#register"><span class="mono">Latest on our register</span><b>110kV underground cable circuit, Madinah</b><span class="d">Saudi Electricity Company · Oct 2024 – Dec 2026</span> <span class="k-arrow" aria-hidden="true">→</span></a>
   </div>
 </section>
@@ -61,7 +63,7 @@
   <ul><li>Substation construction</li><li>Substation modification works</li><li>New electrical installation works</li><li>Overhead and underground transmission lines</li></ul>
 </article><article class="bus__col" data-reveal data-reveal-delay="120">
   <span class="mono">02</span><h3>Civil works</h3>
-  <div class="bus__fig k-zoom"><img src="img/night-substation.webp" alt="Substation building at night" loading="lazy" width="1600" height="1200"></div>
+  <div class="bus__fig k-zoom"><img src="img/building.webp" alt="Substation building in daylight, lined with palm trees" loading="lazy" width="1600" height="1200"></div>
   <ul><li>Substation buildings</li><li>Power houses</li><li>Other government and private-sector buildings</li></ul>
 </article><article class="bus__col" data-reveal data-reveal-delay="240">
   <span class="mono">03</span><h3>Testing works</h3>
