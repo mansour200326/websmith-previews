@@ -324,3 +324,4 @@ html:lang(ar) .about-txt .prose p:first-child{line-height:1.7}
 @media (max-width:899px){.k-visit__map{min-height:240px}}
 .pg-idx a .mono{color:#7FDCE2}
 @media (max-width:900px){.foot li a,.foot li span{min-height:44px}}
+.foot li a{min-width:44px}
