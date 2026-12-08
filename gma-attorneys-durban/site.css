@@ -372,3 +372,20 @@ a{color:inherit}
 .band--court img{object-position:50% 52%}
 .band__cap{padding:3px 8px;background:rgba(6,12,30,.6);text-shadow:none}
 .start__ph figcaption a{color:inherit}
+/* ---- r2 (Fannan) ---- */
+@media (min-width:901px){.hero__ph img{inset:auto;left:-12%;top:-18%;width:125%;height:125%;object-position:50% 50%}}
+@media (max-width:900px){.hero__ph img{left:0;top:0;width:100%;height:100%;object-position:50% 55%}}
+.start__ph{aspect-ratio:4/5;position:sticky;top:calc(var(--hd) + 32px);overflow:hidden}
+.start__ph img{top:-8%;height:116%;object-position:58% 50%}
+@media (max-width:900px){.start__ph{position:relative;top:0;aspect-ratio:3/2}}
+@media (min-width:900px){.k-visit__map{align-self:stretch;height:auto;max-height:none;position:relative;top:auto;overflow:visible}}
+.k-visit__map{display:block}
+.mapcard{position:relative;inset:auto}
+@media (min-width:900px){.mapcard{position:sticky;top:calc(var(--hd) + 30px);min-height:min(640px,calc(100vh - var(--hd) - 60px))}}
+@media (max-width:899px){.mapcard{min-height:420px}}
+.mapcard__btn{background:none;border:0;padding:0;font:600 1rem var(--body);cursor:pointer;margin-top:4px}
+.k-visit__map>button{display:none}
+.cap-s{display:none}
+@media (max-width:600px){.band__cap{font-size:.72rem;white-space:nowrap;right:12px}.cap-l{display:none}.cap-s{display:inline}.band--court img{object-position:50% 30%}}
+.hero__ph img{max-width:none}
+.k-visit__map .mapcard__btn{position:static;background:none;color:#fff;box-shadow:none;padding:0;min-height:44px;border-radius:0;display:inline-flex;align-items:center;font:600 1rem var(--body)}
