@@ -29,7 +29,7 @@
     <a class="hd__call" href="tel:+19374342885" data-k-magnetic="0.2"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg><span class="k-roll"><span data-text="(937) 434-2885">(937) 434-2885</span></span></a>
   </div>
   <nav class="mnav" aria-label="Main (mobile)">
-    <a href="index.html" aria-current="page">Home</a><a href="services.html">Practices</a><a href="about.html">Our lawyers</a><a href="#reviews">Reviews</a><a href="#visit">Contact</a>
+    <a class="mnav__home" href="index.html" aria-current="page">Home</a><a href="services.html">Practices</a><a href="about.html">Our lawyers</a><a href="#reviews">Reviews</a><a href="#visit">Contact</a>
   </nav>
 </header>
 
@@ -37,14 +37,19 @@
 <!-- HERO: their logo lockup (three surnames over hairlines, "Attorneys at Law") set at display size; each rule
      carries that partner's role. Partners' own studio photo opens beside it. -->
 <section class="hero" aria-labelledby="hero-h">
-  <div class="hero__type">
     <h1 class="lock" id="hero-h">
       <span class="lock__row" style="--i:0"><span class="lock__mask"><span class="lock__w" style="--i:0">Miller,</span></span><span class="lock__role" aria-hidden="true">Michael Miller<br>Partner</span></span>
       <span class="lock__row" style="--i:1"><span class="lock__mask"><span class="lock__w" style="--i:1">Westwood</span></span><span class="lock__role" aria-hidden="true">Cynthia Westwood<br>Partner</span></span>
       <span class="lock__row" style="--i:2"><span class="lock__mask"><span class="lock__w" style="--i:2"><em>&amp;</em>Brush</span></span><span class="lock__role" aria-hidden="true">Michael Brush<br>Managing Partner</span></span>
       <span class="lock__sub hero__fade" style="--i:0">Attorneys at Law</span>
     </h1>
-    <p class="hero__lead hero__fade" style="--i:1">We're a Centerville law firm on Dayton's south side. We defend criminal and OVI charges, handle divorce, custody and adoptions, and take on the insurance companies after you've been hurt. <b>Real estate and business cases too.</b></p>
+  <figure class="hero__photo">
+    <div class="hero__img"><img src="img/partners.webp" alt="Michael Miller, Cynthia Westwood and Michael Brush standing together in suits" width="2200" height="1687" fetchpriority="high"></div>
+    <figcaption>Michael Miller, Cynthia Westwood and Michael Brush</figcaption>
+  </figure>
+  <div class="hero__body">
+    <p class="hero__lead hero__fade lead-d" style="--i:1">We're a Centerville law firm on Dayton's south side. We defend criminal and OVI charges, handle divorce, custody and adoptions, and take on the insurance companies after you've been hurt. <b>Real estate and business cases too.</b></p>
+    <p class="hero__lead hero__fade lead-m" style="--i:1">Criminal and OVI defense, family law and injury claims, from our Centerville office on Dayton's south side.</p>
     <div class="hero__acts hero__fade" style="--i:2">
       <a class="k-btn" href="tel:+19374342885" data-k-magnetic>Call (937) 434-2885 <span class="k-arrow" aria-hidden="true">→</span></a>
       <p>Consultations for criminal, OVI and injury cases are free.</p>
@@ -55,10 +60,6 @@
       <span class="badge" data-open-badge hidden><i></i><span>Open now</span></span>
     </div>
   </div>
-  <figure class="hero__photo">
-    <img src="img/partners.webp" alt="Michael Miller, Cynthia Westwood and Michael Brush standing together in suits" width="2200" height="1687" fetchpriority="high">
-    <figcaption>Michael Miller, Cynthia Westwood and Michael Brush</figcaption>
-  </figure>
 </section>
 
 <!-- THE OTHER SIDE: their real backgrounds, written as one statement with inline portraits -->
@@ -87,30 +88,35 @@
     </div>
     <div class="cols" data-reveal data-reveal-stagger>
       <a class="col" href="services.html#criminal">
+        <span class="col__faces"><img src="img/brush.webp" alt="" width="44" height="44" loading="lazy"><img src="img/miller.webp" alt="" width="44" height="44" loading="lazy"><span class="vh">Handled by Michael Brush and Michael Miller</span></span>
         <span class="col__n">01</span><span class="col__w"><span>Criminal <em>&amp;</em> OVI</span></span>
         <span class="col__line">Traffic offenses, OVI, drug possession, theft, juvenile cases, through to felony trials.</span>
         <span class="col__more">We explain every option before you decide, investigate the facts ourselves and build the defense from there. Free consultation.</span>
         <span class="col__go">Criminal &amp; OVI <span class="k-arrow" aria-hidden="true">→</span></span>
       </a>
       <a class="col" href="services.html#family">
+        <span class="col__faces"><img src="img/westwood.webp" alt="" width="44" height="44" loading="lazy"><img src="img/miller.webp" alt="" width="44" height="44" loading="lazy"><span class="vh">Handled by Cynthia Westwood and Michael Miller</span></span>
         <span class="col__n">02</span><span class="col__w"><span>Family</span></span>
         <span class="col__line">Divorce and dissolution, custody, parenting time, child support, adoptions.</span>
         <span class="col__more">Including high-asset divorces, and private, step-parent and agency adoptions.</span>
         <span class="col__go">Family law <span class="k-arrow" aria-hidden="true">→</span></span>
       </a>
       <a class="col" href="services.html#injury">
+        <span class="col__faces"><img src="img/brush.webp" alt="" width="44" height="44" loading="lazy"><img src="img/miller.webp" alt="" width="44" height="44" loading="lazy"><img src="img/walker.webp" alt="" width="44" height="44" loading="lazy"><span class="vh">Handled by Michael Brush and Michael Miller and Joseph W. Walker</span></span>
         <span class="col__n">03</span><span class="col__w"><span>Injury</span></span>
         <span class="col__line">Car accidents, dog bites, product liability, wrongful death, medical negligence.</span>
         <span class="col__more">Our lawyers used to work for insurance companies. Now we take them on for you. Free consultation.</span>
         <span class="col__go">Personal injury <span class="k-arrow" aria-hidden="true">→</span></span>
       </a>
       <a class="col" href="services.html#real-estate">
+        <span class="col__faces"><img src="img/miller.webp" alt="" width="44" height="44" loading="lazy"><span class="vh">Handled by Michael Miller</span></span>
         <span class="col__n">04</span><span class="col__w"><span>Property</span></span>
         <span class="col__line">Evictions, partitions, foreclosures, closings and real estate disputes.</span>
         <span class="col__more">We act for homeowner and condominium associations and housing cooperatives across the area.</span>
         <span class="col__go">Real estate <span class="k-arrow" aria-hidden="true">→</span></span>
       </a>
       <a class="col" href="services.html#business">
+        <span class="col__faces"><img src="img/miller.webp" alt="" width="44" height="44" loading="lazy"><span class="vh">Handled by Michael Miller</span></span>
         <span class="col__n">05</span><span class="col__w"><span>Business</span></span>
         <span class="col__line">Contract disputes, collections, non-competes, partner and shareholder fights.</span>
         <span class="col__more">Practical, cost-effective answers for businesses large and small, in court when it has to be.</span>
@@ -140,7 +146,7 @@
 <section class="sec" aria-labelledby="law-h" style="border-top:1px solid var(--line)">
   <div class="wrap">
     <div class="sec__head">
-      <h2 class="h2" id="law-h" data-reveal="lines">Four lawyers, <em>one office</em></h2>
+      <h2 class="h2" id="law-h" data-reveal="lines">Four lawyers, one office</h2>
       <p data-reveal>You'll meet the lawyer who handles your case, not a call center. Their full backgrounds, bar admissions and honors are on <a class="k-link k-link--under" href="about.html">Our lawyers</a>.</p>
     </div>
     <div class="team" data-reveal-stagger>
@@ -223,6 +229,10 @@
     </div>
   </div>
   <div class="k-visit__map" data-k-map data-k-map-tap data-src="https://www.google.com/maps?q=7700+Paragon+Road,+Centerville,+OH+45459&amp;z=15&amp;output=embed">
+    <div class="mapph" aria-hidden="true">
+      <svg viewBox="0 0 600 600" preserveAspectRatio="xMidYMid slice"><g fill="none" stroke="#3a3d41" stroke-width="1"><path d="M-20 140 C 150 150 300 120 620 170"/><path d="M-20 330 L 620 300"/><path d="M-20 470 C 200 480 380 440 620 500"/><path d="M120 -20 L 150 620"/><path d="M330 -20 C 320 200 360 380 340 620"/><path d="M480 -20 L 500 620"/><path d="M-20 60 L 230 320"/></g><circle cx="335" cy="305" r="6" fill="#93bdd3"/></svg>
+      <p>7700 Paragon Road<br>Suite A<br>Centerville 45459</p>
+    </div>
     <button type="button">Show the map</button>
   </div>
 </section>
