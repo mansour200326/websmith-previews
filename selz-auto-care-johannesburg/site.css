@@ -860,8 +860,8 @@ a{color:inherit}
   .hero .k-seq__ui{inset:0 0 auto 0;padding:12px 20px 0}
   .hero .k-seq__cap{margin-bottom:8px}
   .hero h1{grid-row:1;grid-column:1;align-self:end;z-index:3;position:relative;font-size:clamp(3.2rem,15vw,4.6rem);padding:0 20px 18px;background:linear-gradient(transparent,rgba(20,20,20,.85));pointer-events:none}
-  .hero__rule,.hero__lead,.hero__act,.hero__foot{margin-inline:20px}
-  .hero__rule{margin-top:0;margin-bottom:16px;height:5px}
+  .hero .hero__rule,.hero .hero__lead,.hero .hero__act,.hero .hero__foot{margin-inline:20px}
+  .hero .hero__rule{margin-top:0;margin-bottom:16px;height:5px}
   .hero__lead .ld{display:none}.hero__lead .lm{display:inline}
   .hero__lead{font-size:1.02rem;line-height:1.5}
   .hero__act{margin-top:18px;gap:6px 20px}
