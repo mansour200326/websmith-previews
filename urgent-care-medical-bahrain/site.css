@@ -352,3 +352,4 @@ bdi{unicode-bidi:isolate}
 .treat__more[hidden]{display:none}
 .find .k-visit__map{place-items:end start;padding:16px}
 .map-credit{bottom:auto;top:8px}
+[dir=rtl] .k-visit tr.is-today td:first-child::after{content:" · اليوم"}
