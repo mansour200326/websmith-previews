@@ -230,7 +230,7 @@ bdi{unicode-bidi:isolate}
 .find .k-visit tr.is-today td{color:var(--orange-d)}
 .find .k-visit__acts a{border-radius:6px;min-height:52px}
 .find .k-visit__go:hover{background:var(--orange);color:var(--ink)}
-.find .k-visit__map{border-radius:14px;overflow:hidden;min-height:min(560px,70vh);background:var(--paper)}
+.find .k-visit__map{border-radius:14px;overflow:hidden;min-height:min(560px,70vh);background:var(--paper) url(img/map.webp) center/cover}
 .find .k-visit__map button{border-radius:6px;min-height:48px}
 .find__999{margin-top:26px;padding:16px 18px;border-inline-start:4px solid var(--orange);background:var(--paper);font-size:.98rem}
 @media (max-width:860px){.find .k-visit{grid-template-columns:1fr}.find .k-visit__map{min-height:340px}}
@@ -320,7 +320,6 @@ bdi{unicode-bidi:isolate}
 
 /* ---------- round 1 (Fannan) ---------- */
 .nw,bdi{white-space:nowrap}
-.hero__photo img{filter:contrast(1.03)}
 .pg-intro__grid{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:30px clamp(30px,5vw,80px);align-items:end}
 .pg-toc ol{border-top:2px solid var(--ink)}
 .pg-toc li{border-bottom:1px solid var(--line)}
@@ -350,3 +349,6 @@ bdi{unicode-bidi:isolate}
 .k-visit__map{position:relative}
 .map-credit{position:absolute;inset-inline-end:10px;bottom:8px;font-size:.72rem;color:#3d4757;background:rgba(255,255,255,.85);padding:2px 6px;border-radius:3px}
 .visit-home__steps li>span{display:block}
+.treat__more[hidden]{display:none}
+.find .k-visit__map{place-items:end start;padding:16px}
+.map-credit{bottom:auto;top:8px}
