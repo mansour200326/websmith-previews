@@ -49,12 +49,11 @@ a{color:inherit}
 
 /* ---------- hero ---------- */
 .hero{position:relative;padding:clamp(28px,5vw,64px) 0 clamp(40px,6vw,80px);overflow:hidden}
-.hero__name{font:800 clamp(2.5rem,11.6vw,11.4rem)/.84 var(--k-display);letter-spacing:-.05em;position:relative;padding-inline:var(--pad);max-width:1600px;margin:0 auto}
+.hero__name{color:var(--indigo-d);font:800 clamp(2.5rem,11.6vw,11.4rem)/.84 var(--k-display);letter-spacing:-.05em;position:relative;padding-inline:var(--pad);max-width:1600px;margin:0 auto}
 .hero__name .ln{display:block;overflow:hidden;padding-bottom:.06em}
 .hero__name .ln>span{display:block}
 .hero__name .ln--1{padding-inline-start:clamp(70px,19vw,330px)}
 .hero__name .ln--2{padding-inline-start:clamp(26px,3.2vw,48px)}
-.hero__name .ln--2{color:var(--indigo)}
 /* compass lines from the logo (thin cross with arrowheads) */
 .cmp{position:absolute;pointer-events:none;color:var(--indigo)}
 .cmp i{position:absolute;background:currentColor;display:block}
@@ -70,7 +69,6 @@ a{color:inherit}
 .hero__row{display:grid;gap:28px;margin-top:clamp(44px,6vw,80px);padding-inline:var(--pad);max-width:1600px;margin-inline:auto}
 .hero__txt{max-width:34em;display:flex;flex-direction:column;gap:22px}
 .hero__sub{font:700 clamp(1.25rem,2.2vw,1.7rem)/1.15 var(--k-display);letter-spacing:-.02em}
-.hero__sub span{color:var(--maroon)}
 .hero__lead{font-size:1.08rem;color:var(--mute)}
 .hero__acts{display:flex;flex-wrap:wrap;align-items:center;gap:14px 22px}
 .hero__acts .k-btn{background:var(--indigo)}
@@ -109,7 +107,7 @@ a{color:inherit}
 /* ---------- intro / no referral ---------- */
 .intro{display:grid;gap:clamp(30px,5vw,70px)}
 .intro__big{font:600 clamp(1.6rem,3.3vw,2.75rem)/1.18 var(--k-display);letter-spacing:-.025em;max-width:22em}
-.intro__big strong{font-weight:800;color:var(--indigo)}
+.intro__big strong{font-weight:800}
 .intro__side{display:grid;gap:22px;align-content:start}
 .intro__side figure{overflow:hidden;aspect-ratio:4/3}
 .intro__side img{width:100%;height:100%;object-fit:cover}
@@ -220,8 +218,7 @@ a{color:inherit}
 
 /* ---------- inner pages ---------- */
 .pintro{padding:clamp(50px,8vw,110px) 0 clamp(36px,5vw,60px);border-bottom:1px solid var(--line);position:relative}
-.pintro h1{font:800 clamp(3rem,10vw,9rem)/.86 var(--k-display);letter-spacing:-.05em}
-.pintro h1 span{color:var(--indigo)}
+.pintro h1{color:var(--indigo-d);font:800 clamp(3rem,10vw,9rem)/.86 var(--k-display);letter-spacing:-.05em}
 .pintro p{max-width:36em;color:var(--mute);font-size:1.12rem;margin-top:26px}
 .pintro .cmp--h{bottom:-7px}
 .svc-index{display:flex;flex-wrap:wrap;gap:6px 8px;margin-top:30px}
