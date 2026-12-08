@@ -289,3 +289,9 @@ html[lang=ar] .svc summary h3{letter-spacing:0;line-height:1.5}
   .k-js .svc[open] .svc__body{animation:none}
 }
 .ar[lang=en],[lang=en] .ar[lang=en]{font-family:"Figtree",system-ui,sans-serif}
+.pghead{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,360px);column-gap:clamp(30px,5vw,80px);align-items:end}
+.pghead>*{grid-column:1}
+.pghead .pghead__aside{grid-column:2;grid-row:1 / span 3;align-self:end;border:1px solid var(--line);border-radius:14px;padding:24px;display:grid;gap:14px;justify-items:start}
+.pghead__aside .status{margin-top:0}
+.pghead__aside p{color:var(--mute);font-size:.98rem}
+@media (max-width:860px){.pghead{grid-template-columns:minmax(0,1fr)}.pghead .pghead__aside{grid-column:1;grid-row:auto;margin-top:26px}}
