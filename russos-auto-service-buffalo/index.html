@@ -9,7 +9,6 @@
 <script>document.documentElement.classList.add('k-js')</script>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,400..800&display=swap" rel="stylesheet">
-<link rel="preload" as="image" href="img/floor.webp" fetchpriority="high">
 <link rel="stylesheet" href="kit.css">
 <link rel="stylesheet" href="site.css">
 </head>
@@ -32,34 +31,30 @@
 </header>
 
 <main id="main">
-<!-- HERO: kit 02 split-type idea + kit 03 sequence (their own photos only). -->
+<!-- HERO: type-led (r1). Name/slogan full width, lead + meta, then a contact sheet of three own photos. -->
 <section class="hero" aria-labelledby="hero-h">
-  <div class="hero__type">
-    <h1 id="hero-h"><span class="ln"><span style="--i:0">Day care</span></span><span class="ln"><span style="--i:1">for your</span></span><span class="ln"><span style="--i:2">car.</span></span></h1>
-    <p class="hero__lead hero__fade" style="--i:0"><b>Russo's Auto Service</b> fixes, paints and details cars, trucks and vans, domestic and import, at 198 Oak Street in downtown Buffalo. Open since 1982.</p>
-    <div class="hero__acts hero__fade" style="--i:1">
-      <a class="k-btn" href="tel:+17168550490" data-k-magnetic>Call (716) 855-0490 <span class="k-arrow" aria-hidden="true">→</span></a>
-      <a class="tlink" href="https://www.google.com/maps/dir/?api=1&amp;destination=198+Oak+St,+Buffalo,+NY+14203" target="_blank" rel="noopener">Directions to Oak Street <span class="k-arrow" aria-hidden="true">→</span></a>
-    </div>
-  </div>
-  <div class="hero__media">
-    <section class="k-seq" data-k-seq data-k-seq-ms="4200" aria-label="Photos of the shop">
-      <figure class="k-seq__frame is-on" data-k-seq-frame data-cap="The shop floor, 198 Oak Street"><img src="img/floor.webp" alt="Russo's shop floor: a white Corvette, a Land Rover and other cars on blue two-post lifts, tires racked on the back wall" fetchpriority="high" width="2000" height="1200"></figure>
-      <figure class="k-seq__frame" data-k-seq-frame data-cap="Oak Street, under the maroon awning" style="--op:62% 50%"><img src="img/shopfront.webp" alt="The Russo's Auto Service building on Oak Street, red brick front and grey steel garage with the Russo's sign" loading="lazy" width="2000" height="1200"></figure>
-      <figure class="k-seq__frame" data-k-seq-frame data-cap="Collision bay, Car-O-Liner frame machine" style="--op:40% 50%"><img src="img/caroliner.webp" alt="A silver SUV with rear damage clamped to the yellow Car-O-Liner frame machine in the collision bay" loading="lazy" width="1400" height="1047"></figure>
-      <figure class="k-seq__frame" data-k-seq-frame data-cap="Outside the bay door, after a detail" style="--op:50% 70%"><img src="img/bay-door.webp" alt="A red Ferrari and a black Porsche 911 convertible parked outside Russo's bay door" loading="lazy" width="1600" height="1200"></figure>
-      <div class="k-seq__ui">
-        <div class="k-seq__cap" aria-live="polite"><span data-k-seq-cap>The shop floor, 198 Oak Street</span><span class="k-seq__count" data-k-seq-count>01 / 04</span></div>
-        <div class="k-seq__bars" data-k-seq-bars></div>
+  <h1 id="hero-h"><span class="ln"><span style="--i:0">Day care<i class="hd-d"> for</i></span></span><span class="ln"><span style="--i:1"><i class="hd-m">for </i>your car.</span></span></h1>
+  <div class="hero__row">
+    <div class="hero__type">
+      <p class="hero__lead hero__fade" style="--i:0"><b>Russo's Auto Service</b> fixes, paints and details cars, trucks and vans, domestic and import, at 198 Oak Street in downtown Buffalo. Open since 1982.</p>
+      <div class="hero__acts hero__fade" style="--i:1">
+        <a class="k-btn" href="tel:+17168550490" data-k-magnetic>Call (716) 855-0490 <span class="k-arrow" aria-hidden="true">→</span></a>
+        <a class="tlink" href="https://www.google.com/maps/dir/?api=1&amp;destination=198+Oak+St,+Buffalo,+NY+14203" target="_blank" rel="noopener">Directions to Oak Street <span class="k-arrow" aria-hidden="true">→</span></a>
       </div>
-    </section>
-    <span class="hero__vert" aria-hidden="true">198 Oak Street · Buffalo, New York 14203</span>
+    </div>
+    <dl class="hero__meta hero__fade" style="--i:2">
+      <div><dt>Hours</dt><dd>Mon–Fri 7:30am–5pm<br><span class="badge" data-open-badge hidden><i></i><span>Open now</span></span></dd></div>
+      <div><dt>Shop</dt><dd>198 Oak Street<br>Buffalo, NY 14203</dd></div>
+      <div><dt>Google</dt><dd>4.7 from 150 reviews</dd></div>
+      <div><dt>Call</dt><dd><a href="tel:+17168550490">(716) 855-0490</a></dd></div>
+    </dl>
   </div>
-  <dl class="hero__meta hero__fade" style="--i:2">
-    <div><dt>Hours</dt><dd>Mon–Fri 7:30am–5pm</dd><dd><span class="badge" data-open-badge hidden><i></i><span>Open now</span></span></dd></div>
-    <div><dt>Shop</dt><dd>198 Oak Street<br>Buffalo, NY 14203</dd></div>
-    <div><dt>Google</dt><dd>4.7 from 150 reviews</dd></div>
-  </dl>
+  <div class="sheet" role="region" aria-label="Photos of the shop" tabindex="0">
+    <figure data-reveal="clip"><img src="img/floor.webp" alt="Russo's shop floor: a white Corvette, a Land Rover and other cars on blue two-post lifts" fetchpriority="high" width="2000" height="1200"><figcaption><b>Service bays</b><span>Repair</span></figcaption></figure>
+    <figure data-reveal="clip" data-reveal-delay="120"><img src="img/caroliner.webp" alt="A silver SUV with rear damage on the yellow Car-O-Liner frame machine" width="1400" height="1047" style="object-position:40% 50%"><figcaption><b>Collision bay</b><span>Car-O-Liner</span></figcaption></figure>
+    <figure data-reveal="clip" data-reveal-delay="240"><img src="img/bay-door.webp" alt="A red Ferrari and a black Porsche 911 outside Russo's bay door" width="1600" height="1200" style="object-position:50% 70%"><figcaption><b>Outside the bay door</b><span>Detailing</span></figcaption></figure>
+  </div>
+  <span class="hero__vert" aria-hidden="true">198 Oak Street · Buffalo, New York 14203</span>
 </section>
 
 <!-- DEPARTMENTS: kit 11 accordion, restyled as giant wide words (Corvette Care reference) -->
@@ -124,7 +119,7 @@
   <div class="k-story__grid">
     <div class="k-story__media" aria-hidden="true">
       <figure class="is-on" data-k-story-media><img src="img/shopfront.webp" alt="" style="object-position:62% 50%"></figure>
-      <figure data-k-story-media><img src="img/floor.webp" alt="" loading="lazy" style="object-position:30% 50%"></figure>
+      <figure data-k-story-media><img src="img/mustang.webp" alt="" loading="lazy" style="object-position:40% 50%"></figure>
       <figure data-k-story-media><img src="img/lift.webp" alt="" loading="lazy" style="object-position:60% 40%"></figure>
       <figure data-k-story-media><img src="img/tire.webp" alt="" loading="lazy"></figure>
       <span class="k-story__prog"></span>
@@ -135,7 +130,7 @@
         <span class="k-story__n">01</span><h3>Call, or just pull in</h3><p>Ring <a href="tel:+17168550490">716-855-0490</a> to book, or pull up on Oak Street. Jack, Karl, Joe or Jeff at the service desk will write it up and ask what you've noticed.</p>
       </article>
       <article class="k-story__step" data-k-story-step>
-        <div class="k-story__inline"><img src="img/floor.webp" alt="Cars on the lifts inside the shop" loading="lazy"></div>
+        <div class="k-story__inline"><img src="img/mustang.webp" alt="A technician leaning into a white Shelby Mustang in the service bay" loading="lazy" style="object-position:40% 50%"></div>
         <span class="k-story__n">02</span><h3>We drive you to work</h3><p>No ride? Our shuttle takes you to work downtown, so the car can stay with us for the day.</p>
       </article>
       <article class="k-story__step" data-k-story-step>
@@ -198,7 +193,6 @@
     <div class="k-drag__btns"><button type="button" data-k-drag-prev aria-label="Previous photo">←</button><button type="button" data-k-drag-next aria-label="Next photo">→</button></div>
   </div>
   <div class="k-drag__track" tabindex="0" role="region" aria-label="Photos of the shop, scroll sideways">
-    <div class="k-drag__card"><div class="k-drag__fig"><img src="img/floor.webp" alt="The shop floor with cars on six lifts" loading="lazy" draggable="false"></div><div class="k-drag__meta"><h3>Service bays</h3><span>Repair</span></div></div>
     <div class="k-drag__card"><div class="k-drag__fig"><img src="img/mustang.webp" alt="A technician leaning into a white Shelby Mustang between the lifts" loading="lazy" draggable="false"></div><div class="k-drag__meta"><h3>Shelby Mustang</h3><span>Repair</span></div></div>
     <div class="k-drag__card"><div class="k-drag__fig"><img src="img/paint.webp" alt="A painter in a white suit spraying a taped-up car door in the paint booth" loading="lazy" draggable="false"></div><div class="k-drag__meta"><h3>Paint booth</h3><span>Collision</span></div></div>
     <div class="k-drag__card"><div class="k-drag__fig"><img src="img/bay-door.webp" alt="A red Ferrari and a black Porsche outside the bay door" loading="lazy" draggable="false"></div><div class="k-drag__meta"><h3>Ferrari and Porsche</h3><span>Detailing</span></div></div>
