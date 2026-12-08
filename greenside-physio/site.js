@@ -137,3 +137,6 @@
       return {"@type":"Question",name:s.textContent.trim(),acceptedAnswer:{"@type":"Answer",text:d.querySelector('.k-faq__a').textContent.trim()}}})});
   });
 })();
+
+/* mobile menu */
+(function(){document.querySelectorAll('[data-menu]').forEach(function(b){b.addEventListener('click',function(){var h=b.closest('.hd'),o=h.classList.toggle('is-open');b.setAttribute('aria-expanded',o?'true':'false');b.setAttribute('aria-label',o?'Close menu':'Open menu')})})})();
