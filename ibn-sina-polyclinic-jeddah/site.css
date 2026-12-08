@@ -329,7 +329,7 @@ html[lang=ar] .docs__name{letter-spacing:0;line-height:1.6}
 /* services floors, four different shapes */
 .floor--wide .floor__body{grid-template-columns:minmax(0,1fr)}
 .floor--wide .floor__ph{position:static;aspect-ratio:21/8}
-.floor--wide .floor__ph img{object-position:40% 22%}
+.floor--wide .floor__ph img{object-position:30% 20%}
 .floor--wide .floor__list{columns:2;column-gap:clamp(24px,4vw,64px)}
 .floor--wide .floor__list>div{break-inside:avoid}
 .floor--right .floor__body{grid-template-columns:1fr minmax(0,380px)}
@@ -346,3 +346,13 @@ html[lang=ar] .docs__name{letter-spacing:0;line-height:1.6}
   .floor--wide .floor__ph{aspect-ratio:16/10}
   .floor--right .floor__ph{order:0}
 }
+
+/* ---- Fannan pass polish ---- */
+.pair{align-items:start;grid-template-columns:1fr 1fr}
+@media (max-width:860px){.pair{grid-template-columns:minmax(0,1fr)}}
+@media (max-width:900px){
+  .map button{inset:auto auto 22px 22px;transform:none}
+  [dir=rtl] .map button{inset:auto 22px 22px auto;transform:none}
+}
+@media (max-width:760px){.hero .k-kb__img{object-position:center 12%}}
+@media (max-width:640px){.docs__name .ar{display:block;white-space:nowrap;margin-inline-start:0}}
