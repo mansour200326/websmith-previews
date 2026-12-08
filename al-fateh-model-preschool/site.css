@@ -441,3 +441,7 @@ html:lang(ar) .k-rv-line{padding-bottom:.35em;margin-bottom:-.35em}
 .hero__meta .nw{white-space:nowrap}
 .k-rv-line{padding-bottom:.2em;margin-bottom:-.2em}
 html:lang(ar) .k-rv-line{padding-bottom:.35em;margin-bottom:-.35em}
+/* polish: map panel */
+.k-visit__map{background:#2f1f4a url(img/clouds.webp) center 30%/cover}
+.k-visit__map::before{content:"";position:absolute;inset:0;background:rgba(36,22,58,.55)}
+.k-visit__map button{z-index:1}
