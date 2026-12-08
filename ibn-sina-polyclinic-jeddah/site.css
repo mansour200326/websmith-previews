@@ -295,3 +295,14 @@ html[lang=ar] .svc summary h3{letter-spacing:0;line-height:1.5}
 .pghead__aside .status{margin-top:0}
 .pghead__aside p{color:var(--mute);font-size:.98rem}
 @media (max-width:860px){.pghead{grid-template-columns:minmax(0,1fr)}.pghead .pghead__aside{grid-column:1;grid-row:auto;margin-top:26px}}
+@media (max-width:760px){
+  .ft__cols li a,.phones a,.lnk{display:inline-flex;align-items:center;min-height:44px}
+  .team__src a{display:inline-block;padding-block:10px}
+}
+@media (max-width:460px){
+  .doc{display:grid;grid-template-columns:60px minmax(0,1fr);column-gap:16px;align-items:center;padding:18px}
+  .doc__mono{grid-row:1 / 3}
+  .doc h3{grid-column:2;align-self:end}
+  .doc p{grid-column:2;margin-top:2px;align-self:start}
+}
+@media (max-width:640px){.mark b{white-space:nowrap;font-size:1rem}.mark{gap:8px}}
