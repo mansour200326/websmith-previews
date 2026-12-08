@@ -10,10 +10,12 @@
     root.style.setProperty('--k-seq-ms',ms+'ms');
     var pad=function(n){return(n<10?'0':'')+n};
     var btns=frames.map(function(f,n){var b=document.createElement('button');b.className='k-seq__bar';b.type='button';b.setAttribute('aria-label','Show photo '+(n+1));b.onclick=function(){go(n,true)};bars.appendChild(b);return b});
+    frames.forEach(function(f,k){if(k){f.setAttribute('aria-hidden','true');f.inert=true}});
     function go(n,user){
       frames[i].classList.remove('is-on');i=(n+frames.length)%frames.length;
       var img=frames[i].querySelector('img');if(img&&img.loading==='lazy')img.loading='eager';
       frames[i].classList.add('is-on');
+      frames.forEach(function(f,k){if(k===i){f.removeAttribute('aria-hidden');f.inert=false}else{f.setAttribute('aria-hidden','true');f.inert=true}});
       btns.forEach(function(b,k){b.classList.toggle('is-done',k<i);b.classList.remove('is-on')});
       void btns[i].offsetWidth;btns[i].classList.add('is-on');
       if(cap)cap.textContent=frames[i].getAttribute('data-cap')||'';
