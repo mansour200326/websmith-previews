@@ -36,11 +36,24 @@
 
 <main id="main">
 <section class="pg-intro wrap" aria-labelledby="pg-h">
-  <h1 id="pg-h"><span class="hm"><span class="pg-l" style="--i:0">Services</span></span></h1>
-  <p class="lede" data-reveal data-reveal-delay="200">Everything we do at the centre on Sheikh Daij Avenue, and at your home or hotel. Walk in Saturday to Thursday, 8am to 9pm, or call 1721 1721 to book a time.</p>
-  <nav class="pg-index" aria-label="On this page" data-reveal data-reveal-delay="300">
-    <a class="k-link" href="#urgent-care">Urgent care</a><a class="k-link" href="#home-visits">Home visits</a><a class="k-link" href="#xray">Lab &amp; X-ray</a><a class="k-link" href="#dental">Dental</a><a class="k-link" href="#checkups">Check-ups</a><a class="k-link" href="#children">Children</a><a class="k-link" href="#pharmacy">Pharmacy &amp; transport</a><a class="k-link" href="#employers">Employers</a>
-  </nav>
+  <div class="pg-intro__grid">
+    <div>
+      <h1 id="pg-h"><span class="hm"><span class="pg-l" style="--i:0">Services</span></span></h1>
+      <p class="lede" data-reveal data-reveal-delay="200">Everything we do at the centre on Sheikh Daij Avenue, and at your home or hotel. Walk in Saturday to Thursday, 8am to 9pm, or call <span class="nw">1721 1721</span> to book a time.</p>
+    </div>
+    <nav class="pg-toc" aria-label="On this page">
+      <ol data-reveal data-reveal-stagger>
+        <li><a href="#urgent-care"><span>01</span>Urgent care <span class="k-arrow" aria-hidden="true">→</span></a></li>
+        <li><a href="#home-visits"><span>02</span>Home &amp; hotel visits <span class="k-arrow" aria-hidden="true">→</span></a></li>
+        <li><a href="#xray"><span>03</span>Lab &amp; X‑ray <span class="k-arrow" aria-hidden="true">→</span></a></li>
+        <li><a href="#children"><span>04</span>Children <span class="k-arrow" aria-hidden="true">→</span></a></li>
+        <li><a href="#dental"><span>05</span>Dental clinic <span class="k-arrow" aria-hidden="true">→</span></a></li>
+        <li><a href="#checkups"><span>06</span>Check-ups <span class="k-arrow" aria-hidden="true">→</span></a></li>
+        <li><a href="#pharmacy"><span>07</span>Pharmacy &amp; transport <span class="k-arrow" aria-hidden="true">→</span></a></li>
+        <li><a href="#employers"><span>08</span>Employer services <span class="k-arrow" aria-hidden="true">→</span></a></li>
+      </ol>
+    </nav>
+  </div>
 </section>
 
 <div class="wrap">
@@ -56,17 +69,17 @@
         <li>Foreign bodies in the ear, nose or skin</li>
         <li>Rashes, bites, allergies and asthma</li>
       </ul>
-      <div class="acts" data-reveal><a class="btn" href="tel:+97317211721" data-k-magnetic="0.25">Call 1721 1721</a><a class="txtlink k-link k-link--under" href="index.html#treat">The full list of what we treat <span class="k-arrow" aria-hidden="true">→</span></a></div>
+      <div class="acts" data-reveal><a class="btn" href="tel:+97317211721" data-k-magnetic="0.25">Call <span class="nw">1721 1721</span></a><a class="txtlink k-link k-link--under" href="./#treat">The full list of what we treat <span class="k-arrow" aria-hidden="true">→</span></a></div>
     </div>
-    <div class="svc-row__fig k-zoom" data-reveal="clip"><img src="img/doctor-reception.webp" alt="A doctor at the Urgent Care reception desk" width="1736" height="1012" loading="lazy"></div>
+    <div class="svc-row__fig k-zoom" data-reveal="clip"><img src="img/reception.webp" alt="Reception under the curved staircase, with the bilingual Urgent Care sign" width="2000" height="1124" loading="lazy"></div>
   </section>
 
-  <section class="svc-row" id="home-visits" aria-labelledby="s2">
+  <section class="svc-row svc-row--flip" id="home-visits" aria-labelledby="s2">
     <div>
       <span class="svc-row__n">02</span>
       <h2 id="s2" data-reveal="lines">Home &amp; hotel visits</h2>
       <p data-reveal>When getting out of bed is the hard part, a doctor comes to you: at home, or in your hotel room if you're visiting Bahrain. Message us the area and the symptoms and we'll give you a time.</p>
-      <div class="acts" data-reveal><a class="btn" href="https://wa.me/97317211721?text=Hello%2C%20I%27d%20like%20a%20home%20visit.%20Area%3A%20%0ASymptoms%3A%20" target="_blank" rel="noopener" data-k-magnetic="0.25">Ask on WhatsApp</a><a class="txtlink k-link k-link--under" href="tel:+97317211721">or call 1721 1721</a></div>
+      <div class="acts" data-reveal><a class="btn" href="https://wa.me/97317211721?text=Hello%2C%20I%27d%20like%20a%20home%20visit.%20Area%3A%20%0ASymptoms%3A%20" target="_blank" rel="noopener" data-k-magnetic="0.25">Ask on WhatsApp</a><a class="txtlink k-link k-link--under" href="tel:+97317211721">or call <span class="nw">1721 1721</span></a></div>
     </div>
     <figure class="svc-row__quote" data-reveal="scale">
       <blockquote>Very caring, friendly and professional… they also have an excellent service which is home visit consultation.</blockquote>
@@ -74,34 +87,40 @@
     </figure>
   </section>
 
-  <section class="svc-row" id="xray" aria-labelledby="s3">
-    <div>
+  <div class="svc-pair">
+    <section class="svc-card" id="xray" aria-labelledby="s3">
+      <div class="svc-card__fig k-zoom" data-reveal="clip"><img src="img/xray.webp" alt="The X-ray room at the centre" width="1736" height="1012" loading="lazy"></div>
       <span class="svc-row__n">03</span>
-      <h2 id="s3" data-reveal="lines">Lab &amp; X-ray</h2>
+      <h2 id="s3" data-reveal="lines">Lab &amp; X‑ray</h2>
       <p data-reveal>Tests are done in the building, so the doctor can look at the results and decide on treatment in the same visit.</p>
       <ul data-reveal>
         <li>Blood tests and blood work</li>
         <li>EKG (heart tracing)</li>
-        <li>X-ray for falls, fractures and chest infections</li>
+        <li>X‑ray for falls, fractures and chest infections</li>
       </ul>
-    </div>
-    <div class="svc-row__fig k-zoom" data-reveal="clip"><img src="img/xray.webp" alt="The X-ray room at the centre" width="1736" height="1012" loading="lazy"></div>
-  </section>
-
-  <section class="svc-row" id="dental" aria-labelledby="s4">
-    <div>
+    </section>
+    <section class="svc-card" id="children" aria-labelledby="s4">
+      <div class="svc-card__fig k-zoom" data-reveal="clip"><img src="img/kids-room.webp" alt="The children's room with a jungle mural and a baby cot" width="1736" height="1012" loading="lazy"></div>
       <span class="svc-row__n">04</span>
-      <h2 id="s4" data-reveal="lines">Dental clinic</h2>
+      <h2 id="s4" data-reveal="lines">Children</h2>
+      <p data-reveal>We treat adults and children. Little patients have their own room, painted with animals, with a cot for babies. Pre-school check-ups are done here too.</p>
+    </section>
+  </div>
+
+  <section class="svc-row" id="dental" aria-labelledby="s5">
+    <div>
+      <span class="svc-row__n">05</span>
+      <h2 id="s5" data-reveal="lines">Dental clinic</h2>
       <p data-reveal>Our dentists see toothache and dental emergencies, and you can book a regular appointment with them.</p>
       <div class="acts" data-reveal><a class="btn" href="https://wa.me/97317211721?text=Hello%2C%20I%27d%20like%20to%20book%20a%20dentist%20appointment." target="_blank" rel="noopener" data-k-magnetic="0.25">Book a dentist on WhatsApp</a></div>
     </div>
     <div class="svc-row__fig k-zoom" data-reveal="clip"><img src="img/dental.webp" alt="A dentist and nurse at the dental chair" width="2000" height="1333" loading="lazy" style="object-position:35% 50%"></div>
   </section>
 
-  <section class="svc-row" id="checkups" aria-labelledby="s5">
+  <section class="svc-row svc-row--flip" id="checkups" aria-labelledby="s6">
     <div>
-      <span class="svc-row__n">05</span>
-      <h2 id="s5" data-reveal="lines">Check-ups</h2>
+      <span class="svc-row__n">06</span>
+      <h2 id="s6" data-reveal="lines">Check-ups</h2>
       <p data-reveal>Pre-employment and pre-marital check-ups are authorised by the National Health Regulatory Authority (NHRA).</p>
       <ul data-reveal>
         <li>Pre-employment check-up</li>
@@ -114,23 +133,15 @@
     <div class="svc-row__fig k-zoom" data-reveal="clip"><img src="img/consult.webp" alt="A consultation room with the doctor at her desk" width="2000" height="1500" loading="lazy"></div>
   </section>
 
-  <section class="svc-row" id="children" aria-labelledby="s6">
-    <div>
-      <span class="svc-row__n">06</span>
-      <h2 id="s6" data-reveal="lines">Children</h2>
-      <p data-reveal>We treat adults and children. Little patients have their own room, painted with animals, with a cot for babies.</p>
-    </div>
-    <div class="svc-row__fig k-zoom" data-reveal="clip"><img src="img/kids-room.webp" alt="The children's room with a jungle mural and a baby cot" width="1736" height="1012" loading="lazy"></div>
-  </section>
-
-  <section class="svc-row" id="pharmacy" aria-labelledby="s7">
-    <div>
-      <span class="svc-row__n">07</span>
+  <section class="svc-plain" id="pharmacy" aria-labelledby="s7">
+    <span class="svc-row__n">07</span>
+    <div class="svc-plain__grid">
       <h2 id="s7" data-reveal="lines">Pharmacy &amp; medical transport</h2>
-      <p data-reveal>Pick up your prescription before you leave. When a patient needs to be moved, we arrange medical transport. Your records stay in a certified electronic file, with a patient portal you can log in to.</p>
-      <div class="acts" data-reveal><a class="txtlink k-link k-link--under" href="https://charmphr.com/login.sas?FACILITY=zG0k0lC6700kx6700sx7S70S0Kx674C6703Ex6700kKG2" target="_blank" rel="noopener">Patient portal <span class="k-arrow" aria-hidden="true">↗</span></a></div>
+      <div>
+        <p data-reveal>Pick up your prescription before you leave. When a patient needs to be moved, we arrange medical transport. Your records stay in a certified electronic file, with a patient portal you can log in to.</p>
+        <div class="acts" data-reveal><a class="txtlink k-link k-link--under" href="https://charmphr.com/login.sas?FACILITY=zG0k0lC6700kx6700sx7S70S0Kx674C6703Ex6700kKG2" target="_blank" rel="noopener">Patient portal <span class="k-arrow" aria-hidden="true">↗</span></a></div>
+      </div>
     </div>
-    <div class="svc-row__fig k-zoom" data-reveal="clip"><img src="img/reception.webp" alt="Reception under the curved staircase" width="2000" height="1124" loading="lazy"></div>
   </section>
 </div>
 
@@ -140,7 +151,7 @@
       <span class="svc-row__n">08</span>
       <h2 class="h2" id="emp-h" data-reveal="lines">Employer services</h2>
       <p class="lede" data-reveal style="margin-top:22px">Time off work is costly for the employee and the company. We see your staff without an appointment and without a long wait, and get them back to work as soon as they're fit. New hires can be screened and tested on the spot.</p>
-      <p class="emp__note" data-reveal>Our doctors are supervised by board-certified emergency medicine consultants with long experience of work accidents and trauma. To set this up for your company, write to <a href="mailto:info@urgentcare.bh">info@urgentcare.bh</a> or call 1721 1721.</p>
+      <p class="emp__note" data-reveal>Our doctors are supervised by board-certified emergency medicine consultants with long experience of work accidents and trauma. To set this up for your company, write to <a href="mailto:info@urgentcare.bh">info@urgentcare.bh</a> or call <span class="nw">1721 1721</span>.</p>
     </div>
     <ol class="emp__list" data-reveal data-reveal-stagger>
       <li>Annual or periodic physical exams</li>
@@ -168,7 +179,7 @@
       <p data-reveal>The doctor on shift will tell you whether to come in, book a visit, or go to a hospital. For chest pain, stroke signs or heavy bleeding, call 999.</p>
     </div>
     <div class="acts" data-reveal>
-      <a class="btn" href="tel:+97317211721" data-k-magnetic="0.25">Call 1721 1721</a>
+      <a class="btn" href="tel:+97317211721" data-k-magnetic="0.25">Call <span class="nw">1721 1721</span></a>
       <a class="txtlink k-link k-link--under" href="https://wa.me/97317211721" target="_blank" rel="noopener">WhatsApp <span class="k-arrow" aria-hidden="true">↗</span></a>
     </div>
   </div>
@@ -182,7 +193,7 @@
     <div class="ftr__cols">
       <div><h3>Visit</h3><p>Building 3, Road 386, Block 325<br>Sheikh Daij Avenue, Manama<br>P.O. Box 32918, Kingdom of Bahrain</p></div>
       <div><h3>Hours</h3><p>Saturday to Thursday<br>8am to 9pm<br>Friday closed</p></div>
-      <div><h3>Contact</h3><ul><li><a href="tel:+97317211721">+973 1721 1721</a></li><li><a href="https://wa.me/97317211721" target="_blank" rel="noopener">WhatsApp</a></li><li><a href="mailto:info@urgentcare.bh">info@urgentcare.bh</a></li></ul></div>
+      <div><h3>Contact</h3><ul><li><a href="tel:+97317211721"><span class="nw">+973 1721 1721</span></a></li><li><a href="https://wa.me/97317211721" target="_blank" rel="noopener">WhatsApp</a></li><li><a href="mailto:info@urgentcare.bh">info@urgentcare.bh</a></li></ul></div>
       <div><h3>Patients</h3><ul><li><a href="services.html">Services</a></li><li><a href="services.html#employers">Employer services</a></li><li><a href="https://charmphr.com/login.sas?FACILITY=zG0k0lC6700kx6700sx7S70S0Kx674C6703Ex6700kKG2" target="_blank" rel="noopener">Patient portal</a></li><li><a href="ar/" hreflang="ar" lang="ar">العربية</a></li></ul></div>
     </div>
     <div class="ftr__base">
