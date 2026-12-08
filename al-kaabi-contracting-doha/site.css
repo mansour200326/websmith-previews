@@ -305,3 +305,51 @@ a{color:inherit}
 :root:lang(ar){--k-display:"Big Shoulders Display","Arial Narrow",sans-serif;--k-body:"Readex Pro",system-ui,sans-serif}
 [lang=ar] .hero h1 .ak-mask,[lang=ar] .pg-head h1 .ak-mask{padding-bottom:.3em;margin-bottom:-.12em;padding-top:0}
 [lang=ar] .hero h1{line-height:.95;margin-top:-.1em}
+
+/* ---------- Fannan round 1 ---------- */
+.nw{white-space:nowrap}
+.hero{padding-bottom:clamp(32px,4vw,56px)}
+.hero h1{font-size:clamp(5.2rem,17vw,15.5rem)}
+.hero__big{margin-top:0;position:relative}
+.hero__big>.hero__frame{aspect-ratio:16/8.8}
+.hero__big>figcaption{text-align:end}
+.hero__small{position:absolute;inset-inline-start:-14%;bottom:-48px;width:32%;margin:0;border:6px solid #fff;background:#fff;align-self:auto;z-index:2}
+.hero__small figcaption{margin:4px 2px 0;font-size:.78rem}
+.since.sec{padding-top:72px}
+/* filters as plain underlined text tabs */
+.work .k-gal__filters{gap:4px 22px}
+.work .k-gal__filters button,.work .k-gal__filters button:hover,.work .k-gal__filters button[aria-pressed=true]{background:none;border:0;padding:10px 0;color:var(--k-mute);border-bottom:2px solid transparent;min-height:44px;font-size:1rem}
+.work .k-gal__filters button:hover{color:var(--k-ink)}
+.work .k-gal__filters button[aria-pressed=true]{color:var(--k-ink);border-bottom-color:var(--red);font-weight:600}
+/* featured project */
+.feat{display:grid;grid-template-columns:1fr;gap:14px;margin:0 0 clamp(28px,4vw,48px)}
+.feat__img{overflow:hidden;aspect-ratio:16/9.8;background:#e7e4df}
+.feat__img img{width:100%;height:100%;object-fit:cover}
+.feat figcaption{display:flex;flex-direction:column;gap:6px;border-top:2px solid var(--k-ink);padding-top:14px;align-self:end}
+.feat figcaption b{font:800 clamp(1.8rem,3vw,2.8rem)/1 var(--k-display);text-transform:uppercase}
+.feat figcaption span{color:var(--k-mute)}
+@media (min-width:900px){.feat{grid-template-columns:8fr 4fr;gap:clamp(20px,2.4vw,36px)}}
+[lang=ar] .feat figcaption b{font-family:"Readex Pro",sans-serif;text-transform:none;font-weight:700;line-height:1.3}
+/* visit: office photo as the map poster */
+.visit .k-visit__map{background:#e7e4df url(img/office-ibn-dirhem.webp) 50% 30%/cover}
+.visit .k-visit__map::before{background:rgba(22,22,23,.12)}
+@media (min-width:900px){.visit .k-visit__map{max-height:720px;align-self:start;height:100%;min-height:620px}}
+.k-visit__addr,.k-visit__land{max-width:32em}
+@media (max-width:420px){.div .k-acc__t{font-size:clamp(1.9rem,8.4vw,2.4rem)}}
+/* inner page heads with a photo */
+.pg-head--ph{display:grid;grid-template-columns:1fr;gap:22px 0}
+.pg-head--ph p{margin-top:0}
+.pg-head__ph{margin:0;overflow:hidden;aspect-ratio:16/10;background:#e7e4df}
+.pg-head__ph img{width:100%;height:100%;object-fit:cover}
+@media (min-width:900px){
+  .pg-head--ph{grid-template-columns:7fr 5fr;column-gap:clamp(24px,3vw,48px);align-items:end}
+  .pg-head--ph h1{grid-column:1;grid-row:1;font-size:clamp(4rem,8.6vw,9.4rem)}
+  .pg-head--ph p{grid-column:1;grid-row:2;align-self:start}
+  .pg-head__ph{grid-column:2;grid-row:1/3;aspect-ratio:4/5;max-height:640px;width:100%}
+}
+[lang=ar] .pg-head--ph h1{font-size:clamp(3.2rem,7vw,7rem)}
+.pics .b img{object-position:50% 20%}
+[lang=ar] .tl b,[lang=ar] .tl h3,[lang=ar] .person h3,[lang=ar] .feat figcaption b{font-family:"Readex Pro",sans-serif;text-transform:none;letter-spacing:0}
+[lang=ar] .tl b{font-weight:700;font-size:clamp(2.6rem,5.4vw,5rem);line-height:1.1}
+[lang=ar] .person h3{font-weight:700;font-size:1.45rem;line-height:1.3}
+[lang=ar] .tl h3{font-weight:600;font-size:1.3rem;line-height:1.4}
