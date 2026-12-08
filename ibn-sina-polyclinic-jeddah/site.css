@@ -60,7 +60,6 @@ html[lang=ar] .mark b{font-family:"IBM Plex Sans Arabic";font-weight:700;letter-
 .hero h1 .k-line-mask{display:inline-block;vertical-align:top;padding-bottom:.06em}
 .hero h1 .k-line-mask+.k-line-mask{margin-inline-start:.2em}
 @media (max-width:760px){.hero h1 .k-line-mask{display:block}.hero h1 .k-line-mask+.k-line-mask{margin-inline-start:0}}
-.hero h1 .k-line-mask:nth-child(2) .k-kb__line{color:var(--blue)}
 html[lang=ar] .hero h1{font:700 clamp(3rem,8.4vw,8.4rem)/1.12 "IBM Plex Sans Arabic";letter-spacing:0}
 .hero__side{display:grid;gap:6px;justify-items:end;text-align:end;padding-bottom:.4em}
 .hero__ar{font:600 clamp(1.4rem,3vw,2.8rem)/1.3 "IBM Plex Sans Arabic";color:var(--ink)}
@@ -73,7 +72,7 @@ html[lang=ar] .hero__ar{font:700 clamp(1.3rem,2.6vw,2.4rem)/1.2 "Figtree";letter
 @keyframes draw{to{stroke-dashoffset:0}}
 .hero .k-kb{min-height:clamp(460px,calc(100svh - 335px),780px);border-radius:clamp(12px,1.6vw,22px);align-items:end}
 .hero .k-kb__media::after{background:linear-gradient(180deg,rgba(6,12,44,0) 0,rgba(6,12,44,0) 40%,rgba(6,12,44,.5) 68%,rgba(6,12,44,.88) 100%)}
-.hero .k-kb__img{object-position:50% 28%}
+.hero .k-kb__img{object-position:30% 16%}
 .hero .k-kb__body{padding:clamp(22px,3.4vw,48px);max-width:none}
 .hero__foot{display:grid;grid-template-columns:1fr minmax(0,520px);gap:28px;align-items:end}
 .hero__live{font-size:.92rem;display:grid;gap:6px;align-self:end}
@@ -212,8 +211,10 @@ html[lang=ar] .addr{letter-spacing:0;line-height:1.5}
 .phones{list-style:none;margin-top:26px;display:grid;gap:4px;font-size:1rem}
 .phones a{text-decoration:none;font-weight:600;display:inline-block;padding-block:8px}
 .phones span{color:var(--mute)}
-.map{position:relative;border-radius:14px;overflow:hidden;aspect-ratio:1/1;background:var(--mist) url(img/storefront.webp) center/cover}
-.map::before{content:"";position:absolute;inset:0;background:rgba(10,22,80,.45)}
+.map{position:relative;border-radius:14px;overflow:hidden;aspect-ratio:1/1;background:var(--ink);color:#fff}
+.map__addr{position:absolute;inset-block-start:clamp(22px,3vw,40px);inset-inline-start:clamp(22px,3vw,40px);font:700 clamp(1.8rem,3.4vw,3rem)/1.08 var(--k-display);letter-spacing:-.03em}
+html[lang=ar] .map__addr{font-family:"IBM Plex Sans Arabic";letter-spacing:0;line-height:1.35}
+.map__addr small{display:block;font:500 1rem/1.4 var(--k-body);color:var(--sky);letter-spacing:0;margin-top:12px}
 .map button{position:absolute;inset:auto 50% 50% auto;transform:translate(50%,50%);background:#fff;color:var(--deep);border:0;border-radius:999px;font:700 1rem var(--k-body);height:52px;padding:0 24px;cursor:pointer;z-index:2}
 [dir=rtl] .map button{inset:auto auto 50% 50%;transform:translate(-50%,50%)}
 .map iframe{position:absolute;inset:0;width:100%;height:100%;border:0;z-index:3;opacity:0;transition:opacity .6s}
@@ -308,3 +309,40 @@ html[lang=ar] .svc summary h3{letter-spacing:0;line-height:1.5}
 @media (max-width:640px){.mark b{white-space:nowrap;font-size:1rem}.mark{gap:8px}}
 .quote__by{display:flex;align-items:center;gap:14px}
 .quote__by img{width:88px;height:88px;border-radius:50%;object-fit:cover;object-position:50% 45%;flex:none}
+
+/* ---- Fannan r1 ---- */
+@media (max-width:760px){
+  .hero .k-kb__media::after{background:linear-gradient(180deg,rgba(6,12,44,0) 0,rgba(6,12,44,.35) 30%,rgba(6,12,44,.8) 55%,rgba(6,12,44,.92) 100%)}
+  .hero .k-kb__img{object-position:center 20%}
+  .team__src a{display:inline;min-height:0;padding:0;line-height:inherit}
+}
+.docs{list-style:none;border-top:2px solid var(--ink)}
+.docs li{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:6px 24px;padding:clamp(16px,2vw,24px) 0;border-bottom:1px solid var(--line)}
+.docs__name{font:700 clamp(1.3rem,2.2vw,1.6rem)/1.25 var(--k-display);letter-spacing:-.015em}
+html[lang=ar] .docs__name{letter-spacing:0;line-height:1.6}
+.docs__name .ar{font-size:.72em;font-weight:500;color:var(--mute);margin-inline-start:12px;letter-spacing:0}
+.docs__role{color:var(--blue);font-weight:600;text-align:end;margin-inline-start:auto}
+.docs+.team__src{margin-top:22px}
+.team__src+.lnk{margin-top:8px}
+.team__head{display:grid;grid-template-columns:1fr minmax(0,30em);align-items:end}
+@media (max-width:760px){.team__head{grid-template-columns:minmax(0,1fr)}.docs__role{margin-inline-start:0;text-align:start}}
+/* services floors, four different shapes */
+.floor--wide .floor__body{grid-template-columns:minmax(0,1fr)}
+.floor--wide .floor__ph{position:static;aspect-ratio:21/8}
+.floor--wide .floor__ph img{object-position:40% 22%}
+.floor--wide .floor__list{columns:2;column-gap:clamp(24px,4vw,64px)}
+.floor--wide .floor__list>div{break-inside:avoid}
+.floor--right .floor__body{grid-template-columns:1fr minmax(0,380px)}
+.floor--right .floor__ph{order:2}
+.floor--type .floor__body{grid-template-columns:minmax(0,1fr)}
+.floor--type .floor__list{columns:3;column-gap:clamp(20px,3vw,44px)}
+.floor--type .floor__list>div{break-inside:avoid}
+.floor--type{background:var(--mist);border-top:0;border-radius:14px;padding-inline:clamp(20px,3vw,44px);margin-bottom:20px}
+.er-tag{display:inline-flex;align-items:center;gap:7px;font:700 .8rem/1 var(--k-body);letter-spacing:.02em;color:#fff;background:var(--red);border-radius:999px;padding:6px 10px;vertical-align:middle;margin-inline-start:10px}
+.er-tag .dot{width:7px;height:7px;background:#fff;border-radius:50%;display:inline-block}
+.what__ph{margin-top:clamp(24px,3vw,40px);max-width:440px}
+@media (max-width:860px){
+  .floor--wide .floor__list,.floor--type .floor__list{columns:1}
+  .floor--wide .floor__ph{aspect-ratio:16/10}
+  .floor--right .floor__ph{order:0}
+}
