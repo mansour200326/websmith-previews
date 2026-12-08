@@ -306,3 +306,5 @@ html[lang=ar] .svc summary h3{letter-spacing:0;line-height:1.5}
   .doc p{grid-column:2;margin-top:2px;align-self:start}
 }
 @media (max-width:640px){.mark b{white-space:nowrap;font-size:1rem}.mark{gap:8px}}
+.quote__by{display:flex;align-items:center;gap:14px}
+.quote__by img{width:88px;height:88px;border-radius:50%;object-fit:cover;object-position:50% 45%;flex:none}
