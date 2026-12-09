@@ -242,3 +242,28 @@ a{color:inherit}
 .ft ul a,.ft p a{min-height:32px}
 .hub .sh h2,.ab .sh h2{font-size:clamp(2.2rem,4.6vw,4.2rem)}
 .hub .sh,.ab .sh{align-content:start;gap:22px}
+
+/* ---- Fannan r1 ---- */
+.person__ph img{height:auto;aspect-ratio:4/5;object-position:60% 28%}
+.person__ph--about{max-width:340px;justify-self:end}
+.hero__meta{grid-column:1/-1}
+.pi--split{display:grid;grid-template-columns:1fr;gap:40px 70px;align-items:end}
+@media (min-width:900px){.pi--split{grid-template-columns:7fr 5fr}}
+.sidx ol{list-style:none;border-top:2px solid var(--k-ink)}
+.sidx a{display:grid;grid-template-columns:3em 1fr auto;align-items:baseline;gap:8px;padding:13px 0;border-bottom:1px solid var(--k-line);text-decoration:none;font:600 1.15rem/1.2 var(--k-display);letter-spacing:-.01em;min-height:44px;transition:color .3s,padding .5s var(--k-ease)}
+.sidx a .mono{color:var(--sky-ink);font-weight:400}
+.sidx a:hover{color:var(--sky-ink);padding-inline-start:8px}
+.svc{scroll-margin-top:90px}
+.svc-dark{background:var(--char);color:#fff}
+.svc-dark .svc{border-bottom:0}
+.svc-dark .svc h2 .mono{color:var(--sky)}
+.svc-dark .svc__lead{color:#fff}
+.svc-dark ul{border-top-color:#fff}
+.svc-dark li{border-bottom-color:rgba(255,255,255,.18);color:#dbe2e8}
+.svc-dark li::before{color:var(--sky)}
+.svc-dark .k-btn{background:var(--sky);color:var(--char)}
+.svc-dark .k-btn::before{background:#fff}
+.svc-dark .k-link{color:#fff}
+.ab__h{font:700 clamp(2.2rem,4.6vw,4.2rem)/.95 var(--k-display);letter-spacing:-.045em}
+@media (max-width:899px){.person__ph--about{justify-self:start;max-width:280px}}
+@media (max-width:600px){.hero__ph figcaption{flex-direction:column;gap:2px;font-size:.68rem}}
