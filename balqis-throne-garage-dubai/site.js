@@ -77,7 +77,7 @@
     });}
   // giant name drifts sideways with scroll (desktop)
   var big=document.querySelector('.name__big');
-  if(big&&!RM){var dir=document.documentElement.dir==='rtl'?1:-1,tk=false;
+  if(big&&!RM){var dir=document.documentElement.dir==='rtl'?0:-1,tk=false;if(!dir)return;
     function upd(){tk=false;var r=big.getBoundingClientRect(),vh=innerHeight;if(r.bottom<0||r.top>vh)return;var p=(vh-r.top)/(vh+r.height);big.style.transform='translate3d('+(dir*p*12).toFixed(2)+'vw,0,0)'}
     addEventListener('scroll',function(){if(!tk){tk=true;requestAnimationFrame(upd)}},{passive:true});upd();}
 })();

@@ -313,3 +313,5 @@ bdi,.ltr{direction:ltr;unicode-bidi:isolate}
 :lang(ar) .svc h2,:lang(ar) .press h2{font-size:clamp(2rem,4vw,3.6rem)}
 :lang(ar) .ft__name{font-size:clamp(2rem,4.4vw,3.6rem)}
 [lang=en]{font-family:"Archivo",system-ui,sans-serif}
+:lang(ar) .k-visit tr.is-today td:first-child::after{content:" · اليوم"}
+.ft li a,.ft li span{display:inline-flex;align-items:center;min-height:44px;padding-block:0}
