@@ -106,7 +106,7 @@ html.lenis,html.lenis body{height:auto}
 .k-mask__word{display:block;font:400 min(40vw,58svh)/.84 "Anton",var(--d);margin-top:70px;letter-spacing:.015em;padding-inline:.04em;color:transparent;padding-top:.06em;
   background:linear-gradient(180deg,rgba(240,240,244,.86) 0%,rgba(205,206,212,.5) 36%,rgba(160,160,168,0) 66%),var(--k-mask-img);background-size:100% 100%,cover;background-repeat:no-repeat;-webkit-background-clip:text;background-clip:text;-webkit-text-stroke:1.5px rgba(235,235,240,.28);
   transform:scale(calc(1 + var(--p) * var(--p) * 9));opacity:calc(1 - var(--p) * 1.4);white-space:nowrap;
-  animation:k-pan 14s ease-in-out infinite alternate}
+  animation:k-pan 14s ease-in-out 1 forwards}
 .k-mask__word::after{content:"";display:block;height:.07em;background:var(--red);margin:.02em .04em 0}
 .k-mask__full{position:absolute;inset:0;opacity:1;transform:scale(calc(1.15 - var(--p) * .15))}
 .k-js .k-mask__full{opacity:calc((var(--p) - .35) * 2.2)}
@@ -341,7 +341,7 @@ html:not(.k-js) .k-mask__word{animation:none;margin:30px auto;width:max-content}
 html:not(.k-js) .k-mask__full{position:relative;height:60svh;transform:none}
 /* hero entrance: the red bar draws, then the word rises out of it */
 @media (prefers-reduced-motion:no-preference){
-  .k-js .k-mask__word{animation:k-pan 14s ease-in-out 1.2s infinite alternate,k-rise 1s cubic-bezier(.16,1,.3,1) .35s backwards}
+  .k-js .k-mask__word{animation:k-pan 14s ease-in-out 1.2s 1 forwards,k-rise 1s cubic-bezier(.16,1,.3,1) .35s backwards}
   .k-js .k-mask__word::after{transform-origin:0 50%;animation:k-bar .6s cubic-bezier(.16,1,.3,1) .05s both}
   .k-js .hero__lede,.k-js .k-mask__meta>*{animation:k-up .9s cubic-bezier(.16,1,.3,1) .6s backwards}
   .k-js .k-mask__meta>*:last-child{animation-delay:.75s}
@@ -369,3 +369,13 @@ html:not(.k-js) .k-mask__full{position:relative;height:60svh;transform:none}
 @media (prefers-reduced-motion:reduce){.k-js .k-mask__full,.k-js .k-mask__after{opacity:1}}
 .how__ph img{height:100%}
 .k-quotes__track{align-items:flex-start;transition:height .5s var(--ease)}
+
+/* ---- round 3 polish ---- */
+p{text-wrap:pretty}
+@media (max-width:700px){
+  .k-mask__word{font-size:min(66vw,46svh);align-self:flex-start;margin-inline-start:calc(var(--pad) - .04em)}
+  .k-mask__meta{position:static;inset:auto;margin-top:28px;padding:0 var(--pad);align-self:stretch}
+}
+.pg__jump>p:first-child,.pg__jump ol{display:none}
+.pg__jump .pg__facts{border-top:1px solid var(--line);padding-top:16px}
+@media (min-width:1100px){.pg__top{align-items:end}}
