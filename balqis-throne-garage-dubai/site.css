@@ -60,7 +60,7 @@ a:hover .arr{transform:translateX(5px)}
 /* ---------- hero: photo left, flat red panel right ---------- */
 .hero{display:grid;grid-template-columns:1.32fr 1fr;min-height:min(calc(100svh - 76px),860px)}
 .hero__ph{position:relative;overflow:hidden;background:var(--ink)}
-.hero__ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 25%}
+.hero__ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 12%;transform-origin:50% 0}
 .hero__cap{position:absolute;left:var(--pad);bottom:22px;color:#fff;background:rgba(19,20,22,.72);padding:6px 10px}
 .hero__panel{background:var(--red);color:#fff;display:flex;flex-direction:column;padding:clamp(36px,5vw,72px) var(--pad) clamp(30px,4vw,56px)}
 .hero h1{font:800 clamp(2.3rem,3.9vw,4.3rem)/1.02 var(--display);letter-spacing:-.03em;max-width:12em}
@@ -374,3 +374,4 @@ html:lang(ar) .hdr__lang{font-family:"Chivo",sans-serif}
 .visit__map{place-items:end start;padding:22px}.visit__map button{box-shadow:0 10px 30px -10px rgba(0,0,0,.4)}
 .svc--band{padding-top:clamp(40px,5vw,72px);row-gap:clamp(30px,4vw,56px)}
 .svc.svc--band .svc__ph{order:0!important}
+.svc--band .svc__ph img{aspect-ratio:auto;height:46vh!important;min-height:280px;max-height:520px}
