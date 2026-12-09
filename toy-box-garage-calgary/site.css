@@ -353,3 +353,7 @@ a{color:inherit}
   .k-story__steps{padding-bottom:0}
   .k-story{padding-bottom:clamp(40px,6vw,90px)}
 }
+.strip__sc{overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none}
+.strip__sc::-webkit-scrollbar{display:none}
+.strip__row{overflow:visible;scroll-snap-type:none}
+@media (min-width:900px){.strip__sc{overflow:visible}}
