@@ -18,7 +18,12 @@
       for(var i=0;i<shifts.length;i++){if(now<shifts[i][0]){next=shifts[i][0];if(i>0)state='lunch';break;}}
     }
     var fmt=function(x){var hh=Math.floor(x),mm=Math.round((x-hh)*60),ap=hh>=12?(AR?'م':'pm'):(AR?'ص':'am');hh=hh%12||12;return hh+(mm?':'+(mm<10?'0':'')+mm:'')+(AR?' ':'')+ap};
-    var txt=state==='open'?(AR?'مفتوح الآن':'Open now'):state==='lunch'?(AR?'استراحة الظهر، نعود '+fmt(next):'Midday break, back at '+fmt(next)):next!==null?(AR?'مغلق الآن، نفتح '+fmt(next):'Closed now, opens '+fmt(next)):(AR?'مغلق الآن':'Closed now');
+    var when='';
+    if(state!=='open'&&next===null){ // after the last shift: find the next day with hours
+      var DN=AR?['الأحد','الاثنين','الثلاثاء','الأربعاء','الخميس','الجمعة','السبت']:['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'];
+      for(var k=1;k<=7;k++){var d=(day+k)%7,sh=h[d];if(sh&&sh.length){next=sh[0][0];when=k===1?(AR?'غداً ':'tomorrow '):(AR?DN[d]+' ':DN[d]+' ');break;}}
+    }
+    var txt=state==='open'?(AR?'مفتوح الآن':'Open now'):state==='lunch'?(AR?'استراحة الظهر، نعود '+fmt(next):'Midday break, back at '+fmt(next)):next!==null?(AR?'مغلق الآن، نفتح '+when+fmt(next):'Closed now, opens '+when+fmt(next)):(AR?'مغلق الآن':'Closed now');
     root.querySelectorAll('[data-gg-badge]').forEach(function(bd){bd.hidden=false;bd.classList.add(state==='open'?'is-open':state==='lunch'?'is-lunch':'is-shut');bd.querySelector('span').textContent=txt;});
   });
 

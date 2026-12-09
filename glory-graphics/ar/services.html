@@ -27,7 +27,7 @@
     <nav class="nav" id="nav" aria-label="القائمة الرئيسية">
       <a href="./">الرئيسية</a>
       <a href="services.html" aria-current="page">ما نطبعه</a>
-      <a href="../about.html" lang="en">About</a>
+      <a href="../about.html">عن المحل</a>
       <a href="./#visit">موقعنا</a>
       <a class="nav__ar" href="../services.html" lang="en" hreflang="en">English</a>
     </nav>
@@ -39,10 +39,12 @@
 </header>
 
 <main id="main">
-<section class="ph-hero wrap" aria-labelledby="sv-h">
-  <p class="tag" style="display:flex;gap:10px;align-items:center"><span class="reg" aria-hidden="true"></span>ما نطبعه · جلوري للتصميم، الرولة</p>
-  <h1 class="disp" id="sv-h" style="margin-top:18px"><span class="ln"><span class="w" style="--i:0">كل ما</span></span><span class="ln"><span class="w" style="--i:1">نطبعه.</span></span></h1>
+<section class="ph-hero ph-hero--split wrap" aria-labelledby="sv-h">
+  <div class="ph-hero__txt">
+  <h1 class="disp" id="sv-h"><span class="ln"><span class="w" style="--i:0">كل ما</span></span><span class="ln"><span class="w" style="--i:1">نطبعه.</span></span></h1>
   <p class="fade" style="--i:1">سبعة أنواع من الشغل، كلها من نفس المحل في الرولة. إذا ما لقيت طلبك هنا، أرسل لنا صورته على واتساب ونقول لك إذا نقدر نسويه، وكم سعره، ومتى يكون جاهز.</p>
+  </div>
+  <figure class="ph-hero__fig"><div class="crop"><i class="cm cm--tl"></i><i class="cm cm--tr"></i><i class="cm cm--bl"></i><i class="cm cm--br"></i><div class="ph-hero__ph"><img src="../img/card.webp" alt="كرت جلوري للتصميم على كاونتر أحمر" width="1920" height="1080" fetchpriority="high"></div></div><figcaption>كرتنا الشخصي، مصمم ومطبوع عندنا.</figcaption></figure>
 </section>
 
 <div class="wrap cat">
@@ -56,18 +58,17 @@
     <a href="#design"><span>07</span>تصميم جرافيكي</a>
   </nav>
   <div>
-    <article class="svc" id="cards">
-      <div class="svc__top"><span class="svc__n">01</span><h2 class="disp" data-reveal="lines">كروت وقرطاسية وبروشورات</h2></div>
+    <article class="svc svc--nophoto" id="cards">
+      <div class="svc__top"><h2 class="disp" data-reveal="lines">كروت وقرطاسية وبروشورات</h2></div>
       <div class="svc__body">
         <p class="svc__intro" data-reveal>كل ما يحتاجه المكتب ليوزعه أو يحفظه، طباعة ديجيتال أو أوفست حسب الكمية.</p>
         <ul data-reveal data-reveal-delay="120"><li>كروت شخصية</li><li>ورق رسمي</li><li>أظرف بكل المقاسات</li><li>نماذج كربونية</li><li>دفاتر فواتير</li><li>نوت باد وملفات</li><li>بروشورات وفلايرات</li><li>كتيبات وكتالوجات</li><li>نشرات</li><li>منيوهات</li><li>كروت تهنئة ودعوات أعراس</li></ul>
         <div class="svc__acts"><a class="k-btn" data-k-magnetic href="https://wa.me/971503830327?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%D8%8C%20%D8%A3%D8%AD%D8%AA%D8%A7%D8%AC%20%D8%B3%D8%B9%D8%B1%20%D9%83%D8%B1%D9%88%D8%AA%20%D8%B4%D8%AE%D8%B5%D9%8A%D8%A9%3A%20"><svg aria-hidden="true"><use href="#i-wa"/></svg>اطلب السعر</a></div>
       </div>
-      <figure><div class="svc__ph k-zoom" data-reveal="clip"><img src="../img/card.webp" alt="كرت جلوري للتصميم على كاونتر أحمر" loading="lazy" width="1920" height="1080"></div><figcaption>كرتنا الشخصي، مطبوع عندنا.</figcaption></figure>
     </article>
 
     <article class="svc" id="outdoor">
-      <div class="svc__top"><span class="svc__n">02</span><h2 class="disp" data-reveal="lines">طباعة داخلية وخارجية</h2></div>
+      <div class="svc__top"><h2 class="disp" data-reveal="lines">طباعة داخلية وخارجية</h2></div>
       <div class="svc__body">
         <p class="svc__intro" data-reveal>طباعة بالحجم الكبير لواجهات المحلات والفعاليات والمعارض، داخل المكان أو تحت الشمس.</p>
         <ul data-reveal data-reveal-delay="120"><li>رول أب وبوب أب</li><li>بانرات</li><li>بوسترات</li><li>أعلام وأعلام طاولة</li><li>مظلات السيارات</li><li>ستيكرات طباعة وقص</li><li>لوحات داخلية وخارجية</li></ul>
@@ -77,7 +78,7 @@
     </article>
 
     <article class="svc" id="gifts">
-      <div class="svc__top"><span class="svc__n">03</span><h2 class="disp" data-reveal="lines">هدايا بشعارك</h2></div>
+      <div class="svc__top"><h2 class="disp" data-reveal="lines">هدايا بشعارك</h2></div>
       <div class="svc__body">
         <p class="svc__intro" data-reveal>هدايا للموظفين والعملاء والفعاليات، مطبوعة بشعارك وألوانك.</p>
         <ul data-reveal data-reveal-delay="120"><li>أكواب</li><li>طباعة على الكريستال</li><li>أقلام</li><li>فلاشات USB</li><li>ساعات حائط</li><li>ميداليات مفاتيح</li><li>كابات</li><li>أكياس قماش</li><li>أكياس ورقية</li><li>طباعة صور</li></ul>
@@ -87,7 +88,7 @@
     </article>
 
     <article class="svc" id="wear">
-      <div class="svc__top"><span class="svc__n">04</span><h2 class="disp" data-reveal="lines">تيشيرتات وزي موحد وملابس سلامة</h2></div>
+      <div class="svc__top"><h2 class="disp" data-reveal="lines">تيشيرتات وزي موحد وملابس سلامة</h2></div>
       <div class="svc__body">
         <p class="svc__intro" data-reveal>للفعاليات وموظفي المحلات وفرق المواقع. أعطنا المقاسات والشعار والباقي علينا.</p>
         <ul data-reveal data-reveal-delay="120"><li>طباعة تيشيرتات</li><li>طباعة كابات</li><li>أفرولات</li><li>جاكيتات سلامة</li><li>سترات عاكسة</li></ul>
@@ -97,7 +98,7 @@
     </article>
 
     <article class="svc" id="awards">
-      <div class="svc__top"><span class="svc__n">05</span><h2 class="disp" data-reveal="lines">دروع وبادجات ولوحات أسماء</h2></div>
+      <div class="svc__top"><h2 class="disp" data-reveal="lines">دروع وبادجات ولوحات أسماء</h2></div>
       <div class="svc__body">
         <p class="svc__intro" data-reveal>لحفلات التكريم وجوائز الموظفين وأبواب المكاتب والاستقبال.</p>
         <ul data-reveal data-reveal-delay="120"><li>دروع</li><li>جوائز كريستال</li><li>تذكارات خشبية</li><li>بادجات وشرائط</li><li>بادجات دبوس</li><li>بادجات أسماء</li><li>لوحات أسماء وإيبوكسي</li><li>حفر ونقش</li><li>بطاقات هوية وشرائط تعليق</li><li>ملصقات سي دي</li></ul>
@@ -107,7 +108,7 @@
     </article>
 
     <article class="svc" id="office">
-      <div class="svc__top"><span class="svc__n">06</span><h2 class="disp" data-reveal="lines">طباعة مخططات ومسح وتجليد</h2></div>
+      <div class="svc__top"><h2 class="disp" data-reveal="lines">طباعة مخططات ومسح وتجليد</h2></div>
       <div class="svc__body">
         <p class="svc__intro" data-reveal>للمهندسين والاستشاريين والطلاب. أحضر المخططات على فلاش، أو أرسل ملف PDF على الإيميل أو واتساب.</p>
         <ul data-reveal data-reveal-delay="120"><li>طباعة أوتوكاد</li><li>مسح ضوئي حتى A0</li><li>تصوير ملون</li><li>تصوير أبيض وأسود</li><li>تغليف حراري</li><li>تجليد</li><li>تجليد فاخر</li></ul>
@@ -117,7 +118,7 @@
     </article>
 
     <article class="svc svc--nophoto" id="design">
-      <div class="svc__top"><span class="svc__n">07</span><h2 class="disp" data-reveal="lines">تصميم جرافيكي</h2></div>
+      <div class="svc__top"><h2 class="disp" data-reveal="lines">تصميم جرافيكي</h2></div>
       <div class="svc__body">
         <p class="svc__intro" data-reveal>ما عندك ملف؟ المصممون عندنا على الكاونتر يجهزونه للطباعة: كرت شخصي من بياناتك، فلاير من صورك، رول أب من شعارك. نشتغل على فوتوشوب وإليستريتور وإن ديزاين، ونطبع من ملف PDF الخاص بك.</p>
         <div class="svc__acts"><a class="k-btn" data-k-magnetic href="https://wa.me/971503830327?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%D8%8C%20%D8%A3%D8%AD%D8%AA%D8%A7%D8%AC%20%D8%AA%D8%B5%D9%85%D9%8A%D9%85%20"><svg aria-hidden="true"><use href="#i-wa"/></svg>قل لنا ماذا تحتاج</a><a class="txtlink k-link" href="tel:+97165212052">أو اتصل <bdi>06 521 2052</bdi></a></div>
@@ -168,7 +169,7 @@
       <ul>
         <li><a href="./">الرئيسية</a></li>
         <li><a href="services.html">ما نطبعه</a></li>
-        <li><a href="../about.html" lang="en">About the shop</a></li>
+        <li><a href="../about.html">عن المحل <span lang="en">(English)</span></a></li>
         <li><a href="../services.html" lang="en">English</a></li>
       </ul>
     </div>
