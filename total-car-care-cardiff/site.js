@@ -503,3 +503,30 @@
   var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){links.forEach(function(a){a.classList.toggle('is-on',a.getAttribute('href')==='#'+e.target.id)})}})},{rootMargin:'-40% 0px -55% 0px'});
   links.forEach(function(a){var t=document.querySelector(a.getAttribute('href'));if(t)io.observe(t)});
 })();
+
+/* open/closed badge: when closed, say when we next open (UK time) */
+(function(){
+  var D=['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'];
+  function fmt(h){var hh=Math.floor(h),m=Math.round((h-hh)*60),ap=hh>=12?'pm':'am',h12=hh%12||12;return h12+(m?'.'+(m<10?'0':'')+m:'')+ap}
+  document.querySelectorAll('[data-k-hours]').forEach(function(root){
+    var b=root.querySelector('[data-k-badge]');if(!b||!b.classList.contains('is-shut'))return;
+    var h={};try{h=JSON.parse(root.getAttribute('data-k-hours'))}catch(e){return}
+    var tz=root.getAttribute('data-k-tz')||'Europe/London';
+    var p=new Intl.DateTimeFormat('en-US',{timeZone:tz,weekday:'short',hour:'numeric',minute:'numeric',hour12:false}).formatToParts(new Date());
+    var g=function(t){return(p.find(function(x){return x.type===t})||{}).value};
+    var day=['Sun','Mon','Tue','Wed','Thu','Fri','Sat'].indexOf(g('weekday')),now=(+g('hour')%24)+(+g('minute'))/60;
+    for(var i=0;i<8;i++){var d=(day+i)%7,s=h[d];if(!s||s.length!==2)continue;if(i===0&&now>=s[0])continue;
+      var when=i===0?'today':i===1?'tomorrow':D[d];
+      b.querySelector('span').textContent='Closed now · opens '+when+' '+fmt(s[0]);return}
+  });
+})();
+
+/* reviews: the track takes the height of the review on show, so the dots sit right under it */
+(function(){
+  document.querySelectorAll('[data-k-quotes]').forEach(function(root){
+    var tr=root.querySelector('.k-quotes__track'),sl=[].slice.call(root.querySelectorAll('.k-quotes__slide'));if(!tr||!sl.length)return;
+    function fit(){var on=sl.filter(function(s){return s.querySelector('blockquote')&&s.classList.contains('is-on')})[0]||sl[0];tr.style.height=on.offsetHeight+'px'}
+    new MutationObserver(fit).observe(root,{subtree:true,attributes:true,attributeFilter:['class']});
+    addEventListener('resize',fit);fit();
+  });
+})();
