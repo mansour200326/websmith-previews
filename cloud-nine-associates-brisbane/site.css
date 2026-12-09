@@ -267,3 +267,17 @@ a{color:inherit}
 .ab__h{font:700 clamp(2.2rem,4.6vw,4.2rem)/.95 var(--k-display);letter-spacing:-.045em}
 @media (max-width:899px){.person__ph--about{justify-self:start;max-width:280px}}
 @media (max-width:600px){.hero__ph figcaption{flex-direction:column;gap:2px;font-size:.68rem}}
+
+/* ---- Fannan r2 ---- */
+.person__ph{max-width:300px}
+.person__ph--about{max-width:300px}
+@media (max-width:899px){.person__ph,.person__ph--about{max-width:240px}.pi--split{gap:24px}}
+@media (min-width:900px){
+  .hero__txt{justify-content:flex-start;gap:36px}
+  .hero__ph{margin-inline-end:calc(-1 * var(--pad) - max(0px,(100vw - var(--max)) / 2));border-radius:0;height:calc(100svh - 470px);min-height:420px;aspect-ratio:auto}
+  .hero__ph img{object-position:50% 90%;filter:brightness(1.06) saturate(1.1)}
+}
+.unsure{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:18px 30px;padding-block:clamp(34px,4vw,56px);border-top:2px solid var(--k-ink)}
+.unsure p{font:600 clamp(1.4rem,2.6vw,2.2rem)/1.15 var(--k-display);letter-spacing:-.02em}
+.unsure__acts{display:flex;flex-wrap:wrap;align-items:center;gap:14px 24px}
+.unsure__acts .k-link{font:500 1rem var(--mono);display:inline-flex;align-items:center;min-height:44px}
