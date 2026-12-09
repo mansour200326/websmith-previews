@@ -102,7 +102,8 @@ html.lenis,html.lenis body{height:auto}
 /* ---------- hero: masked TCC (kit 04) ---------- */
 .k-mask{--p:0;position:relative;height:190svh;background:var(--bg)}
 .k-mask__stick{position:sticky;top:0;height:100svh;overflow:hidden;display:grid;place-items:center}
-.k-mask__word{font:400 min(40vw,58svh)/.84 "Anton",var(--d);margin-top:70px;letter-spacing:.01em;padding-inline:.03em;color:transparent;padding-top:.06em;
+.hero__h1{margin:0}
+.k-mask__word{display:block;font:400 min(40vw,58svh)/.84 "Anton",var(--d);margin-top:70px;letter-spacing:.015em;padding-inline:.04em;color:transparent;padding-top:.06em;
   background:linear-gradient(180deg,rgba(240,240,244,.86) 0%,rgba(205,206,212,.5) 36%,rgba(160,160,168,0) 66%),var(--k-mask-img);background-size:100% 100%,cover;background-repeat:no-repeat;-webkit-background-clip:text;background-clip:text;-webkit-text-stroke:1.5px rgba(235,235,240,.28);
   transform:scale(calc(1 + var(--p) * var(--p) * 9));opacity:calc(1 - var(--p) * 1.4);white-space:nowrap;
   animation:k-pan 14s ease-in-out infinite alternate}
