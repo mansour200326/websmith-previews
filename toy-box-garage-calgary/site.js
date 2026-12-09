@@ -10,3 +10,9 @@
     a.addEventListener('click', function () { var d = a.closest('details'); if (d) d.open = false; });
   });
 })();
+/* "See all 20 photos" opens the lightbox at the first photo (all 20 are in it) */
+document.querySelectorAll('[data-gal-all]').forEach(function (b) {
+  b.addEventListener('click', function () {
+    var first = b.closest('[data-k-gal]').querySelector('.k-gal__item'); if (first) first.click();
+  });
+});
