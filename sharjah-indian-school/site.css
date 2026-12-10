@@ -306,3 +306,12 @@ a:focus-visible,button:focus-visible,summary:focus-visible,[tabindex]:focus-visi
 
 .steps .k-story__media figure img[src$="hands-writing.webp"],.steps .k-story__inline img[src$="hands-writing.webp"]{max-width:520px}
 .sline span:not(.sline__dot){white-space:nowrap}
+
+/* overflow fix: 320px horizontal overflow (hero grid min-content, about heading, admission age table) */
+@media (max-width:389px){.hero>*{min-width:0}}
+@media (max-width:359px){
+  .intro--photo>*{min-width:0}
+  .intro--photo .intro__h{font-size:min(2.8rem,calc((100vw - 2*var(--pad) - 12px)/7.5))}
+  .adm>*{min-width:0}
+  .agetab td:nth-child(2),.slip__t td:nth-child(2){white-space:normal}
+}
