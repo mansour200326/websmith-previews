@@ -1,0 +1,68 @@
+/* ==========================================================================
+   Websmith Motion Engine: shared/tokens.css
+   MOTION-RELATED BASE STYLES ONLY. This file deliberately contains no fonts,
+   colours or section looks. All visual design lives in each site's own
+   lead.css, and every site's layout and design must be unique to its business.
+
+   What is here:
+     - reset of margins/box model
+     - reveal mechanics (overflow masks for the wordmark and pinned stages)
+     - marquee mechanics (the loop)
+     - pin mechanics (stacked stages, progress bar transform)
+     - preloader mechanics (overlay position)
+     - reduced-motion handling and the skip-link mechanics
+
+   Motion timing variables (not design tokens):
+     --motion-ease-out   easing used by CSS hover transitions in lead.css
+     --motion-marquee    duration of one marquee loop
+
+   Order in <head>: fonts -> shared/tokens.css -> lead.css
+   Do not edit per lead.
+   ========================================================================== */
+
+:root{
+  --motion-ease-out:cubic-bezier(.16,1,.3,1);
+  --motion-marquee:28s;
+}
+
+/* ---------- base ---------- */
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%}
+img,svg{display:block;max-width:100%}
+
+/* ---------- skip link (keyboard) ---------- */
+.skip{position:absolute;left:-999px}
+.skip:focus{left:1rem;top:1rem;z-index:99}
+
+/* ---------- preloader mechanics ---------- */
+[data-preloader]{position:fixed;inset:0;z-index:100;display:grid;place-items:center}
+[data-pre-ring]{position:relative}
+[data-pre-ring] svg{position:absolute;left:50%;top:50%}
+
+/* ---------- reveal mechanics ---------- */
+/* wordmark: clips the char reveal that slides up from below */
+[data-wordmark]{display:block;overflow:hidden}
+[data-wordmark] .ch{display:inline-block}
+/* hero scene: scaled by the scroll dolly */
+[data-hero-scene]{transform-origin:50% 60%}
+
+/* ---------- marquee mechanics ---------- */
+.marquee{overflow:hidden;white-space:nowrap}
+.marquee .track{display:inline-flex;animation:ws-marquee var(--motion-marquee) linear infinite;will-change:transform}
+@keyframes ws-marquee{to{transform:translateX(-50%)}}
+
+/* ---------- pin mechanics: stacked stages ---------- */
+/* desktop: stages overlap and crossfade while the section is pinned.
+   motion.js switches to stacked (no pin) below 768px and for reduced motion. */
+[data-stages]{position:relative;height:100svh;overflow:hidden}
+[data-stages] .stage{position:absolute;inset:0;opacity:0}
+[data-stages] .stage:first-of-type{opacity:1}
+.prog i{display:block;transform:scaleX(0);transform-origin:0 50%}
+
+/* ---------- reduced motion: everything visible, nothing moves ---------- */
+@media (prefers-reduced-motion:reduce){
+  .marquee .track{animation:none}
+  [data-stages]{height:auto}
+  [data-stages] .stage{position:relative;opacity:1}
+  .prog,[data-preloader]{display:none}
+}

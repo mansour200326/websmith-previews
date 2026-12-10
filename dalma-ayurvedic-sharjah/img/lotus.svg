@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" width="400" height="300" fill="#E8EFE8"><!-- Lotus mark redrawn from the flame/lotus in Dalma's logo (dalma-logo.png) as a simple vector. -->
+<path d="M200 20C238 70 246 130 200 215C154 130 162 70 200 20Z"/>
+<path d="M132 58C176 90 196 150 186 218C134 190 106 120 132 58Z" transform="translate(-14 10)"/>
+<path d="M268 58C224 90 204 150 214 218C266 190 294 120 268 58Z" transform="translate(14 10)"/>
+<path d="M64 118C120 128 170 168 190 226C120 232 60 190 64 118Z" transform="translate(-8 10)"/>
+<path d="M336 118C280 128 230 168 210 226C280 232 340 190 336 118Z" transform="translate(8 10)"/>
+<path d="M40 248C110 276 290 276 360 248C300 292 100 292 40 248Z"/>
+</svg>
