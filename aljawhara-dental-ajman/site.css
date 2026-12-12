@@ -1,0 +1,334 @@
+/* Al Jawhara Dental Clinic, Ajman. Concept design by Websmith.
+   Palette: logo black + silver (Facebook logo), periwinkle from the clinic's own walls.
+   Type: Epilogue (display) + Karla (body); Cairo for Arabic. */
+:root{
+  --ink:#111216;        /* logo black */
+  --ink-2:#1a1c22;
+  --silver:#c9cdd5;     /* logo silver */
+  --silver-hi:#eceef2;
+  --wall:#93a6e8;       /* the clinic's periwinkle walls */
+  --wall-soft:#dfe5fa;
+  --wall-deep:#2b3a8c;  /* text-weight version of the wall blue */
+  --paper:#f6f7fa;
+  --line:#d6dae3;
+  --muted:#545a66;
+  --disp:"Epilogue",system-ui,sans-serif;
+  --body:"Karla",system-ui,sans-serif;
+  --ease:var(--motion-ease-out);
+  --pad:clamp(1.15rem,4vw,4rem);
+}
+html{background:var(--ink)}
+/* r2 fix 3: the header band is dark from the first frame, before the engine fades .nav in */
+body{font:400 1.0625rem/1.6 var(--body);color:var(--ink);background:linear-gradient(var(--ink) 0 120px,var(--paper) 120px);overflow-x:clip}
+a{color:inherit}
+img{height:auto}
+:focus-visible{outline:3px solid var(--wall);outline-offset:3px}
+.skip{background:var(--ink);color:#fff;padding:.6rem 1rem;left:1rem;right:auto;top:-200px}
+[dir=rtl] .skip{left:auto;right:1rem}
+[dir=rtl] .skip:focus{left:auto;right:1rem}
+.muted{color:var(--muted)}
+
+/* drawn underline */
+.u{text-decoration:none;background:linear-gradient(currentColor,currentColor) 0 100%/100% 1px no-repeat;transition:background-size .5s var(--ease);padding-bottom:1px}
+.u:hover{background-size:0 1px;background-position:100% 100%}
+.arr{width:1.1em;height:1.1em;flex:none;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;transition:transform .5s var(--ease)}
+a:hover>.arr{transform:translateX(.3em)}
+
+/* ---------- header ---------- */
+.nav{position:sticky;top:0;z-index:20;display:flex;align-items:center;gap:1.5rem;padding:.7rem var(--pad);background:var(--ink);color:var(--silver-hi);border-bottom:1px solid #2a2d35}
+.brand{display:flex;align-items:center;gap:.7rem;text-decoration:none;min-height:44px}
+.brand img{width:auto;height:40px}
+.brand span{display:flex;flex-direction:column;line-height:1.05}
+.brand b{font:800 1.05rem/1 var(--disp);letter-spacing:-.01em}
+.brand i{font-style:normal;font-size:.82rem;color:var(--silver)}
+.nav__links{display:flex;gap:1.6rem;margin-inline-start:auto}
+.nav__links a{text-decoration:none;font-size:.98rem;color:var(--silver);padding:.6rem 0;position:relative}
+.nav__links a::after{content:"";position:absolute;left:0;right:0;bottom:.35rem;height:1px;background:currentColor;transform:scaleX(0);transform-origin:0 50%;transition:transform .5s var(--ease)}
+.nav__links a:hover::after,.nav__links a[aria-current]::after{transform:scaleX(1)}
+.nav__links a[aria-current]{color:#fff}
+.subnav{display:none}
+/* r2 fix 3: the mobile page-links row never shows before the brand + tel row (engine fades .nav in).
+   .has-gsap is set by site.js right before the engine runs; no JS / no CDN / reduced motion = static, visible. */
+@keyframes subIn{from{opacity:0}to{opacity:1}}
+@media (prefers-reduced-motion:no-preference){
+  .has-gsap .subnav{animation:subIn .6s .35s both}
+  .has-gsap .subnav--late{animation:subIn .6s 1.05s both}
+}
+.nav__call{display:inline-flex;align-items:center;min-height:44px;padding:0 1.1rem;background:var(--wall);color:var(--ink);font:700 1rem/1 var(--disp);text-decoration:none;border-radius:4px;overflow:hidden}
+/* rolling number */
+.rollbox{display:inline-block;height:1.3em;overflow:hidden;line-height:1.3}
+.roll{display:inline-block;position:relative;line-height:1.3;transition:transform .5s var(--ease)}
+.roll::after{content:attr(data-t);position:absolute;left:0;top:100%}
+.nav__call:hover .roll{transform:translateY(-100%)}
+
+/* ---------- hero ---------- */
+.hero{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);background:var(--ink);color:var(--silver-hi);min-height:calc(100svh - 62px)}
+.hero__text{padding:clamp(2.5rem,7vh,5.5rem) var(--pad) 3rem;display:flex;flex-direction:column;gap:1.6rem}
+.wordmark{font:800 clamp(4rem,10.2vw,11rem)/.9 var(--disp);letter-spacing:-.045em;color:var(--silver);padding-bottom:.06em;margin-inline-start:-.04em}
+.wordmark .wd{white-space:nowrap}
+.hero__meta{display:flex;align-items:center;gap:1.4rem}
+/* r2 fix 2 (AR home): only the decorative tooth sits in .hero-copy, so the engine timeline stays non-empty while the address shows at t0 */
+.hero__meta .hero-copy{display:contents}
+.hero__mark{flex:none;width:auto;height:clamp(96px,8.4vw,124px)}
+.hero__where{font-size:clamp(1.08rem,1.4vw,1.3rem);max-width:30ch;color:var(--silver-hi)}
+.slot{margin-top:auto;max-width:34rem;background:var(--wall);color:var(--ink);padding:1.4rem 1.5rem 1.2rem;border-radius:6px}
+.slot__label{font-weight:700;font-size:.98rem}
+.slot__tel{display:flex;align-items:center;justify-content:space-between;gap:1rem;font:800 clamp(2rem,4.2vw,3.3rem)/1.05 var(--disp);letter-spacing:-.03em;text-decoration:none;padding:.35rem 0 .9rem;border-bottom:2px solid var(--ink);min-height:44px}
+.slot__tel .arr{width:.8em;height:.8em;stroke-width:2.2}
+.slot__facts{display:grid;gap:.55rem;margin-top:.9rem}
+.slot__facts div{display:grid;grid-template-columns:5.2rem 1fr;gap:.6rem}
+.slot__facts dt{font-weight:700}
+.slot__facts .muted{color:#2b3040}
+.slot__facts a{word-break:break-all}
+/* r2 fix 5: email/maps links reach 44px */
+.slot dd a,.visit p a{display:inline-flex;align-items:center;min-height:44px}
+.open{display:flex;align-items:flex-start;gap:.45rem}
+.open::before{content:"";flex:none;margin-top:.5em;width:.6rem;height:.6rem;border-radius:50%;background:var(--ink);opacity:.35}
+.open.is-open::before{background:#0f7a43;opacity:1;box-shadow:0 0 0 3px rgba(15,122,67,.2)}
+.hero__photo{position:relative;display:flex;flex-direction:column;min-height:0}
+.hero__frame{flex:1;overflow:hidden;min-height:24rem}
+.hero__frame img{width:100%;height:100%;object-fit:cover;object-position:62% 40%}
+.hero__photo figcaption{padding:.8rem var(--pad) 1rem 1.2rem;font-size:.95rem;color:var(--silver)}
+
+/* ---------- address marquee ---------- */
+.street{background:var(--wall);color:var(--ink);padding:1rem 0;font:600 clamp(1.05rem,1.8vw,1.45rem)/1.2 var(--disp);letter-spacing:-.01em}
+.street span{display:inline-flex;align-items:center;gap:1.1rem;padding-inline-end:1.1rem}
+.street i{display:inline-block;width:.5em;height:.5em;border:2px solid currentColor;transform:rotate(45deg)}
+
+/* ---------- their words (word scrub) ---------- */
+.words{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2.4fr);gap:2rem clamp(2rem,6vw,7rem);padding:clamp(4.5rem,12vw,10rem) var(--pad)}
+.words__aside{font-size:1rem;color:var(--muted);max-width:22ch;padding-top:.8rem;border-top:2px solid var(--ink)}
+.words__big{font:600 clamp(1.9rem,4.3vw,4.1rem)/1.1 var(--disp);letter-spacing:-.03em;max-width:20ch}
+
+/* ---------- treatments ledger ---------- */
+.ledger{padding:0 var(--pad) clamp(4rem,10vw,8rem)}
+.ledger__head{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:end;gap:1rem 3rem;padding-bottom:1.6rem;border-bottom:2px solid var(--ink)}
+.ledger__head h2,.cards__head h2,.visit h2,.said h2{font:800 clamp(2.6rem,7vw,6.2rem)/.95 var(--disp);letter-spacing:-.045em}
+.ledger__head p{max-width:36ch;color:var(--muted);justify-self:end}
+.ledger__row{display:grid;grid-template-columns:4rem minmax(0,1.3fr) minmax(0,1.6fr) 2rem;align-items:center;gap:1.4rem;padding:1.7rem 0;border-bottom:1px solid var(--line);text-decoration:none;position:relative;isolation:isolate}
+.ledger__row::before{content:"";position:absolute;inset:0 calc(var(--pad)*-1);background:var(--wall-soft);transform:scaleY(0);transform-origin:50% 100%;transition:transform .5s var(--ease);z-index:-1}
+.ledger__row:hover::before{transform:scaleY(1)}
+.ledger__row .n{font:600 1rem/1 var(--disp);color:var(--wall-deep)}
+.ledger__row h3{font:800 clamp(1.7rem,3.6vw,3rem)/1 var(--disp);letter-spacing:-.035em;transition:transform .5s var(--ease)}
+.ledger__row:hover h3{transform:translateX(.4rem)}
+.ledger__row p{color:var(--muted);font-size:1.05rem}
+.ledger__row .arr{width:1.6rem;height:1.6rem}
+
+/* ---------- visit story (pinned on desktop via engine) ---------- */
+.visitstory{background:var(--wall);color:var(--ink)}
+/* default (no JS / no GSAP / small screens): stages stack and are all visible */
+.visitstory[data-stages]{height:auto;overflow:visible}
+.visitstory[data-stages] .stage{position:relative;opacity:1;inset:auto}
+.visitstory .prog{display:none}
+.stage{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);align-items:center;gap:2rem clamp(2rem,6vw,6rem);padding:clamp(3.5rem,8vw,6rem) var(--pad);min-height:70svh}
+.stage+.stage{border-top:1px solid rgba(17,18,22,.18)}
+.stage__n{display:block;font:800 clamp(4rem,9vw,8rem)/.85 var(--disp);letter-spacing:-.05em;color:rgba(17,18,22,.22);margin-bottom:1rem}
+.stage h2{font:800 clamp(2.1rem,4.6vw,4.2rem)/.98 var(--disp);letter-spacing:-.04em;margin-bottom:1.1rem;max-width:12ch}
+.stage p{font-size:clamp(1.05rem,1.3vw,1.2rem);max-width:38ch}
+.stage__img{justify-self:center;overflow:hidden;border-radius:4px;box-shadow:0 0 0 6px var(--paper)}
+.stage__img img{width:100%;height:100%;object-fit:cover;transition:transform 1s var(--ease)}
+.stage__img:hover img{transform:scale(1.04)}
+.stage__img--sq{width:min(100%,640px);aspect-ratio:1}
+.stage__img--tall{width:min(100%,540px);aspect-ratio:540/700}
+.stage__img--tall img{object-position:50% 70%}
+.stage__img--wide{width:min(100%,450px);aspect-ratio:3/2}
+.rosette{width:min(70vw,440px);height:auto;color:var(--paper);justify-self:center;opacity:.9}
+.stage__head{display:flex;align-items:flex-end;justify-content:space-between;gap:1rem}
+.rosette--head{display:none}
+@media (min-width:768px) and (prefers-reduced-motion:no-preference){
+  .has-gsap .visitstory[data-stages]{height:100svh;overflow:hidden}
+  .has-gsap .visitstory[data-stages] .stage{position:absolute;inset:0;opacity:0;min-height:0;border-top:0}
+  .has-gsap .visitstory[data-stages] .stage:first-of-type{opacity:1}
+  .has-gsap .visitstory .prog{display:block;position:absolute;left:var(--pad);right:var(--pad);bottom:2rem;height:3px;background:rgba(17,18,22,.15)}
+  .has-gsap .visitstory .prog i{height:100%;background:var(--ink)}
+  /* r2 fix 4: reception up to 640px (native 900), waiting room up to its native 540px wide */
+  .has-gsap .stage__img--tall{width:min(100%,540px,calc(76svh*540/700));height:auto}
+  .has-gsap .stage__img--sq{width:min(100%,640px,82svh);height:auto}
+}
+
+/* ---------- reviews ---------- */
+.said{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.4fr);gap:3rem clamp(2rem,6vw,7rem);background:var(--ink);color:var(--silver-hi);padding:clamp(4.5rem,10vw,8rem) var(--pad)}
+.said__num{font:800 clamp(7rem,20vw,17rem)/.8 var(--disp);letter-spacing:-.06em;color:var(--silver)}
+.said__of{margin-top:1.4rem;max-width:26ch;font-size:1.1rem;color:var(--silver)}
+.said__of a{color:var(--silver-hi)}
+.said h2{color:var(--silver-hi);margin-bottom:2rem;font-size:clamp(2.2rem,5vw,4.4rem)}
+.said blockquote{padding:1.5rem 0;border-top:1px solid #343844}
+.said blockquote p{font:600 clamp(1.3rem,2.2vw,1.9rem)/1.25 var(--disp);letter-spacing:-.02em;color:#fff}
+.said blockquote footer{margin-top:.7rem;color:var(--silver);font-size:.98rem}
+
+/* ---------- insurance ---------- */
+.cards{padding:clamp(4.5rem,10vw,8rem) var(--pad);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.5fr);gap:2.5rem clamp(2rem,6vw,7rem)}
+.cards__head p{margin-top:1.2rem;color:var(--muted);max-width:34ch}
+.cards__list{list-style:none;display:flex;flex-wrap:wrap;gap:.6rem;align-content:start}
+.cards__list li{font:600 clamp(1.05rem,1.6vw,1.35rem)/1 var(--disp);letter-spacing:-.01em;padding:.85rem 1.1rem;border:1.5px solid var(--ink);border-radius:3px;background:#fff}
+.cards__list li:hover{background:var(--wall-soft)}
+
+/* ---------- visit ---------- */
+.visit{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);border-top:2px solid var(--ink)}
+.visit__info{padding:clamp(3.5rem,8vw,6rem) var(--pad);display:flex;flex-direction:column;gap:1.2rem}
+.visit address{font:600 clamp(1.35rem,2.2vw,1.9rem)/1.25 var(--disp);font-style:normal;letter-spacing:-.02em}
+.visit__land{color:var(--wall-deep);font-weight:700}
+.visit__hours{display:grid;gap:.4rem;padding:1rem 0;border-block:1px solid var(--line)}
+.visit__hours div{display:flex;justify-content:space-between;gap:1rem}
+.visit__hours dt{color:var(--muted)}
+.visit__hours dd{font-weight:700}
+.bigcall{display:flex;align-items:center;justify-content:space-between;gap:1rem;background:var(--ink);color:#fff;text-decoration:none;font:800 clamp(1.4rem,2.6vw,2.1rem)/1 var(--disp);letter-spacing:-.025em;padding:1.2rem 1.4rem;border-radius:4px;min-height:56px;transition:background .5s var(--ease),color .5s var(--ease)}
+.bigcall:hover{background:var(--wall);color:var(--ink)}
+.visit__alt{font-size:1rem;color:var(--muted)}
+.visit__map{min-height:420px;background:var(--wall-soft)}
+.visit__map iframe{width:100%;height:100%;min-height:420px;border:0;display:block;filter:grayscale(.35)}
+
+/* ---------- footer ---------- */
+.foot{background:var(--ink);color:var(--silver);display:grid;grid-template-columns:auto repeat(3,minmax(0,1fr));gap:2rem 3rem;padding:4rem var(--pad) 2rem;font-size:1rem}
+.foot__brand{display:flex;align-items:center;gap:1rem}
+.foot__brand img{width:auto;height:88px;flex:none}
+.foot__brand p{display:flex;flex-direction:column;gap:.25rem;font:600 .98rem/1.2 var(--disp);color:var(--silver)}
+.foot__brand b{font:800 1.6rem/1 var(--disp);letter-spacing:-.025em;color:var(--silver-hi)}
+.foot__brand span{font-size:1rem;color:var(--silver-hi)}
+.foot__brand i{font-style:normal;font-size:.9rem;letter-spacing:.02em;color:var(--silver)}
+.foot h2{font:700 1rem/1 var(--disp);color:#fff;margin-bottom:.8rem}
+.foot a{color:var(--silver-hi);display:inline-block;min-height:44px;line-height:44px;background-position:0 80%}
+.foot__col p{line-height:1.6}
+.foot__nav{grid-column:1/-1;display:flex;flex-wrap:wrap;gap:.4rem 1.6rem;padding-top:1.6rem;border-top:1px solid #2c3039}
+.foot__nav a{text-decoration:none;min-height:44px;line-height:44px}
+.foot__nav a:hover{color:var(--wall)}
+.foot__note{grid-column:1/-1;font-size:.9rem;color:#9aa0ab}
+
+/* ---------- services page ---------- */
+.phead{background:var(--ink);color:var(--silver-hi);padding:clamp(3rem,9vw,7rem) var(--pad) clamp(2.5rem,6vw,4rem);display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:2rem 4rem;align-items:end}
+.phead h1{font:800 clamp(3.4rem,8vw,9rem)/.88 var(--disp);letter-spacing:-.05em;color:var(--silver)}
+.phead p{font-size:1.1rem;max-width:36ch}
+/* r2 fix 1: lede above the call button; number never wraps */
+.phead .hero-copy{display:block}
+.phead .slot__mini{display:inline-flex;white-space:nowrap;width:auto;align-items:center;justify-content:space-between;gap:1rem;margin-top:1.2rem;background:var(--wall);color:var(--ink);text-decoration:none;font:800 1.5rem/1 var(--disp);padding:1rem 1.2rem;border-radius:4px;min-height:56px}
+.jump{position:sticky;top:62px;z-index:10;display:flex;gap:.5rem;overflow-x:auto;padding:.7rem var(--pad);background:var(--paper);border-bottom:1px solid var(--line);scrollbar-width:none}
+.jump a{flex:none;text-decoration:none;font-weight:700;padding:.55rem .95rem;border:1.5px solid var(--ink);border-radius:3px;min-height:44px;display:inline-flex;align-items:center}
+.jump a:hover{background:var(--ink);color:#fff}
+.tx{display:grid;grid-template-columns:minmax(0,.5fr) minmax(0,1.5fr) minmax(0,1fr);gap:2rem clamp(1.5rem,4vw,4rem);padding:clamp(3.5rem,8vw,6rem) var(--pad);border-bottom:2px solid var(--ink);scroll-margin-top:130px}
+.tx:nth-of-type(even){background:#fff}
+.tx__n{font:800 clamp(3.5rem,8vw,7rem)/.8 var(--disp);letter-spacing:-.05em;color:var(--wall)}
+.tx h2{font:800 clamp(2.4rem,5.5vw,5rem)/.95 var(--disp);letter-spacing:-.045em;margin-bottom:1.2rem}
+.tx__lede{font-size:1.15rem;max-width:44ch;margin-bottom:1.6rem}
+.tx ul{list-style:none;border-top:1px solid var(--line)}
+.tx li{padding:1rem 0;border-bottom:1px solid var(--line);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.5fr);gap:1rem}
+.tx li b{font:700 1.1rem/1.3 var(--disp)}
+.tx li span{color:var(--muted)}
+.tx__side{display:flex;flex-direction:column;gap:1rem;align-self:start}
+.tx__side figure{overflow:hidden;border-radius:4px}
+.tx__side figure img{width:100%;max-width:450px;transition:transform 1s var(--ease)}
+.tx__side figure:hover img{transform:scale(1.04)}
+.tx__side figcaption{font-size:.95rem;color:var(--muted);margin-top:.5rem}
+.tx__call{display:flex;align-items:center;justify-content:space-between;gap:.8rem;min-height:52px;padding:.9rem 1.1rem;background:var(--ink);color:#fff;text-decoration:none;font:700 1.1rem/1.1 var(--disp);border-radius:4px;transition:background .5s var(--ease),color .5s var(--ease)}
+.tx__call:hover{background:var(--wall);color:var(--ink)}
+.tx__note{font-size:.98rem;color:var(--muted)}
+.ages{background:var(--wall);padding:clamp(3.5rem,8vw,6rem) var(--pad);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:2rem 4rem;align-items:center}
+.ages p.big{font:800 clamp(2rem,4.6vw,4rem)/1 var(--disp);letter-spacing:-.04em}
+.ages p{font-size:1.1rem;max-width:42ch}
+
+/* ---------- responsive ---------- */
+@media (max-width:1100px){
+  .foot{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .tx{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+  .tx__n{grid-column:1/-1}
+}
+@media (max-width:860px){
+  .nav{flex-wrap:wrap;gap:.2rem 1rem;padding-block:.5rem}
+  .nav__links{order:3;width:100%;margin:0;gap:1.2rem;justify-content:flex-start}
+  .nav__links a{padding:.5rem 0;min-height:40px;display:inline-flex;align-items:center}
+  .nav__call{margin-inline-start:auto}
+  .hero{grid-template-columns:1fr;min-height:0}
+  .hero__text{padding-top:1.6rem;gap:1.1rem}
+  .wordmark{font-size:19.5vw}
+  .slot{margin-top:.4rem;max-width:none}
+  .hero__frame{min-height:0;aspect-ratio:4/3.6}
+  .hero__frame img{object-position:70% 35%}
+  .words,.said,.cards,.visit,.ages,.phead{grid-template-columns:minmax(0,1fr)}
+  .words__aside{max-width:none}
+  .ledger__head{grid-template-columns:1fr}
+  .ledger__head p{justify-self:start}
+  .ledger__row{grid-template-columns:2.6rem minmax(0,1fr) 1.6rem;gap:.4rem 1rem;padding:1.3rem 0}
+  .ledger__row p{grid-column:2/3;grid-row:2}
+  .ledger__row .arr{grid-column:3;grid-row:1}
+  .stage{grid-template-columns:1fr;min-height:0}
+  .stage__img--tall{width:min(100%,300px)}
+  .rosette{width:min(56vw,230px)}
+  .rosette--side{display:none}
+  .visit__map,.visit__map iframe{min-height:320px}
+  .tx{grid-template-columns:1fr}
+  .jump{top:62px}
+  .tx{scroll-margin-top:160px}
+}
+@media (max-width:767px){
+  /* r2 fix 8: stage 01 no longer a tall empty block; rosette sits beside the 01 */
+  .stage{min-height:auto}
+  .visitstory[data-stages]{overflow-x:clip}
+  .rosette--head{display:block;width:min(46vw,190px);margin:0;justify-self:auto}
+  .stage--street .stage__n{margin-bottom:0}
+  .stage--street .stage__head{margin-bottom:1rem}
+}
+@media (max-width:699px){
+  /* r2 fix 1: only the brand + tel row is sticky (60px); links scroll away in their own row */
+  .nav{flex-wrap:nowrap;gap:1rem;padding-block:.5rem}
+  .nav .nav__links{display:none}
+  .brand i{display:none}
+  .subnav{display:flex;gap:1.3rem;padding:0 var(--pad);background:var(--ink);border-bottom:1px solid #2a2d35;overflow-x:auto;scrollbar-width:none}
+  .subnav a{flex:none;display:inline-flex;align-items:center;min-height:40px;text-decoration:none;font-size:.95rem;color:var(--silver)}
+  .subnav a[aria-current]{color:#fff;box-shadow:inset 0 -2px 0 var(--wall)}
+  .jump{top:60px}
+  /* r2 fix 2: own photo in the first screen, between the address and the card */
+  .hero{display:flex;flex-direction:column}
+  .hero__text{display:contents}
+  .wordmark{order:1;padding:1.3rem var(--pad) .06em;margin:0}
+  .hero__meta{order:2;padding:.9rem var(--pad) 1rem}
+  .hero__mark{display:none}
+  .hero__photo{order:3}
+  .hero__frame{aspect-ratio:16/10;flex:none}
+  .hero__frame img{object-position:70% 20%}
+  .hero__photo figcaption{display:none}
+  .slot{order:4;margin:1rem var(--pad) 2rem}
+  .slot__facts .slot__email{display:none}
+  .phead .slot__mini{display:flex;width:100%}
+  .phead p{max-width:none}
+}
+@media (max-width:520px){
+  .nav__call{padding:0 .85rem;font-size:.95rem}
+  .slot{padding:1.1rem 1.1rem 1rem}
+  .slot__facts div{grid-template-columns:4.4rem 1fr}
+  .foot{grid-template-columns:1fr}
+  .tx li{grid-template-columns:1fr;gap:.2rem}
+  .cards__list li{padding:.75rem .9rem}
+}
+@media (max-width:400px){
+  .phead h1{font-size:min(3.4rem,14.5vw)}
+}
+@media (max-width:360px){
+  .subnav{gap:1rem}
+  .subnav a{font-size:.92rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{transition:none!important}
+}
+
+/* ---------- Arabic ---------- */
+:lang(ar){--disp:"Cairo","Epilogue",sans-serif;--body:"Cairo","Karla",sans-serif}
+[dir=rtl] body{line-height:1.75}
+[dir=rtl] .wordmark{letter-spacing:0;line-height:1.15;font-size:clamp(3.6rem,12vw,10rem);padding-bottom:.12em}
+[dir=rtl] .words__big,[dir=rtl] .ledger__row h3,[dir=rtl] .stage h2,[dir=rtl] h2,[dir=rtl] .phead h1,[dir=rtl] .said blockquote p,[dir=rtl] .ages p.big{letter-spacing:0;line-height:1.25}
+[dir=rtl] .ledger__head h2,[dir=rtl] .cards__head h2,[dir=rtl] .visit h2,[dir=rtl] .said h2,[dir=rtl] .tx h2,[dir=rtl] .phead h1{line-height:1.2}
+[dir=rtl] .arr{transform:scaleX(-1)}
+[dir=rtl] a:hover>.arr{transform:scaleX(-1) translateX(.3em)}
+[dir=rtl] .ledger__row:hover h3{transform:translateX(-.4rem)}
+[dir=rtl] .nav__links a::after{transform-origin:100% 50%}
+.ltr{direction:ltr;unicode-bidi:isolate;font-family:"Epilogue","Karla",sans-serif}
+[dir=rtl] .slot__tel .ltr,[dir=rtl] .bigcall .ltr{font-family:"Epilogue",sans-serif}
+[dir=rtl] .street{font-family:"Cairo",sans-serif}
+.rosette--ink{color:var(--wall);width:min(100%,260px);opacity:1}
+[dir=rtl] .marquee{direction:ltr}
+.said__lang{margin-top:1rem;font-size:.95rem;color:var(--silver)}
+[dir=rtl] .said blockquote{text-align:left}
+[dir=rtl] .wordmark.split{color:var(--silver)}
+
+/* r2 fix 4: SplitText line masks keep descenders (Arabic ي/ج tails) */
+.split > div{padding-block:.12em .18em;margin-block:-.12em -.18em}
+[dir=rtl] .split > div{padding-block:.2em .32em;margin-block:-.2em -.32em}
+.nw{white-space:nowrap}
